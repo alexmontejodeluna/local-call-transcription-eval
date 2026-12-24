@@ -1,5 +1,5 @@
-{"recogniser": "parakeet-v3", "audio_seconds": 291.55, "compute_seconds": [25.16, 26.14], "load_seconds": 2.03, "peak_mb": 3671}
-{"recogniser": "whisper-base", "audio_seconds": 291.55, "compute_seconds": [19.57, 21.03], "load_seconds": 0.43, "peak_mb": 3671}
-{"recogniser": "whisper-small", "audio_seconds": 291.55, "compute_seconds": [50.43, 51.64], "load_seconds": 0.98, "peak_mb": 3671}
-{"recogniser": "whisper-turbo", "audio_seconds": 291.55, "compute_seconds": [121.22, 119.58], "load_seconds": 3.08, "peak_mb": 3671}
-{"recogniser": "qwen3-asr", "audio_seconds": 291.55, "compute_seconds": [139.31, 137.5], "load_seconds": 4.78, "peak_mb": 3671}
+{"recogniser": "parakeet-v3", "audio_seconds": 291.55, "compute_seconds": [26.61, 28.28], "load_seconds": 2.43, "peak_mb": 1535}
+{"recogniser": "whisper-base", "audio_seconds": 291.55, "compute_seconds": [21.59, 21.54], "load_seconds": 0.43, "peak_mb": 521}
+{"recogniser": "whisper-small", "audio_seconds": 291.55, "compute_seconds": [48.37, 51.29], "load_seconds": 1.19, "peak_mb": 1062}
+{"recogniser": "whisper-turbo", "audio_seconds": 291.55, "compute_seconds": [113.12, 121.26], "load_seconds": 3.11, "peak_mb": 2696}
+{"recogniser": "qwen3-asr", "audio_seconds": 291.55, "compute_seconds": [142.15, 138.48], "load_seconds": 5.27, "peak_mb": 3228}

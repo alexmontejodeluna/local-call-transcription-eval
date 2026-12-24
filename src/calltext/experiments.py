@@ -92,7 +92,8 @@ def listen_to_calls(names: list[str] = RECOGNISERS, split: str | None = None) ->
 
 
 def real_speech() -> list[dict]:
-    """People, not synthetic voices: FLEURS (read sentences, clean and through the phone channel) and MInDS-14 (real phone calls)."""
+    """People, not synthetic voices: FLEURS (read sentences, clean and through the phone channel) and MInDS-14
+    (spontaneous banking requests at 8 kHz; its published transcripts were made by speech recognition, so they are not a gold standard)."""
     import pyarrow.parquet as pq
     import soundfile as sf
     import soxr
@@ -118,7 +119,7 @@ def real_speech() -> list[dict]:
         if 2 <= len(x) / sr <= 30:
             usable.append((i, r["transcription"], x, sr))
     for i, text, x, sr in rng.sample(usable, N_MINDS):
-        out.append({"id": f"minds14-{i}", "set": "real phone calls", "reference": text, "audio": soxr.resample(x, sr, RATE).astype(np.float32)})
+        out.append({"id": f"minds14-{i}", "set": "banking requests", "reference": text, "audio": soxr.resample(x, sr, RATE).astype(np.float32)})
     return out
 
 
@@ -135,6 +136,23 @@ def listen_to_people(names: list[str] = RECOGNISERS) -> None:
             t = recognisers.transcribe(rec, c["audio"])
             append(path, {"id": c["id"], "set": c["set"], "recogniser": name, "reference": c["reference"], "text": t.text,
                           "compute_seconds": round(t.seconds, 3), "audio_seconds": round(len(c["audio"]) / RATE, 3)})
+
+
+def bench_redactor() -> None:
+    """Seconds to take the personal data out of one transcript, and the memory of that step alone."""
+    import re
+    import time
+
+    from .redact import Redactor
+
+    texts = [r["text"] for r in read_jsonl(RESULTS / "call_transcripts.jsonl") if r["recogniser"] == "parakeet-v3" and r["split"] == "test"]
+    red = Redactor()
+    red.spans(texts[0])
+    t0 = time.perf_counter()
+    for t in texts:
+        red.spans(t)
+    peak = int(re.search(r"VmHWM:\s+(\d+)", open("/proc/self/status").read())[1]) / 1024
+    (RESULTS / "bench_redactor.json").write_text(json.dumps({"calls": len(texts), "seconds_per_call": round((time.perf_counter() - t0) / len(texts), 3), "peak_mb": round(peak)}) + "\n")
 
 
 PADS = [0.0, 0.15, 0.3, 0.5]
@@ -193,8 +211,32 @@ PIPELINES = ["whisper-turbo", "parakeet-v3"]
 PAD = 0.3       # chosen on the development calls
 
 
+def silence_from_both(split: str = "test", pad: float = PAD, listeners: list[str] = LISTENERS) -> None:
+    """The stretches found by either recogniser, silenced together: what one misheard the other may have caught."""
+    path = RESULTS / "silenced_transcripts.jsonl"
+    rows = read_jsonl(path)
+    done = {(r["call"], r["listener"]) for r in rows if r["recogniser"] == "both"}
+    cuts: dict[str, list] = {}
+    for r in rows:
+        if r["split"] == split and r["pad"] == pad and r["recogniser"] in PIPELINES and r["listener"] == LISTENERS[0]:
+            cuts.setdefault(r["call"], []).extend(r["silenced"])
+    from . import mute
+
+    for listener in listeners:
+        rec = None
+        for call, where in cuts.items():
+            if (call, listener) in done:
+                continue
+            rec = rec or recognisers.load(listener)
+            merged = mute.union(where)
+            out = recognisers.transcribe(rec, mute.silence(load_wav(WORK / "calls" / f"{call}.wav"), merged))
+            append(path, {"call": call, "split": split, "recogniser": "both", "pad": pad, "listener": listener, "silenced": [list(w) for w in merged],
+                          "unplaced": 0, "text": out.text})
+
+
 def silence_study() -> None:
     for recogniser in PIPELINES:
         silence_and_listen(recogniser, "dev", PADS, ["parakeet-v3"])
     for recogniser in PIPELINES:
         silence_and_listen(recogniser, "test", [PAD])
+    silence_from_both()

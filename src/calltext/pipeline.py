@@ -11,6 +11,7 @@ from .channel import RATE
 from .redact import Redactor, doubts, mask
 
 DEFAULT = "parakeet-v3"        # why: README, "What I would deploy"
+AUDIO_NOTE = "Silencing misses what the recogniser misheard. Have a person listen before this recording is shared."
 
 
 @dataclass

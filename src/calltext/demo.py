@@ -18,7 +18,7 @@ from .recognisers import NAMES, Transcript, Word
 from .redact import LAYERS, Redactor, mask
 from .study import call_texts, model_spans
 
-PICKED = ["test-01", "test-02", "test-03", "test-04", "test-05", "test-06"]
+PICKED = ["test-01", "test-14", "test-39", "test-04", "test-05", "test-06"]      # one per situation; 14 and 39 because something gets through
 MODES = {"ordinary": "rules+model", "project": "rules+model+spoken"}
 DOCS = ROOT / "docs"
 

@@ -56,25 +56,28 @@ def left(plt, m: dict) -> None:
     clean(ax)
     fig.suptitle("Detectors made for documents miss what people say aloud", x=0.02, y=0.975, ha="left", fontsize=17, fontweight="bold")
     fig.legend(*ax.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.01, 0.925), ncols=3, frameon=False, handletextpad=0.2, columnspacing=1.6)
-    fig.tight_layout(rect=(0, 0, 1, 0.87))
+    fig.tight_layout(rect=(0, 0, 1, 0.94))
     fig.savefig(ROOT / "assets" / "what_is_left.png")
     plt.close(fig)
 
 
 def speed(plt, m: dict) -> None:
-    real = m["speech"]["real phone calls"]["recognisers"]
-    fig, ax = plt.subplots(figsize=(8.6, 4.8), dpi=160)
+    heard = m["speech"]["read, phone channel"]["recognisers"]
+    fig, ax = plt.subplots(figsize=(8.6, 4.6), dpi=160)
     for n in RECOGNISERS:
-        x, (y, lo, hi) = m["speed"][n]["audio_hours_in_8h"], (100 * v for v in real[n]["wer"])
+        x, (y, lo, hi) = m["speed"][n]["audio_hours_in_8h"], (100 * v for v in heard[n]["wer"])
         ax.plot([x, x], [lo, hi], color=MUTED, lw=1.5, zorder=2)
         ax.scatter([x], [y], s=110, color=BLUE, edgecolor="white", linewidth=2, zorder=3)
-        ax.annotate(NAMES[n], (x, y), (11, 0), textcoords="offset points", va="center", fontsize=11)
+        above = n == "qwen3-asr"
+        ax.annotate(NAMES[n], (x, hi if above else y), (0, 6) if above else (11, 0), textcoords="offset points", va="bottom" if above else "center",
+                    ha="center" if above else "left", fontsize=11)
     ax.set_xlim(0, 1.32 * max(v["audio_hours_in_8h"] for v in m["speed"].values()))
     ax.set_ylim(0, None)
+    ax.set_yticks(range(0, 31, 10), [f"{v}%" for v in range(0, 31, 10)])
     ax.set_xlabel("Hours of audio transcribed in 8 hours on two CPU cores")
-    ax.set_ylabel("Word error rate on real phone calls (%)")
+    ax.set_ylabel("Word error rate, phone channel")
     clean(ax, "both")
     fig.suptitle("Accuracy and speed of five recognisers without a GPU", x=0.02, y=0.97, ha="left", fontsize=15, fontweight="bold")
-    fig.tight_layout(rect=(0, 0, 1, 0.94))
+    fig.tight_layout(rect=(0, 0, 1, 0.98))
     fig.savefig(ROOT / "assets" / "accuracy_and_speed.png")
     plt.close(fig)

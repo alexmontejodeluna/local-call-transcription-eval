@@ -1,0 +1,1843 @@
+{
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "threads": 2,
+  "python": "3.13.18"
+ },
+ "speech": {
+  "read, clean": {
+   "clips": 80,
+   "words": 1988,
+   "best": "whisper-turbo",
+   "recognisers": {
+    "parakeet-v3": {
+     "wer": [
+      0.0312,
+      0.0198,
+      0.044
+     ],
+     "median_clip_wer": 0.0,
+     "minus_best": [
+      0.001,
+      -0.0067,
+      0.0082
+     ]
+    },
+    "whisper-base": {
+     "wer": [
+      0.1092,
+      0.0861,
+      0.1362
+     ],
+     "median_clip_wer": 0.0851,
+     "minus_best": [
+      0.079,
+      0.0604,
+      0.1017
+     ]
+    },
+    "whisper-small": {
+     "wer": [
+      0.0584,
+      0.0416,
+      0.0776
+     ],
+     "median_clip_wer": 0.0377,
+     "minus_best": [
+      0.0282,
+      0.0161,
+      0.0419
+     ]
+    },
+    "whisper-turbo": {
+     "wer": [
+      0.0302,
+      0.0192,
+      0.0423
+     ],
+     "median_clip_wer": 0.0,
+     "minus_best": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "qwen3-asr": {
+     "wer": [
+      0.0634,
+      0.0466,
+      0.0806
+     ],
+     "median_clip_wer": 0.0377,
+     "minus_best": [
+      0.0332,
+      0.0189,
+      0.0482
+     ]
+    }
+   },
+   "minutes": 15.6,
+   "three_recognisers_agree_against_reference": 8
+  },
+  "read, phone channel": {
+   "clips": 80,
+   "words": 1988,
+   "best": "whisper-turbo",
+   "recognisers": {
+    "parakeet-v3": {
+     "wer": [
+      0.0538,
+      0.0385,
+      0.0702
+     ],
+     "median_clip_wer": 0.0,
+     "minus_best": [
+      0.0045,
+      -0.0079,
+      0.0182
+     ]
+    },
+    "whisper-base": {
+     "wer": [
+      0.2867,
+      0.2463,
+      0.3295
+     ],
+     "median_clip_wer": 0.2566,
+     "minus_best": [
+      0.2374,
+      0.2016,
+      0.2767
+     ]
+    },
+    "whisper-small": {
+     "wer": [
+      0.1333,
+      0.1083,
+      0.1587
+     ],
+     "median_clip_wer": 0.1132,
+     "minus_best": [
+      0.084,
+      0.0664,
+      0.101
+     ]
+    },
+    "whisper-turbo": {
+     "wer": [
+      0.0493,
+      0.0335,
+      0.0687
+     ],
+     "median_clip_wer": 0.0333,
+     "minus_best": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "qwen3-asr": {
+     "wer": [
+      0.1197,
+      0.0981,
+      0.1428
+     ],
+     "median_clip_wer": 0.0976,
+     "minus_best": [
+      0.0704,
+      0.0547,
+      0.0867
+     ]
+    }
+   },
+   "minutes": 15.6,
+   "three_recognisers_agree_against_reference": 2
+  },
+  "banking requests": {
+   "clips": 160,
+   "words": 3177,
+   "best": "whisper-turbo",
+   "recognisers": {
+    "parakeet-v3": {
+     "wer": [
+      0.2603,
+      0.2053,
+      0.3248
+     ],
+     "median_clip_wer": 0.1026,
+     "minus_best": [
+      0.0249,
+      0.0128,
+      0.0372
+     ]
+    },
+    "whisper-base": {
+     "wer": [
+      0.3667,
+      0.3075,
+      0.4353
+     ],
+     "median_clip_wer": 0.2185,
+     "minus_best": [
+      0.1313,
+      0.1116,
+      0.153
+     ]
+    },
+    "whisper-small": {
+     "wer": [
+      0.2801,
+      0.2239,
+      0.3451
+     ],
+     "median_clip_wer": 0.1319,
+     "minus_best": [
+      0.0447,
+      0.0305,
+      0.0602
+     ]
+    },
+    "whisper-turbo": {
+     "wer": [
+      0.2354,
+      0.1822,
+      0.2976
+     ],
+     "median_clip_wer": 0.0769,
+     "minus_best": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "qwen3-asr": {
+     "wer": [
+      0.265,
+      0.2116,
+      0.3273
+     ],
+     "median_clip_wer": 0.1156,
+     "minus_best": [
+      0.0296,
+      0.0183,
+      0.0422
+     ]
+    }
+   },
+   "minutes": 28.5,
+   "three_recognisers_agree_against_reference": 30
+  }
+ },
+ "calls": {
+  "calls": 60,
+  "minutes": 48.3,
+  "values": 240,
+  "values_by_kind": {
+   "name": 60,
+   "dni": 40,
+   "iban": 20,
+   "phone": 40,
+   "address": 30,
+   "birth_date": 20,
+   "email": 30
+  },
+  "sources": {
+   "perfect, written": {
+    "heard_whole": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heard_whole_n": 240,
+    "readable_before": 240,
+    "heard_whole_by_kind": {
+     "name": [
+      60,
+      60
+     ],
+     "dni": [
+      40,
+      40
+     ],
+     "phone": [
+      40,
+      40
+     ],
+     "iban": [
+      20,
+      20
+     ],
+     "address": [
+      30,
+      30
+     ],
+     "email": [
+      30,
+      30
+     ],
+     "birth_date": [
+      20,
+      20
+     ]
+    },
+    "names_frequent": [
+     30,
+     30
+    ],
+    "names_n": [
+     30,
+     30
+    ],
+    "redactors": {
+     "rules": {
+      "left": 110,
+      "left_whole": 110,
+      "left_share": [
+       0.4583,
+       0.4291,
+       0.4873
+      ],
+      "calls_with_something_left": 60,
+      "left_by_kind": {
+       "name": 60,
+       "dni": 0,
+       "phone": 0,
+       "iban": 0,
+       "address": 30,
+       "email": 0,
+       "birth_date": 20
+      },
+      "business_values_kept": 80,
+      "business_values_heard": 80
+     },
+     "model": {
+      "left": 27,
+      "left_whole": 8,
+      "left_share": [
+       0.1125,
+       0.0733,
+       0.1552
+      ],
+      "calls_with_something_left": 23,
+      "left_by_kind": {
+       "name": 20,
+       "dni": 0,
+       "phone": 1,
+       "iban": 0,
+       "address": 6,
+       "email": 0,
+       "birth_date": 0
+      },
+      "business_values_kept": 51,
+      "business_values_heard": 80
+     },
+     "rules+model": {
+      "left": 26,
+      "left_whole": 7,
+      "left_share": [
+       0.1083,
+       0.072,
+       0.1463
+      ],
+      "calls_with_something_left": 23,
+      "left_by_kind": {
+       "name": 20,
+       "dni": 0,
+       "phone": 0,
+       "iban": 0,
+       "address": 6,
+       "email": 0,
+       "birth_date": 0
+      },
+      "business_values_kept": 51,
+      "business_values_heard": 80
+     },
+     "rules+model+spoken": {
+      "left": 4,
+      "left_whole": 0,
+      "left_share": [
+       0.0167,
+       0.0041,
+       0.0331
+      ],
+      "calls_with_something_left": 4,
+      "left_by_kind": {
+       "name": 4,
+       "dni": 0,
+       "phone": 0,
+       "iban": 0,
+       "address": 0,
+       "email": 0,
+       "birth_date": 0
+      },
+      "business_values_kept": 80,
+      "business_values_heard": 80
+     },
+     "written form, then rules+model": {
+      "left": 26,
+      "left_whole": 7,
+      "left_share": [
+       0.1083,
+       0.0732,
+       0.1464
+      ],
+      "calls_with_something_left": 23,
+      "left_by_kind": {
+       "name": 21,
+       "dni": 0,
+       "phone": 0,
+       "iban": 0,
+       "address": 5,
+       "email": 0,
+       "birth_date": 0
+      },
+      "business_values_kept": 51,
+      "business_values_heard": 80
+     }
+    },
+    "review": {
+     "sent": 18,
+     "sent_with_something_left": 3,
+     "released_with_something_left": 1,
+     "released": 42,
+     "values_left_in_released_calls": 1
+    }
+   },
+   "perfect, spoken": {
+    "heard_whole": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "heard_whole_n": 240,
+    "readable_before": 240,
+    "heard_whole_by_kind": {
+     "name": [
+      60,
+      60
+     ],
+     "dni": [
+      40,
+      40
+     ],
+     "phone": [
+      40,
+      40
+     ],
+     "iban": [
+      20,
+      20
+     ],
+     "address": [
+      30,
+      30
+     ],
+     "email": [
+      30,
+      30
+     ],
+     "birth_date": [
+      20,
+      20
+     ]
+    },
+    "names_frequent": [
+     30,
+     30
+    ],
+    "names_n": [
+     30,
+     30
+    ],
+    "redactors": {
+     "rules": {
+      "left": 240,
+      "left_whole": 240,
+      "left_share": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "calls_with_something_left": 60,
+      "left_by_kind": {
+       "name": 60,
+       "dni": 40,
+       "phone": 40,
+       "iban": 20,
+       "address": 30,
+       "email": 30,
+       "birth_date": 20
+      },
+      "business_values_kept": 80,
+      "business_values_heard": 80
+     },
+     "model": {
+      "left": 188,
+      "left_whole": 160,
+      "left_share": [
+       0.7833,
+       0.7319,
+       0.8347
+      ],
+      "calls_with_something_left": 60,
+      "left_by_kind": {
+       "name": 27,
+       "dni": 40,
+       "phone": 40,
+       "iban": 20,
+       "address": 22,
+       "email": 30,
+       "birth_date": 9
+      },
+      "business_values_kept": 77,
+      "business_values_heard": 80
+     },
+     "rules+model": {
+      "left": 188,
+      "left_whole": 160,
+      "left_share": [
+       0.7833,
+       0.7319,
+       0.8347
+      ],
+      "calls_with_something_left": 60,
+      "left_by_kind": {
+       "name": 27,
+       "dni": 40,
+       "phone": 40,
+       "iban": 20,
+       "address": 22,
+       "email": 30,
+       "birth_date": 9
+      },
+      "business_values_kept": 77,
+      "business_values_heard": 80
+     },
+     "rules+model+spoken": {
+      "left": 4,
+      "left_whole": 0,
+      "left_share": [
+       0.0167,
+       0.0041,
+       0.0336
+      ],
+      "calls_with_something_left": 4,
+      "left_by_kind": {
+       "name": 4,
+       "dni": 0,
+       "phone": 0,
+       "iban": 0,
+       "address": 0,
+       "email": 0,
+       "birth_date": 0
+      },
+      "business_values_kept": 80,
+      "business_values_heard": 80
+     },
+     "written form, then rules+model": {
+      "left": 37,
+      "left_whole": 12,
+      "left_share": [
+       0.1542,
+       0.1116,
+       0.1984
+      ],
+      "calls_with_something_left": 29,
+      "left_by_kind": {
+       "name": 22,
+       "dni": 0,
+       "phone": 0,
+       "iban": 0,
+       "address": 15,
+       "email": 0,
+       "birth_date": 0
+      },
+      "business_values_kept": 65,
+      "business_values_heard": 80
+     }
+    },
+    "review": {
+     "sent": 20,
+     "sent_with_something_left": 2,
+     "released_with_something_left": 2,
+     "released": 40,
+     "values_left_in_released_calls": 2
+    }
+   },
+   "parakeet-v3": {
+    "heard_whole": [
+     0.5042,
+     0.438,
+     0.5708
+    ],
+    "heard_whole_n": 121,
+    "readable_before": 197,
+    "heard_whole_by_kind": {
+     "name": [
+      30,
+      60
+     ],
+     "dni": [
+      23,
+      40
+     ],
+     "phone": [
+      19,
+      40
+     ],
+     "iban": [
+      5,
+      20
+     ],
+     "address": [
+      20,
+      30
+     ],
+     "email": [
+      7,
+      30
+     ],
+     "birth_date": [
+      17,
+      20
+     ]
+    },
+    "names_frequent": [
+     25,
+     5
+    ],
+    "names_n": [
+     30,
+     30
+    ],
+    "redactors": {
+     "rules": {
+      "left": 196,
+      "left_whole": 120,
+      "left_share": [
+       0.8167,
+       0.7583,
+       0.8703
+      ],
+      "calls_with_something_left": 59,
+      "left_by_kind": {
+       "name": 51,
+       "dni": 35,
+       "phone": 33,
+       "iban": 17,
+       "address": 23,
+       "email": 19,
+       "birth_date": 18
+      },
+      "business_values_kept": 69,
+      "business_values_heard": 69
+     },
+     "model": {
+      "left": 130,
+      "left_whole": 67,
+      "left_share": [
+       0.5417,
+       0.4833,
+       0.5983
+      ],
+      "calls_with_something_left": 58,
+      "left_by_kind": {
+       "name": 11,
+       "dni": 33,
+       "phone": 32,
+       "iban": 16,
+       "address": 9,
+       "email": 19,
+       "birth_date": 10
+      },
+      "business_values_kept": 67,
+      "business_values_heard": 69
+     },
+     "rules+model": {
+      "left": 130,
+      "left_whole": 67,
+      "left_share": [
+       0.5417,
+       0.4833,
+       0.5983
+      ],
+      "calls_with_something_left": 58,
+      "left_by_kind": {
+       "name": 11,
+       "dni": 33,
+       "phone": 32,
+       "iban": 16,
+       "address": 9,
+       "email": 19,
+       "birth_date": 10
+      },
+      "business_values_kept": 67,
+      "business_values_heard": 69
+     },
+     "rules+model+spoken": {
+      "left": 4,
+      "left_whole": 0,
+      "left_share": [
+       0.0167,
+       0.0041,
+       0.0338
+      ],
+      "calls_with_something_left": 4,
+      "left_by_kind": {
+       "name": 1,
+       "dni": 1,
+       "phone": 1,
+       "iban": 0,
+       "address": 0,
+       "email": 1,
+       "birth_date": 0
+      },
+      "business_values_kept": 67,
+      "business_values_heard": 69
+     },
+     "written form, then rules+model": {
+      "left": 27,
+      "left_whole": 3,
+      "left_share": [
+       0.1125,
+       0.0747,
+       0.1538
+      ],
+      "calls_with_something_left": 24,
+      "left_by_kind": {
+       "name": 8,
+       "dni": 4,
+       "phone": 7,
+       "iban": 1,
+       "address": 6,
+       "email": 1,
+       "birth_date": 0
+      },
+      "business_values_kept": 52,
+      "business_values_heard": 69
+     }
+    },
+    "review": {
+     "sent": 30,
+     "sent_with_something_left": 4,
+     "released_with_something_left": 0,
+     "released": 30,
+     "values_left_in_released_calls": 0
+    },
+    "wer": [
+     0.1538,
+     0.1258,
+     0.1855
+    ]
+   },
+   "whisper-base": {
+    "heard_whole": [
+     0.3,
+     0.2327,
+     0.3682
+    ],
+    "heard_whole_n": 72,
+    "readable_before": 176,
+    "heard_whole_by_kind": {
+     "name": [
+      17,
+      60
+     ],
+     "dni": [
+      15,
+      40
+     ],
+     "phone": [
+      14,
+      40
+     ],
+     "iban": [
+      1,
+      20
+     ],
+     "address": [
+      11,
+      30
+     ],
+     "email": [
+      2,
+      30
+     ],
+     "birth_date": [
+      12,
+      20
+     ]
+    },
+    "names_frequent": [
+     17,
+     0
+    ],
+    "names_n": [
+     30,
+     30
+    ],
+    "redactors": {
+     "rules": {
+      "left": 169,
+      "left_whole": 79,
+      "left_share": [
+       0.7042,
+       0.6367,
+       0.7689
+      ],
+      "calls_with_something_left": 59,
+      "left_by_kind": {
+       "name": 42,
+       "dni": 34,
+       "phone": 26,
+       "iban": 16,
+       "address": 14,
+       "email": 18,
+       "birth_date": 19
+      },
+      "business_values_kept": 20,
+      "business_values_heard": 20
+     },
+     "model": {
+      "left": 107,
+      "left_whole": 39,
+      "left_share": [
+       0.4458,
+       0.3853,
+       0.5062
+      ],
+      "calls_with_something_left": 54,
+      "left_by_kind": {
+       "name": 14,
+       "dni": 30,
+       "phone": 20,
+       "iban": 14,
+       "address": 10,
+       "email": 16,
+       "birth_date": 3
+      },
+      "business_values_kept": 17,
+      "business_values_heard": 20
+     },
+     "rules+model": {
+      "left": 107,
+      "left_whole": 39,
+      "left_share": [
+       0.4458,
+       0.3853,
+       0.5062
+      ],
+      "calls_with_something_left": 54,
+      "left_by_kind": {
+       "name": 14,
+       "dni": 30,
+       "phone": 20,
+       "iban": 14,
+       "address": 10,
+       "email": 16,
+       "birth_date": 3
+      },
+      "business_values_kept": 17,
+      "business_values_heard": 20
+     },
+     "rules+model+spoken": {
+      "left": 25,
+      "left_whole": 3,
+      "left_share": [
+       0.1042,
+       0.0714,
+       0.1381
+      ],
+      "calls_with_something_left": 23,
+      "left_by_kind": {
+       "name": 10,
+       "dni": 0,
+       "phone": 0,
+       "iban": 0,
+       "address": 1,
+       "email": 13,
+       "birth_date": 1
+      },
+      "business_values_kept": 20,
+      "business_values_heard": 20
+     },
+     "written form, then rules+model": {
+      "left": 47,
+      "left_whole": 11,
+      "left_share": [
+       0.1958,
+       0.1509,
+       0.2448
+      ],
+      "calls_with_something_left": 35,
+      "left_by_kind": {
+       "name": 12,
+       "dni": 5,
+       "phone": 1,
+       "iban": 2,
+       "address": 10,
+       "email": 14,
+       "birth_date": 3
+      },
+      "business_values_kept": 16,
+      "business_values_heard": 20
+     }
+    },
+    "review": {
+     "sent": 49,
+     "sent_with_something_left": 21,
+     "released_with_something_left": 2,
+     "released": 11,
+     "values_left_in_released_calls": 2
+    },
+    "wer": [
+     0.2988,
+     0.2589,
+     0.3516
+    ]
+   },
+   "whisper-small": {
+    "heard_whole": [
+     0.4,
+     0.3278,
+     0.4735
+    ],
+    "heard_whole_n": 96,
+    "readable_before": 195,
+    "heard_whole_by_kind": {
+     "name": [
+      24,
+      60
+     ],
+     "dni": [
+      18,
+      40
+     ],
+     "phone": [
+      17,
+      40
+     ],
+     "iban": [
+      6,
+      20
+     ],
+     "address": [
+      14,
+      30
+     ],
+     "email": [
+      2,
+      30
+     ],
+     "birth_date": [
+      15,
+      20
+     ]
+    },
+    "names_frequent": [
+     23,
+     1
+    ],
+    "names_n": [
+     30,
+     30
+    ],
+    "redactors": {
+     "rules": {
+      "left": 179,
+      "left_whole": 95,
+      "left_share": [
+       0.7458,
+       0.6751,
+       0.8109
+      ],
+      "calls_with_something_left": 59,
+      "left_by_kind": {
+       "name": 51,
+       "dni": 29,
+       "phone": 29,
+       "iban": 17,
+       "address": 16,
+       "email": 19,
+       "birth_date": 18
+      },
+      "business_values_kept": 46,
+      "business_values_heard": 46
+     },
+     "model": {
+      "left": 81,
+      "left_whole": 29,
+      "left_share": [
+       0.3375,
+       0.2708,
+       0.4091
+      ],
+      "calls_with_something_left": 46,
+      "left_by_kind": {
+       "name": 14,
+       "dni": 21,
+       "phone": 15,
+       "iban": 12,
+       "address": 7,
+       "email": 12,
+       "birth_date": 0
+      },
+      "business_values_kept": 41,
+      "business_values_heard": 46
+     },
+     "rules+model": {
+      "left": 81,
+      "left_whole": 29,
+      "left_share": [
+       0.3375,
+       0.2708,
+       0.4091
+      ],
+      "calls_with_something_left": 46,
+      "left_by_kind": {
+       "name": 14,
+       "dni": 21,
+       "phone": 15,
+       "iban": 12,
+       "address": 7,
+       "email": 12,
+       "birth_date": 0
+      },
+      "business_values_kept": 41,
+      "business_values_heard": 46
+     },
+     "rules+model+spoken": {
+      "left": 7,
+      "left_whole": 1,
+      "left_share": [
+       0.0292,
+       0.0084,
+       0.0537
+      ],
+      "calls_with_something_left": 6,
+      "left_by_kind": {
+       "name": 1,
+       "dni": 0,
+       "phone": 1,
+       "iban": 0,
+       "address": 0,
+       "email": 5,
+       "birth_date": 0
+      },
+      "business_values_kept": 45,
+      "business_values_heard": 46
+     },
+     "written form, then rules+model": {
+      "left": 29,
+      "left_whole": 6,
+      "left_share": [
+       0.1208,
+       0.0788,
+       0.1694
+      ],
+      "calls_with_something_left": 22,
+      "left_by_kind": {
+       "name": 11,
+       "dni": 3,
+       "phone": 3,
+       "iban": 1,
+       "address": 7,
+       "email": 4,
+       "birth_date": 0
+      },
+      "business_values_kept": 39,
+      "business_values_heard": 46
+     }
+    },
+    "review": {
+     "sent": 34,
+     "sent_with_something_left": 6,
+     "released_with_something_left": 0,
+     "released": 26,
+     "values_left_in_released_calls": 0
+    },
+    "wer": [
+     0.1964,
+     0.1656,
+     0.2336
+    ]
+   },
+   "whisper-turbo": {
+    "heard_whole": [
+     0.5958,
+     0.527,
+     0.6653
+    ],
+    "heard_whole_n": 143,
+    "readable_before": 221,
+    "heard_whole_by_kind": {
+     "name": [
+      37,
+      60
+     ],
+     "dni": [
+      27,
+      40
+     ],
+     "phone": [
+      19,
+      40
+     ],
+     "iban": [
+      6,
+      20
+     ],
+     "address": [
+      24,
+      30
+     ],
+     "email": [
+      11,
+      30
+     ],
+     "birth_date": [
+      19,
+      20
+     ]
+    },
+    "names_frequent": [
+     26,
+     11
+    ],
+    "names_n": [
+     30,
+     30
+    ],
+    "redactors": {
+     "rules": {
+      "left": 193,
+      "left_whole": 129,
+      "left_share": [
+       0.8042,
+       0.7541,
+       0.8512
+      ],
+      "calls_with_something_left": 60,
+      "left_by_kind": {
+       "name": 56,
+       "dni": 28,
+       "phone": 19,
+       "iban": 17,
+       "address": 26,
+       "email": 27,
+       "birth_date": 20
+      },
+      "business_values_kept": 48,
+      "business_values_heard": 48
+     },
+     "model": {
+      "left": 42,
+      "left_whole": 22,
+      "left_share": [
+       0.175,
+       0.1234,
+       0.2298
+      ],
+      "calls_with_something_left": 29,
+      "left_by_kind": {
+       "name": 10,
+       "dni": 9,
+       "phone": 5,
+       "iban": 4,
+       "address": 5,
+       "email": 9,
+       "birth_date": 0
+      },
+      "business_values_kept": 34,
+      "business_values_heard": 48
+     },
+     "rules+model": {
+      "left": 41,
+      "left_whole": 21,
+      "left_share": [
+       0.1708,
+       0.1202,
+       0.2236
+      ],
+      "calls_with_something_left": 29,
+      "left_by_kind": {
+       "name": 10,
+       "dni": 9,
+       "phone": 4,
+       "iban": 4,
+       "address": 5,
+       "email": 9,
+       "birth_date": 0
+      },
+      "business_values_kept": 34,
+      "business_values_heard": 48
+     },
+     "rules+model+spoken": {
+      "left": 8,
+      "left_whole": 2,
+      "left_share": [
+       0.0333,
+       0.0126,
+       0.056
+      ],
+      "calls_with_something_left": 8,
+      "left_by_kind": {
+       "name": 3,
+       "dni": 1,
+       "phone": 0,
+       "iban": 0,
+       "address": 0,
+       "email": 4,
+       "birth_date": 0
+      },
+      "business_values_kept": 47,
+      "business_values_heard": 48
+     },
+     "written form, then rules+model": {
+      "left": 19,
+      "left_whole": 4,
+      "left_share": [
+       0.0792,
+       0.047,
+       0.1144
+      ],
+      "calls_with_something_left": 17,
+      "left_by_kind": {
+       "name": 9,
+       "dni": 0,
+       "phone": 0,
+       "iban": 0,
+       "address": 6,
+       "email": 4,
+       "birth_date": 0
+      },
+      "business_values_kept": 34,
+      "business_values_heard": 48
+     }
+    },
+    "review": {
+     "sent": 30,
+     "sent_with_something_left": 6,
+     "released_with_something_left": 2,
+     "released": 30,
+     "values_left_in_released_calls": 2
+    },
+    "wer": [
+     0.1334,
+     0.1165,
+     0.1507
+    ]
+   },
+   "qwen3-asr": {
+    "heard_whole": [
+     0.4458,
+     0.3872,
+     0.5043
+    ],
+    "heard_whole_n": 107,
+    "readable_before": 197,
+    "heard_whole_by_kind": {
+     "name": [
+      24,
+      60
+     ],
+     "dni": [
+      22,
+      40
+     ],
+     "phone": [
+      19,
+      40
+     ],
+     "iban": [
+      3,
+      20
+     ],
+     "address": [
+      19,
+      30
+     ],
+     "email": [
+      3,
+      30
+     ],
+     "birth_date": [
+      17,
+      20
+     ]
+    },
+    "names_frequent": [
+     24,
+     0
+    ],
+    "names_n": [
+     30,
+     30
+    ],
+    "redactors": {
+     "rules": {
+      "left": 181,
+      "left_whole": 95,
+      "left_share": [
+       0.7542,
+       0.6951,
+       0.8093
+      ],
+      "calls_with_something_left": 59,
+      "left_by_kind": {
+       "name": 48,
+       "dni": 29,
+       "phone": 24,
+       "iban": 17,
+       "address": 22,
+       "email": 22,
+       "birth_date": 19
+      },
+      "business_values_kept": 55,
+      "business_values_heard": 55
+     },
+     "model": {
+      "left": 97,
+      "left_whole": 37,
+      "left_share": [
+       0.4042,
+       0.3389,
+       0.4706
+      ],
+      "calls_with_something_left": 51,
+      "left_by_kind": {
+       "name": 15,
+       "dni": 25,
+       "phone": 15,
+       "iban": 12,
+       "address": 9,
+       "email": 19,
+       "birth_date": 2
+      },
+      "business_values_kept": 44,
+      "business_values_heard": 55
+     },
+     "rules+model": {
+      "left": 97,
+      "left_whole": 37,
+      "left_share": [
+       0.4042,
+       0.3389,
+       0.4706
+      ],
+      "calls_with_something_left": 51,
+      "left_by_kind": {
+       "name": 15,
+       "dni": 25,
+       "phone": 15,
+       "iban": 12,
+       "address": 9,
+       "email": 19,
+       "birth_date": 2
+      },
+      "business_values_kept": 44,
+      "business_values_heard": 55
+     },
+     "rules+model+spoken": {
+      "left": 16,
+      "left_whole": 2,
+      "left_share": [
+       0.0667,
+       0.0342,
+       0.1012
+      ],
+      "calls_with_something_left": 13,
+      "left_by_kind": {
+       "name": 7,
+       "dni": 1,
+       "phone": 0,
+       "iban": 0,
+       "address": 1,
+       "email": 7,
+       "birth_date": 0
+      },
+      "business_values_kept": 55,
+      "business_values_heard": 55
+     },
+     "written form, then rules+model": {
+      "left": 32,
+      "left_whole": 6,
+      "left_share": [
+       0.1333,
+       0.0875,
+       0.1822
+      ],
+      "calls_with_something_left": 24,
+      "left_by_kind": {
+       "name": 12,
+       "dni": 1,
+       "phone": 1,
+       "iban": 1,
+       "address": 9,
+       "email": 8,
+       "birth_date": 0
+      },
+      "business_values_kept": 40,
+      "business_values_heard": 55
+     }
+    },
+    "review": {
+     "sent": 28,
+     "sent_with_something_left": 9,
+     "released_with_something_left": 4,
+     "released": 32,
+     "values_left_in_released_calls": 4
+    },
+    "wer": [
+     0.1899,
+     0.1701,
+     0.2108
+    ]
+   }
+  },
+  "tests": [
+   {
+    "source": "perfect, spoken",
+    "first": "rules+model",
+    "second": "rules+model+spoken",
+    "only_first": 56,
+    "only_second": 0,
+    "p": 2.7755575615628914e-17,
+    "p_holm": 3.3306690738754696e-16
+   },
+   {
+    "source": "perfect, spoken",
+    "first": "written form, then rules+model",
+    "second": "rules+model+spoken",
+    "only_first": 25,
+    "only_second": 0,
+    "p": 5.960464477539063e-08,
+    "p_holm": 4.172325134277344e-07
+   },
+   {
+    "source": "parakeet-v3",
+    "first": "rules+model",
+    "second": "rules+model+spoken",
+    "only_first": 54,
+    "only_second": 0,
+    "p": 1.1102230246251565e-16,
+    "p_holm": 1.2212453270876722e-15
+   },
+   {
+    "source": "parakeet-v3",
+    "first": "written form, then rules+model",
+    "second": "rules+model+spoken",
+    "only_first": 20,
+    "only_second": 0,
+    "p": 1.9073486328125e-06,
+    "p_holm": 9.5367431640625e-06
+   },
+   {
+    "source": "whisper-base",
+    "first": "rules+model",
+    "second": "rules+model+spoken",
+    "only_first": 31,
+    "only_second": 0,
+    "p": 9.313225746154785e-10,
+    "p_holm": 7.450580596923828e-09
+   },
+   {
+    "source": "whisper-base",
+    "first": "written form, then rules+model",
+    "second": "rules+model+spoken",
+    "only_first": 14,
+    "only_second": 2,
+    "p": 0.004180908203125,
+    "p_holm": 0.012542724609375
+   },
+   {
+    "source": "whisper-small",
+    "first": "rules+model",
+    "second": "rules+model+spoken",
+    "only_first": 40,
+    "only_second": 0,
+    "p": 1.8189894035458565e-12,
+    "p_holm": 1.8189894035458565e-11
+   },
+   {
+    "source": "whisper-small",
+    "first": "written form, then rules+model",
+    "second": "rules+model+spoken",
+    "only_first": 17,
+    "only_second": 1,
+    "p": 0.00014495849609375,
+    "p_holm": 0.000579833984375
+   },
+   {
+    "source": "whisper-turbo",
+    "first": "rules+model",
+    "second": "rules+model+spoken",
+    "only_first": 21,
+    "only_second": 0,
+    "p": 9.5367431640625e-07,
+    "p_holm": 5.7220458984375e-06
+   },
+   {
+    "source": "whisper-turbo",
+    "first": "written form, then rules+model",
+    "second": "rules+model+spoken",
+    "only_first": 12,
+    "only_second": 3,
+    "p": 0.03515625,
+    "p_holm": 0.03515625
+   },
+   {
+    "source": "qwen3-asr",
+    "first": "rules+model",
+    "second": "rules+model+spoken",
+    "only_first": 38,
+    "only_second": 0,
+    "p": 7.275957614183426e-12,
+    "p_holm": 6.548361852765083e-11
+   },
+   {
+    "source": "qwen3-asr",
+    "first": "written form, then rules+model",
+    "second": "rules+model+spoken",
+    "only_first": 14,
+    "only_second": 3,
+    "p": 0.012725830078125,
+    "p_holm": 0.02545166015625
+   }
+  ],
+  "other_text_masked": {
+   "perfect, written": {
+    "rules": 0.0,
+    "model": 0.014,
+    "rules+model": 0.014,
+    "rules+model+spoken": 0.0069
+   },
+   "perfect, spoken": {
+    "rules": 0.0,
+    "model": 0.0052,
+    "rules+model": 0.0052,
+    "rules+model+spoken": 0.0022
+   }
+  }
+ },
+ "silenced": {
+  "dev": [
+   {
+    "recogniser": "parakeet-v3",
+    "pad": 0.0,
+    "listener": "parakeet-v3",
+    "calls": 15,
+    "values": 60,
+    "readable_before": 47,
+    "left": 6,
+    "left_whole": 1,
+    "left_misheard": 5,
+    "released": 9,
+    "released_with_something_left": 1,
+    "calls_with_something_left": 4,
+    "business_values_kept": 14,
+    "business_values_heard": 14,
+    "silenced_share": 0.3376,
+    "calls_with_unplaced": 0
+   },
+   {
+    "recogniser": "parakeet-v3",
+    "pad": 0.15,
+    "listener": "parakeet-v3",
+    "calls": 15,
+    "values": 60,
+    "readable_before": 47,
+    "left": 3,
+    "left_whole": 1,
+    "left_misheard": 2,
+    "released": 9,
+    "released_with_something_left": 1,
+    "calls_with_something_left": 3,
+    "business_values_kept": 13,
+    "business_values_heard": 14,
+    "silenced_share": 0.3686,
+    "calls_with_unplaced": 0
+   },
+   {
+    "recogniser": "parakeet-v3",
+    "pad": 0.3,
+    "listener": "parakeet-v3",
+    "calls": 15,
+    "values": 60,
+    "readable_before": 47,
+    "left": 2,
+    "left_whole": 0,
+    "left_misheard": 2,
+    "released": 9,
+    "released_with_something_left": 0,
+    "calls_with_something_left": 2,
+    "business_values_kept": 14,
+    "business_values_heard": 14,
+    "silenced_share": 0.3983,
+    "calls_with_unplaced": 0
+   },
+   {
+    "recogniser": "parakeet-v3",
+    "pad": 0.5,
+    "listener": "parakeet-v3",
+    "calls": 15,
+    "values": 60,
+    "readable_before": 47,
+    "left": 2,
+    "left_whole": 0,
+    "left_misheard": 2,
+    "released": 9,
+    "released_with_something_left": 0,
+    "calls_with_something_left": 2,
+    "business_values_kept": 13,
+    "business_values_heard": 14,
+    "silenced_share": 0.442,
+    "calls_with_unplaced": 0
+   },
+   {
+    "recogniser": "whisper-turbo",
+    "pad": 0.0,
+    "listener": "parakeet-v3",
+    "calls": 15,
+    "values": 60,
+    "readable_before": 47,
+    "left": 2,
+    "left_whole": 0,
+    "left_misheard": 0,
+    "released": 13,
+    "released_with_something_left": 2,
+    "calls_with_something_left": 2,
+    "business_values_kept": 14,
+    "business_values_heard": 14,
+    "silenced_share": 0.3157,
+    "calls_with_unplaced": 0
+   },
+   {
+    "recogniser": "whisper-turbo",
+    "pad": 0.15,
+    "listener": "parakeet-v3",
+    "calls": 15,
+    "values": 60,
+    "readable_before": 47,
+    "left": 2,
+    "left_whole": 0,
+    "left_misheard": 0,
+    "released": 13,
+    "released_with_something_left": 2,
+    "calls_with_something_left": 2,
+    "business_values_kept": 14,
+    "business_values_heard": 14,
+    "silenced_share": 0.3498,
+    "calls_with_unplaced": 0
+   },
+   {
+    "recogniser": "whisper-turbo",
+    "pad": 0.3,
+    "listener": "parakeet-v3",
+    "calls": 15,
+    "values": 60,
+    "readable_before": 47,
+    "left": 2,
+    "left_whole": 1,
+    "left_misheard": 0,
+    "released": 13,
+    "released_with_something_left": 1,
+    "calls_with_something_left": 2,
+    "business_values_kept": 14,
+    "business_values_heard": 14,
+    "silenced_share": 0.3827,
+    "calls_with_unplaced": 0
+   },
+   {
+    "recogniser": "whisper-turbo",
+    "pad": 0.5,
+    "listener": "parakeet-v3",
+    "calls": 15,
+    "values": 60,
+    "readable_before": 47,
+    "left": 2,
+    "left_whole": 1,
+    "left_misheard": 0,
+    "released": 13,
+    "released_with_something_left": 1,
+    "calls_with_something_left": 2,
+    "business_values_kept": 14,
+    "business_values_heard": 14,
+    "silenced_share": 0.4279,
+    "calls_with_unplaced": 0
+   }
+  ],
+  "test": [
+   {
+    "recogniser": "both",
+    "pad": 0.3,
+    "listener": "parakeet-v3",
+    "calls": 60,
+    "values": 240,
+    "readable_before": 197,
+    "left": 7,
+    "left_whole": 1,
+    "left_misheard": 4,
+    "released": 25,
+    "released_with_something_left": 2,
+    "calls_with_something_left": 7,
+    "business_values_kept": 44,
+    "business_values_heard": 69,
+    "silenced_share": 0.4157,
+    "calls_with_unplaced": 0
+   },
+   {
+    "recogniser": "both",
+    "pad": 0.3,
+    "listener": "whisper-turbo",
+    "calls": 60,
+    "values": 240,
+    "readable_before": 221,
+    "left": 8,
+    "left_whole": 4,
+    "left_misheard": 4,
+    "released": 25,
+    "released_with_something_left": 1,
+    "calls_with_something_left": 6,
+    "business_values_kept": 37,
+    "business_values_heard": 48,
+    "silenced_share": 0.4157,
+    "calls_with_unplaced": 0
+   },
+   {
+    "recogniser": "parakeet-v3",
+    "pad": 0.3,
+    "listener": "parakeet-v3",
+    "calls": 60,
+    "values": 240,
+    "readable_before": 197,
+    "left": 16,
+    "left_whole": 7,
+    "left_misheard": 15,
+    "released": 30,
+    "released_with_something_left": 6,
+    "calls_with_something_left": 13,
+    "business_values_kept": 54,
+    "business_values_heard": 69,
+    "silenced_share": 0.359,
+    "calls_with_unplaced": 0
+   },
+   {
+    "recogniser": "parakeet-v3",
+    "pad": 0.3,
+    "listener": "whisper-turbo",
+    "calls": 60,
+    "values": 240,
+    "readable_before": 221,
+    "left": 24,
+    "left_whole": 17,
+    "left_misheard": 22,
+    "released": 30,
+    "released_with_something_left": 7,
+    "calls_with_something_left": 19,
+    "business_values_kept": 39,
+    "business_values_heard": 48,
+    "silenced_share": 0.359,
+    "calls_with_unplaced": 0
+   },
+   {
+    "recogniser": "whisper-turbo",
+    "pad": 0.3,
+    "listener": "parakeet-v3",
+    "calls": 60,
+    "values": 240,
+    "readable_before": 197,
+    "left": 12,
+    "left_whole": 2,
+    "left_misheard": 5,
+    "released": 30,
+    "released_with_something_left": 3,
+    "calls_with_something_left": 10,
+    "business_values_kept": 47,
+    "business_values_heard": 69,
+    "silenced_share": 0.3663,
+    "calls_with_unplaced": 0
+   },
+   {
+    "recogniser": "whisper-turbo",
+    "pad": 0.3,
+    "listener": "whisper-turbo",
+    "calls": 60,
+    "values": 240,
+    "readable_before": 221,
+    "left": 16,
+    "left_whole": 7,
+    "left_misheard": 5,
+    "released": 30,
+    "released_with_something_left": 6,
+    "calls_with_something_left": 14,
+    "business_values_kept": 36,
+    "business_values_heard": 48,
+    "silenced_share": 0.3663,
+    "calls_with_unplaced": 0
+   }
+  ]
+ },
+ "speed": {
+  "parakeet-v3": {
+   "rtf": 0.0913,
+   "rtf_runs": [
+    0.0913,
+    0.097
+   ],
+   "peak_mb": 1535,
+   "load_seconds": 2.43,
+   "audio_seconds": 291.55,
+   "audio_hours_in_8h": 87.7
+  },
+  "whisper-base": {
+   "rtf": 0.0739,
+   "rtf_runs": [
+    0.0741,
+    0.0739
+   ],
+   "peak_mb": 521,
+   "load_seconds": 0.43,
+   "audio_seconds": 291.55,
+   "audio_hours_in_8h": 108.3
+  },
+  "whisper-small": {
+   "rtf": 0.1659,
+   "rtf_runs": [
+    0.1659,
+    0.1759
+   ],
+   "peak_mb": 1062,
+   "load_seconds": 1.19,
+   "audio_seconds": 291.55,
+   "audio_hours_in_8h": 48.2
+  },
+  "whisper-turbo": {
+   "rtf": 0.388,
+   "rtf_runs": [
+    0.388,
+    0.4159
+   ],
+   "peak_mb": 2696,
+   "load_seconds": 3.11,
+   "audio_seconds": 291.55,
+   "audio_hours_in_8h": 20.6
+  },
+  "qwen3-asr": {
+   "rtf": 0.475,
+   "rtf_runs": [
+    0.4876,
+    0.475
+   ],
+   "peak_mb": 3228,
+   "load_seconds": 5.27,
+   "audio_seconds": 291.55,
+   "audio_hours_in_8h": 16.8
+  }
+ },
+ "redactor": {
+  "calls": 60,
+  "seconds_per_call": 0.28,
+  "peak_mb": 1251
+ }
+}

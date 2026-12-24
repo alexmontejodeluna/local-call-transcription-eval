@@ -36,7 +36,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{name}: ok")
     elif a.cmd == "run":
         from . import recognisers
-        from .pipeline import Pipeline
+        from .pipeline import AUDIO_NOTE, Pipeline
         from .service import decode
 
         result = Pipeline(recognisers.load(a.recogniser))(decode(a.audio.read_bytes()))
@@ -44,6 +44,7 @@ def main(argv: list[str] | None = None) -> int:
             import soundfile as sf
 
             sf.write(a.out, result.audio, 16000, subtype="PCM_16")
+            print(AUDIO_NOTE, file=sys.stderr)
         print(json.dumps(result.public(), ensure_ascii=False, indent=1))
         return 0 if result.status == "released" else 2
     elif a.cmd == "redact":
@@ -73,6 +74,7 @@ def main(argv: list[str] | None = None) -> int:
             e.silence_study()
         elif a.step == "bench":
             e.bench()
+            e.bench_redactor()
         elif a.step == "report":
             from .report import build
 

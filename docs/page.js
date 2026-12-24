@@ -6,7 +6,7 @@ const NAMES = { "parakeet-v3": "Parakeet v3", "whisper-base": "Whisper base", "w
 let lang = (navigator.language || "en").toLowerCase().startsWith("es") ? "es" : "en";
 const S = { call: 0, name: "whisper-turbo", mode: "none" };
 const N = (x, d = 0) => x.toLocaleString(lang === "es" ? "es-ES" : "en-GB", { minimumFractionDigits: d, maximumFractionDigits: d });
-const P = (x, d = 1) => N(100 * x, d) + (lang === "es" ? " %" : "%");
+const P = (x, d = 1) => N(100 * x, d) + (lang === "es" ? "\u00a0%" : "%");
 const C = M.calls, src = (n) => C.sources[n], sil = (n, l) => M.silenced.test.find((r) => r.recogniser === n && r.listener === l);
 
 const T = {
@@ -15,7 +15,7 @@ const T = {
     h1: "What is left in the call after you take out the personal data?",
     lede: `A company that records its phone calls also records names, ID numbers and bank accounts. I transcribed ${C.calls} invented Spanish calls on a computer with two cores and no GPU, removed the personal data in several ways, and checked what could still be read or heard.`,
     h_listen: "Listen to a call and see what each method misses",
-    p_listen: "The people and their details are invented and the voices are synthetic. The recordings have the bandwidth, codec and background talk of a phone line.",
+    p_listen: "The people and their details are invented and the voices are synthetic. The recordings have the bandwidth, codec and background talk of a phone line. The parcel and the clinic are here because this project misses something in them.",
     pick: "Call", who: "Speech recogniser", how: "Personal data removed with",
     calls: ["Bank account", "Broken parcel", "Dental clinic", "Lost password", "Double charge", "Electricity"],
     modes: { none: "Nothing", ordinary: "Ordinary detectors", project: "This project" },
@@ -29,10 +29,13 @@ const T = {
     left: ["Transcript from", "No removal", "Ordinary detectors", "Digits first, then ordinary", "This project", "Calls with something left"],
     perfect: "Perfect transcript, as spoken",
     n_results: "A recogniser that hears worse also leaves fewer values to find, so compare across a row and not down a column.",
+    h_audio: "A clean transcript is not a clean recording",
+    p_audio: (() => { const r = sil("parakeet-v3", "whisper-turbo"); return `I silenced the masked words in the audio and gave the result to a second recogniser, as someone trying to recover the data would. After Parakeet's transcript, ${r.left} of ${r.values} values came back, and ${r.left_misheard} of them were not even in that transcript: the recogniser had misheard them, so nothing marked them for silencing. The transcript can be released. The recording needs a person to listen first.`; })(),
+    aud: ["Words to silence taken from", "Values recovered by Parakeet", "Values recovered by Whisper turbo", "Share of the audio silenced"], both: "Both recognisers",
     h_speed: "How well and how fast each recogniser works on two CPU cores",
-    p_speed: "Word error rate on real people calling a bank and on the invented calls, share of personal values written without a mistake, and hours of audio one machine gets through in an 8-hour shift.",
-    rec: ["Recogniser", "Errors, real calls", "Errors, invented calls", "Values written right", "Audio per 8 h", "Peak memory"],
-    n_speed: "The real calls are MInDS-14, whose reference transcripts contain mistakes of their own, so its error rates are higher than the true ones.",
+    p_speed: "Word error rate on people reading sentences through a phone channel, disagreement with the published transcripts of real banking requests, share of personal values written without a mistake, and hours of audio one machine gets through in an 8-hour shift.",
+    rec: ["Recogniser", "Errors, phone channel", "Differences, banking requests", "Values written right", "Audio per 8\u00a0h", "Peak memory"],
+    n_speed: "The banking requests are MInDS-14, whose published transcripts were made by speech recognition, so that column is not an error rate.",
     h_limits: "What this does not prove",
     limits: ["The calls with personal data use synthetic voices reading a script. Real callers interrupt, correct themselves and speak over each other.",
       "I wrote both the calls used to develop the rules and the calls used to test them. They share no names, streets or sentences, but they share an author.",
@@ -44,7 +47,7 @@ const T = {
     h1: "¿Qué queda en la llamada después de quitar los datos personales?",
     lede: `Una empresa que graba sus llamadas también graba nombres, DNI y cuentas bancarias. He transcrito ${C.calls} llamadas inventadas en español en un equipo de dos núcleos y sin GPU, he quitado los datos personales de varias formas y he comprobado qué se podía seguir leyendo u oyendo.`,
     h_listen: "Escucha una llamada y mira qué se le escapa a cada método",
-    p_listen: "Las personas y sus datos son inventados y las voces son sintéticas. Las grabaciones tienen el ancho de banda, el códec y las voces de fondo de una línea telefónica.",
+    p_listen: "Las personas y sus datos son inventados y las voces son sintéticas. Las grabaciones tienen el ancho de banda, el códec y las voces de fondo de una línea telefónica. El paquete y la clínica están aquí porque a este proyecto se le escapa algo en ellas.",
     pick: "Llamada", who: "Reconocedor de voz", how: "Datos personales quitados con",
     calls: ["Cuenta bancaria", "Paquete roto", "Clínica dental", "Clave olvidada", "Cobro doble", "Alta de luz"],
     modes: { none: "Nada", ordinary: "Detectores habituales", project: "Este proyecto" },
@@ -58,10 +61,13 @@ const T = {
     left: ["Transcripción de", "Sin quitar nada", "Detectores habituales", "Primero a cifras, luego habituales", "Este proyecto", "Llamadas con algún resto"],
     perfect: "Transcripción perfecta, tal como se dice",
     n_results: "Un reconocedor que oye peor también deja menos datos que encontrar, así que compara dentro de cada fila y no entre filas.",
+    h_audio: "Una transcripción limpia no es una grabación limpia",
+    p_audio: (() => { const r = sil("parakeet-v3", "whisper-turbo"); return `He silenciado en el audio las palabras quitadas y se lo he dado a un segundo reconocedor, como haría quien intentara recuperar los datos. Con la transcripción de Parakeet volvieron ${r.left} de ${r.values} datos, y ${r.left_misheard} de ellos ni siquiera estaban en esa transcripción: el reconocedor los había oído mal y nada los marcó para silenciar. La transcripción se puede entregar. La grabación necesita que antes la escuche una persona.`; })(),
+    aud: ["Palabras que silenciar según", "Datos que recupera Parakeet", "Datos que recupera Whisper turbo", "Parte del audio silenciada"], both: "Los dos reconocedores",
     h_speed: "Cuánto acierta y cuánto tarda cada reconocedor con dos núcleos",
-    p_speed: "Errores de palabra con personas reales que llaman a un banco y con las llamadas inventadas, parte de los datos personales escrita sin ningún fallo y horas de audio que procesa un equipo en una jornada de 8 horas.",
-    rec: ["Reconocedor", "Errores, llamadas reales", "Errores, llamadas inventadas", "Datos bien escritos", "Audio en 8 h", "Memoria máxima"],
-    n_speed: "Las llamadas reales son de MInDS-14, cuyas transcripciones de referencia tienen sus propios fallos, así que sus errores salen más altos de lo que son.",
+    p_speed: "Errores de palabra con personas que leen frases por un canal telefónico, diferencias con las transcripciones publicadas de peticiones bancarias reales, parte de los datos personales escrita sin ningún fallo y horas de audio que procesa un equipo en una jornada de 8 horas.",
+    rec: ["Reconocedor", "Errores, canal telefónico", "Diferencias, peticiones bancarias", "Datos bien escritos", "Audio en 8\u00a0h", "Memoria máxima"],
+    n_speed: "Las peticiones bancarias son de MInDS-14, cuyas transcripciones publicadas se hicieron con reconocimiento de voz, así que esa columna no mide errores.",
     h_limits: "Lo que esto no demuestra",
     limits: ["Las llamadas con datos personales usan voces sintéticas que leen un guion. Quien llama de verdad interrumpe, se corrige y habla a la vez que el otro.",
       "He escrito yo tanto las llamadas para desarrollar las reglas como las llamadas para probarlas. No comparten nombres, calles ni frases, pero sí autor.",
@@ -164,9 +170,10 @@ function render() {
   shown = -1; transcript(); strip(); source();
   const share = (s, r) => P(src(s).redactors[r].left / C.values);
   table("left", t.left, ["perfect, spoken", ...ORDER].map((s) => [NAMES[s] || t.perfect, P(src(s).readable_before / C.values), share(s, PLAIN), share(s, REW), { best: share(s, FULL) }, `${src(s).redactors[FULL].calls_with_something_left} / ${C.calls}`]));
+  table("aud", t.aud, ["parakeet-v3", "whisper-turbo", "both"].filter((n) => sil(n, "whisper-turbo")).map((n) => [NAMES[n] || t.both, `${sil(n, "parakeet-v3").left} / ${C.values}`, `${sil(n, "whisper-turbo").left} / ${C.values}`, P(sil(n, "whisper-turbo").silenced_share, 0)]));
   const low = (f) => Math.min(...ORDER.map(f)), cell = (v, best, txt) => v === best ? { best: txt } : txt;
-  const real = (n) => M.speech["real phone calls"].recognisers[n].wer[0], inv = (n) => src(n).wer[0], right = (n) => src(n).heard_whole[0], hours = (n) => M.speed[n].audio_hours_in_8h, mb = (n) => M.speed[n].peak_mb;
-  table("rec", t.rec, ORDER.map((n) => [NAMES[n], cell(real(n), low(real), P(real(n))), cell(inv(n), low(inv), P(inv(n))), cell(right(n), -low((x) => -right(x)), P(right(n))), cell(hours(n), -low((x) => -hours(x)), N(hours(n)) + " h"), cell(mb(n), low(mb), N(mb(n) / 1000, 1) + " GB")]));
+  const read = (n) => M.speech["read, phone channel"].recognisers[n].wer[0], real = (n) => M.speech["banking requests"].recognisers[n].wer[0], right = (n) => src(n).heard_whole[0], hours = (n) => M.speed[n].audio_hours_in_8h, mb = (n) => M.speed[n].peak_mb;
+  table("rec", t.rec, ORDER.map((n) => [NAMES[n], cell(read(n), low(read), P(read(n))), cell(real(n), low(real), P(real(n))), cell(right(n), -low((x) => -right(x)), P(right(n))), cell(hours(n), -low((x) => -hours(x)), N(hours(n)) + " h"), cell(mb(n), low(mb), N(mb(n) / 1000, 1) + " GB")]));
   $("limitlist").replaceChildren(...t.limits.map((x) => { const li = document.createElement("li"); li.textContent = x; return li; }));
 }
 $("lang").onclick = () => { lang = lang === "es" ? "en" : "es"; render(); };

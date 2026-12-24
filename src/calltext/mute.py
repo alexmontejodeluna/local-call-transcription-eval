@@ -36,8 +36,12 @@ def windows(t: Transcript, spans: list[Span], pad: float = 0.3, join: float = 0.
         hit = [(a, b) for i, j, a, b in offs if i < s.end and j > s.start]
         if hit:
             out.append((max(0.0, min(a for a, _ in hit) - pad), max(b for _, b in hit) + pad))
+    return union(out, join)
+
+
+def union(stretches: list, join: float = 0.6) -> list[tuple[float, float]]:
     merged: list[tuple[float, float]] = []
-    for a, b in sorted(out):
+    for a, b in sorted(stretches):
         if merged and a - merged[-1][1] <= join:
             merged[-1] = (merged[-1][0], max(merged[-1][1], b))
         else:

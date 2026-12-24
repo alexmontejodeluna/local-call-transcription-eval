@@ -13,7 +13,7 @@ from .calls import KEEP, KINDS
 from .experiments import RECOGNISERS, RESULTS, SEED, read_jsonl
 from .exposure import leaks, readable
 from .numbers_es import scoring_words
-from .redact import LAYERS, Redactor
+from .redact import LAYERS, Redactor, doubts
 from .study import REWRITTEN, call_texts, model_spans, score
 
 REDACTORS = [*LAYERS, REWRITTEN]
@@ -158,7 +158,21 @@ def calls_part() -> dict:
     return out
 
 
+def held_back(split: str) -> dict[str, set[str]]:
+    """Calls that a doubt keeps from being released, for each pipeline. With both recognisers, a doubt from either is enough."""
+    from .experiments import PIPELINES
+
+    rows = [t for t in read_jsonl(RESULTS / "call_transcripts.jsonl") if t["split"] == split and t["recogniser"] in PIPELINES]
+    spans, red, out = model_spans([{"call": t["call"], "source": t["recogniser"], "text": t["text"]} for t in rows]), Redactor(LAYERS[FULL], model=False), {}
+    for t in rows:
+        if doubts(t["text"], red.spans(t["text"], spans[(t["call"], t["recogniser"])])):
+            out.setdefault(t["recogniser"], set()).add(t["call"])
+            out.setdefault("both", set()).add(t["call"])
+    return out
+
+
 def silenced() -> dict:
+    held = {split: held_back(split) for split in ("dev", "test")}
     calls = {c["id"]: c for c in read_jsonl(RESULTS / "calls.jsonl")}
     original = {(t["call"], t["recogniser"]): t["text"] for t in read_jsonl(RESULTS / "call_transcripts.jsonl")}
     out: dict = {}
@@ -166,8 +180,8 @@ def silenced() -> dict:
     for r in read_jsonl(RESULTS / "silenced_transcripts.jsonl"):
         groups[(r["split"], r["recogniser"], r["pad"], r["listener"])].append(r)
     for (split, recogniser, pad, listener), rs in sorted(groups.items()):
-        n = before = left = whole = kept = could = 0
-        with_left = set()
+        n = before = left = whole = kept = could = misheard = 0
+        with_left, sources = set(), ["whisper-turbo", "parakeet-v3"] if recogniser == "both" else [recogniser]
         for r in rs:
             for v in calls[r["call"]]["values"]:
                 check = readable if v["kind"] in KEEP else leaks
@@ -179,9 +193,12 @@ def silenced() -> dict:
                 n, before, left, whole = n + 1, before + (had != "no"), left + (got != "no"), whole + (got == "whole")
                 if got != "no":
                     with_left.add(r["call"])
+                    misheard += all(leaks(v, original[(r["call"], s)]) == "no" for s in sources)
+        free = {r["call"] for r in rs} - held[split].get(recogniser, set())
         seconds = sum(calls[r["call"]]["recording"]["seconds"] for r in rs)
         out.setdefault(split, []).append({
             "recogniser": recogniser, "pad": pad, "listener": listener, "calls": len(rs), "values": n, "readable_before": before, "left": left, "left_whole": whole,
+            "left_misheard": misheard, "released": len(free), "released_with_something_left": len(free & with_left),
             "calls_with_something_left": len(with_left), "business_values_kept": kept, "business_values_heard": could,
             "silenced_share": round(sum(b - a for r in rs for a, b in r["silenced"]) / seconds, 4), "calls_with_unplaced": sum(r["unplaced"] > 0 for r in rs)})
     return out
@@ -197,7 +214,8 @@ def speed() -> dict:
 
 
 def build() -> dict:
-    m = {"machine": {"cpu": cpu(), "threads": 2, "python": platform.python_version()}, "speech": speech(), "calls": calls_part(), "silenced": silenced(), "speed": speed()}
+    m = {"machine": {"cpu": cpu(), "threads": 2, "python": platform.python_version()}, "speech": speech(), "calls": calls_part(), "silenced": silenced(), "speed": speed(),
+         "redactor": json.loads((RESULTS / "bench_redactor.json").read_text())}
     (RESULTS / "metrics.json").write_text(json.dumps(m, indent=1, ensure_ascii=False) + "\n")
     return m
 
@@ -207,3 +225,37 @@ def cpu() -> str:
         return next(line.split(":")[1].strip() for line in open("/proc/cpuinfo") if line.startswith("model name"))
     except (OSError, StopIteration):
         return platform.processor()
+
+
+def pct(x: float, d: int = 1) -> str:
+    return f"{100 * x + 1e-9:.{d}f}%"       # halves go up, as on the page
+
+
+def tables(m: dict) -> dict[str, str]:
+    """The README tables, built from the metrics so that they cannot drift apart. A test compares them with the README."""
+    from .recognisers import NAMES
+
+    c, n = m["calls"], m["calls"]["values"]
+    out = {"left": ["| Transcript from | Readable before | Rules + model | Digits first, then rules + model | **This project** | Calls with something left | Sent to a person | Left in the calls released |",
+                    "|---|---|---|---|---|---|---|---|"]}
+    for s in ["perfect, written", "perfect, spoken", *RECOGNISERS]:
+        e, r = c["sources"][s], c["sources"][s]["redactors"]
+        name = NAMES.get(s, s.capitalize().replace("Perfect, written", "Perfect text, as typed").replace("Perfect, spoken", "Perfect text, as spoken"))
+        out["left"].append(f"| {name} | {pct(e['readable_before'] / n)} | {pct(r['rules+model']['left'] / n)} | {pct(r[REWRITTEN]['left'] / n)} | **{pct(r[FULL]['left'] / n)}** ({r[FULL]['left']}) "
+                           f"| {r[FULL]['calls_with_something_left']} of {c['calls']} | {e['review']['sent']} | {e['review']['values_left_in_released_calls']} in {e['review']['released']} |")
+    sp = m["speech"]
+    out["recognisers"] = ["| Recogniser | Read sentences, clean | Same, phone channel | Banking requests* | Invented calls | Personal values written right | Audio in 8 h | Peak memory |",
+                          "|---|---|---|---|---|---|---|---|"]
+    for r in RECOGNISERS:
+        v = m["speed"][r]
+        w = [pct(sp[k]["recognisers"][r]["wer"][0]) for k in ("read, clean", "read, phone channel", "banking requests")]
+        out["recognisers"].append(f"| {NAMES[r]} | {' | '.join(w)} | {pct(c['sources'][r]['wer'][0])} | {pct(c['sources'][r]['heard_whole'][0], 0)} | {v['audio_hours_in_8h']:.0f} h | {v['peak_mb'] / 1000:.1f} GB |")
+    kinds = {"name": "Full name", "dni": "ID number (DNI)", "phone": "Phone", "iban": "Bank account (IBAN)", "address": "Address", "email": "Email", "birth_date": "Date of birth"}
+    out["kinds"] = ["| Value | " + " | ".join(NAMES[r] for r in RECOGNISERS) + " |", "|---|" + "---|" * len(RECOGNISERS)]
+    for k, label in kinds.items():
+        out["kinds"].append(f"| {label} | " + " | ".join("{} of {}".format(*c["sources"][r]["heard_whole_by_kind"][k]) for r in RECOGNISERS) + " |")
+    out["silence"] = ["| Words silenced from | Listener | Values left in the audio | Not in the first transcript | Calls released | Of those, with something left | Audio silenced |", "|---|---|---|---|---|---|---|"]
+    for r in m["silenced"].get("test", []):
+        who = "Both" if r["recogniser"] == "both" else NAMES[r["recogniser"]]
+        out["silence"].append(f"| {who} | {NAMES[r['listener']]} | {r['left']} of {r['values']} | {r['left_misheard']} | {r['released']} | {r['released_with_something_left']} | {pct(r['silenced_share'], 0)} |")
+    return {k: "\n".join(v) for k, v in out.items()}

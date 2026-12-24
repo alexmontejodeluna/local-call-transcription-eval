@@ -81,6 +81,7 @@ def test_service_returns_text_and_audio_only_when_released():
     c = TestClient(create_app(pipeline("El móvil es 761234567 gracias por todo")))
     r = c.post("/v1/calls?audio=true", files={"file": ("a.wav", wav(NOISE))}).json()
     assert r["status"] == "released" and "[PHONE]" in r["text"] and base64.b64decode(r["audio_wav_base64"])[:4] == b"RIFF"
+    assert "listen before" in r["audio_note"]
     c = TestClient(create_app(pipeline("¿Me dice su DNI? Sí es el nov tres Pérez")))
     r = c.post("/v1/calls?audio=true", files={"file": ("a.wav", wav(NOISE))}).json()
     assert r["status"] == "review" and r["text"] == "" and "audio_wav_base64" not in r

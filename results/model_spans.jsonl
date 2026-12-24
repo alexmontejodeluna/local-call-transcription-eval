@@ -940,3 +940,33 @@
 {"call": "test-58", "source": "qwen3-asr | written form", "spans": [[174, 201, "EMAIL"], [290, 323, "NAME"], [324, 347, "DATE"], [395, 404, "PHONE"], [455, 461, "PHONE"]]}
 {"call": "test-59", "source": "qwen3-asr | written form", "spans": [[185, 208, "NAME"], [221, 230, "NUMBER"], [368, 372, "ADDRESS"], [475, 502, "NUMBER"], [531, 539, "NAME"], [558, 564, "NUMBER"]]}
 {"call": "test-60", "source": "qwen3-asr | written form", "spans": [[164, 167, "ADDRESS"], [182, 187, "ADDRESS"], [221, 230, "NAME"], [281, 289, "NUMBER"], [325, 335, "PHONE"], [413, 420, "NAME"]]}
+{"call": "dev-01", "source": "parakeet-v3 | written form", "spans": [[199, 216, "NAME"], [234, 243, "NUMBER"], [296, 318, "NUMBER"], [319, 331, "NAME"], [358, 367, "PHONE"]]}
+{"call": "dev-02", "source": "parakeet-v3 | written form", "spans": [[164, 194, "NAME"], [287, 294, "ADDRESS"], [346, 383, "EMAIL"], [413, 422, "PHONE"], [447, 456, "PHONE"]]}
+{"call": "dev-03", "source": "parakeet-v3 | written form", "spans": [[120, 140, "NAME"], [150, 171, "DATE"], [197, 206, "NUMBER"], [262, 265, "ADDRESS"], [267, 275, "ADDRESS"], [302, 306, "ADDRESS"], [326, 329, "ADDRESS"], [358, 364, "NAME"]]}
+{"call": "dev-04", "source": "parakeet-v3 | written form", "spans": [[200, 218, "NAME"], [284, 306, "NUMBER"]]}
+{"call": "dev-05", "source": "parakeet-v3 | written form", "spans": [[163, 180, "NAME"], [244, 247, "ADDRESS"], [274, 291, "ADDRESS"], [363, 386, "EMAIL"], [419, 428, "PHONE"], [452, 461, "PHONE"]]}
+{"call": "dev-06", "source": "parakeet-v3 | written form", "spans": [[134, 139, "NAME"], [140, 145, "NAME"], [146, 155, "NAME"], [180, 197, "DATE"], [222, 231, "NUMBER"], [263, 283, "ADDRESS"], [292, 295, "ADDRESS"]]}
+{"call": "dev-07", "source": "parakeet-v3 | written form", "spans": [[198, 219, "NAME"], [235, 253, "NUMBER"], [292, 313, "NUMBER"], [362, 382, "PHONE"]]}
+{"call": "dev-08", "source": "parakeet-v3 | written form", "spans": [[92, 98, "ADDRESS"], [155, 167, "NAME"], [236, 239, "ADDRESS"], [264, 279, "ADDRESS"], [371, 380, "PHONE"], [404, 413, "PHONE"]]}
+{"call": "dev-09", "source": "parakeet-v3 | written form", "spans": [[138, 157, "NAME"], [187, 207, "DATE"], [237, 245, "NUMBER"], [296, 299, "ADDRESS"]]}
+{"call": "dev-10", "source": "parakeet-v3 | written form", "spans": [[152, 161, "NUMBER"]]}
+{"call": "dev-11", "source": "parakeet-v3 | written form", "spans": [[163, 183, "NAME"], [219, 239, "ADDRESS"], [248, 250, "ADDRESS"], [277, 285, "ADDRESS"], [287, 293, "ADDRESS"], [361, 384, "EMAIL"], [418, 429, "PHONE"], [432, 437, "PHONE"], [462, 481, "PHONE"]]}
+{"call": "dev-12", "source": "parakeet-v3 | written form", "spans": [[167, 186, "DATE"], [212, 221, "NUMBER"], [290, 293, "ADDRESS"]]}
+{"call": "dev-13", "source": "parakeet-v3 | written form", "spans": [[194, 200, "NAME"], [201, 209, "NUMBER"], [234, 247, "NUMBER"], [249, 261, "NAME"], [290, 298, "PHONE"]]}
+{"call": "dev-14", "source": "parakeet-v3 | written form", "spans": [[231, 244, "ADDRESS"], [302, 326, "EMAIL"], [356, 365, "PHONE"], [388, 397, "PHONE"]]}
+{"call": "dev-15", "source": "parakeet-v3 | written form", "spans": [[136, 157, "NAME"], [188, 211, "DATE"], [236, 245, "NUMBER"], [283, 295, "ADDRESS"], [304, 347, "ADDRESS"], [396, 402, "NAME"]]}
+{"call": "dev-01", "source": "whisper-turbo | written form", "spans": [[197, 217, "NAME"], [236, 245, "NUMBER"], [304, 326, "NUMBER"], [328, 335, "NAME"], [337, 349, "NAME"], [378, 387, "PHONE"]]}
+{"call": "dev-02", "source": "whisper-turbo | written form", "spans": [[162, 190, "NAME"], [284, 290, "ADDRESS"], [369, 394, "EMAIL"], [426, 435, "NUMBER"], [460, 471, "PHONE"]]}
+{"call": "dev-03", "source": "whisper-turbo | written form", "spans": [[136, 156, "NAME"], [187, 208, "DATE"], [234, 243, "NUMBER"], [331, 336, "ADDRESS"]]}
+{"call": "dev-04", "source": "whisper-turbo | written form", "spans": [[198, 219, "NAME"], [238, 247, "NUMBER"], [313, 333, "PHONE"], [335, 342, "NAME"], [344, 357, "NAME"], [386, 395, "PHONE"]]}
+{"call": "dev-05", "source": "whisper-turbo | written form", "spans": [[163, 180, "NAME"], [245, 248, "ADDRESS"], [275, 280, "ADDRESS"], [360, 375, "EMAIL"], [409, 418, "NUMBER"], [441, 450, "PHONE"]]}
+{"call": "dev-06", "source": "whisper-turbo | written form", "spans": [[137, 159, "NAME"], [190, 212, "DATE"], [238, 248, "NUMBER"], [281, 301, "ADDRESS"], [310, 313, "ADDRESS"]]}
+{"call": "dev-07", "source": "whisper-turbo | written form", "spans": [[199, 220, "NAME"], [239, 251, "NUMBER"], [310, 331, "NUMBER"], [342, 355, "NAME"], [384, 393, "PHONE"]]}
+{"call": "dev-08", "source": "whisper-turbo | written form", "spans": [[162, 172, "NAME"], [227, 241, "ADDRESS"], [250, 253, "ADDRESS"], [266, 272, "ADDRESS"], [281, 286, "ADDRESS"], [364, 376, "EMAIL"], [410, 419, "PHONE"], [442, 451, "PHONE"]]}
+{"call": "dev-09", "source": "whisper-turbo | written form", "spans": [[137, 156, "NAME"], [187, 207, "DATE"], [233, 242, "NUMBER"], [294, 297, "ADDRESS"]]}
+{"call": "dev-10", "source": "whisper-turbo | written form", "spans": [[186, 208, "NAME"], [227, 236, "NUMBER"], [291, 298, "NUMBER"], [300, 307, "NAME"], [309, 319, "NAME"], [348, 358, "PHONE"]]}
+{"call": "dev-11", "source": "whisper-turbo | written form", "spans": [[162, 182, "NAME"], [220, 240, "ADDRESS"], [249, 252, "ADDRESS"], [270, 275, "ADDRESS"], [355, 378, "EMAIL"], [413, 422, "NUMBER"], [447, 456, "PHONE"]]}
+{"call": "dev-12", "source": "whisper-turbo | written form", "spans": [[137, 156, "NAME"], [187, 206, "DATE"], [232, 241, "NUMBER"], [310, 313, "ADDRESS"], [340, 355, "ADDRESS"]]}
+{"call": "dev-13", "source": "whisper-turbo | written form", "spans": [[198, 218, "NAME"], [237, 246, "NUMBER"], [305, 318, "NUMBER"], [320, 332, "NAME"], [361, 370, "PHONE"]]}
+{"call": "dev-14", "source": "whisper-turbo | written form", "spans": [[163, 186, "NAME"], [255, 258, "ADDRESS"], [285, 291, "ADDRESS"], [416, 425, "PHONE"], [450, 459, "PHONE"]]}
+{"call": "dev-15", "source": "whisper-turbo | written form", "spans": [[137, 158, "NAME"], [189, 212, "DATE"], [238, 247, "NUMBER"], [280, 298, "ADDRESS"], [307, 309, "ADDRESS"], [329, 335, "ADDRESS"], [337, 343, "ADDRESS"]]}

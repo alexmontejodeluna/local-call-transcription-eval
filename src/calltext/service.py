@@ -9,7 +9,7 @@ import numpy as np
 from fastapi import FastAPI, File, HTTPException, Query, UploadFile
 
 from .channel import RATE
-from .pipeline import Pipeline
+from .pipeline import AUDIO_NOTE, Pipeline
 
 LIMIT_BYTES, LIMIT_SECONDS = 50_000_000, 3600
 
@@ -58,6 +58,7 @@ def create_app(pipeline: Pipeline | None = None) -> FastAPI:
 
             buf = io.BytesIO()
             sf.write(buf, r.audio, RATE, format="WAV", subtype="PCM_16")
+            out["audio_note"] = AUDIO_NOTE
             out["audio_wav_base64"] = base64.b64encode(buf.getvalue()).decode()
         return out
 
