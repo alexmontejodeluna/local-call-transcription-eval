@@ -288,7 +288,10 @@ def written_form(text: str) -> str:
         edits.append((s.start, s.end, re.sub(r"\s+", "", said)))
     for r in runs(text):
         if not any(a < r.end and b > r.start for a, b, _ in edits):
-            letter = after_letter(text, r.end) if 7 <= len(r.digits) <= 9 else None
+            if len(r.digits) < 7:                       # prices and short references keep their shape: "386 euros con 41"
+                edits += [(n.start, n.end, n.digits) for n in r.parts]
+                continue
+            letter = after_letter(text, r.end) if len(r.digits) <= 9 else None
             edits.append((r.start, letter[1] if letter else r.end, r.digits + (letter[0] if letter else "")))
     for a, b, new in sorted(edits, reverse=True):
         text = text[:a] + new + text[b:]

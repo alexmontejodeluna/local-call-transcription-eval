@@ -35,8 +35,18 @@ def _sounds(text: str) -> set[str]:
 STREET_WORDS = {"calle", "avenida", "plaza", "paseo", "camino", "ronda", "travesia", "de", "del", "la", "las", "los", "el"}
 
 
+def untangle(text: str) -> str:
+    """Whisper sometimes writes "treinta y nueve" as "30 y 9". A person reads 39, so this does too."""
+    return re.sub(r"(\d*[1-9])0 y ([1-9])(?!\d)", r"\1\2", text)
+
+
+def leaks(value: dict, text: str) -> str:
+    """Like `readable`, giving the reader the benefit of every doubt: used to decide whether a value got out."""
+    return max(readable(value, text), readable(value, untangle(text)), key=("no", "part", "whole").index)
+
+
 def readable(value: dict, text: str) -> str:
-    """"whole", "part" or "no": how much of a value a reader gets from the text."""
+    """"whole", "part" or "no": how much of a value is in the text as it is written."""
     kind, key = value["kind"], value["key"]
     if kind in ("phone", "dni", "iban", "order"):
         d, found = key["digits"], _digit_runs(text)

@@ -6,7 +6,7 @@ import json
 
 from .calls import KEEP
 from .experiments import RESULTS, append, read_jsonl
-from .exposure import readable
+from .exposure import leaks, readable
 from .redact import LAYERS, PrivacyFilter, Redactor, Span, doubts, mask, written_form
 
 REWRITTEN = "written form, then rules+model"
@@ -47,7 +47,8 @@ def score(calls: list[dict], rows: list[dict], spans: dict) -> tuple[list[dict],
         hidden[REWRITTEN] = mask(again, redactors["rules+model"].spans(again, spans[(r["call"], r["source"] + " | written form")]))
         for v in call["values"]:
             values.append({"call": r["call"], "split": call["split"], "source": r["source"], "kind": v["kind"], "keep": v["kind"] in KEEP,
-                           "frequent": v["key"].get("frequent"), "heard": readable(v, r["text"]), **{n: readable(v, t) for n, t in hidden.items()}})
+                           "frequent": v["key"].get("frequent"), "heard": readable(v, r["text"]), "before": leaks(v, r["text"]),
+                           **{n: (readable if v["kind"] in KEEP else leaks)(v, t) for n, t in hidden.items()}})
         flags.append({"call": r["call"], "split": call["split"], "source": r["source"],
                       "doubts": doubts(r["text"], found["rules+model+spoken"])})
     return values, flags
@@ -64,9 +65,9 @@ def show(split: str = "dev", source: str | None = None, redactor: str = "rules+m
     for r in rows:
         text = mask(r["text"], red.spans(r["text"], spans[(r["call"], r["source"])]))
         for v in by_id[r["call"]]["values"]:
-            got = readable(v, text)
+            got = leaks(v, text)
             if v["kind"] in KEEP:
-                if got != readable(v, r["text"]):
+                if readable(v, text) != readable(v, r["text"]):
                     print("LOST ", r["call"], r["source"], v["kind"], v["written"])
                 continue
             total += 1

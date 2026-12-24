@@ -62,5 +62,6 @@ def test_doubt_when_the_answer_has_no_mask():
 
 
 def test_written_form_of_spoken_values():
+    assert written_form("Son ciento noventa y cuatro euros con cuarenta.") == "Son 194 euros con 40."
     assert written_form("Es el nueve uno, veintitrés, cero cuatro, cero cinco, zeta.") == "Es el 91230405Z."
     assert "luna.blanca42@ejemplo.com" in written_form("Es luna punto blanca cuarenta y dos, arroba ejemplo punto com.")

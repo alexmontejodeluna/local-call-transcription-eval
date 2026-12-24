@@ -135,3 +135,66 @@ def listen_to_people(names: list[str] = RECOGNISERS) -> None:
             t = recognisers.transcribe(rec, c["audio"])
             append(path, {"id": c["id"], "set": c["set"], "recogniser": name, "reference": c["reference"], "text": t.text,
                           "compute_seconds": round(t.seconds, 3), "audio_seconds": round(len(c["audio"]) / RATE, 3)})
+
+
+PADS = [0.0, 0.15, 0.3, 0.5]
+LISTENERS = ["parakeet-v3", "whisper-turbo"]
+
+
+def silence_and_listen(recogniser: str, split: str, pads: list[float], listeners: list[str] = LISTENERS) -> None:
+    """Silence the masked words in the recordings, then transcribe what is left as somebody trying to recover them would."""
+    from . import mute, study
+    from .recognisers import Transcript, Word
+    from .redact import LAYERS, Redactor
+
+    path = RESULTS / "silenced_transcripts.jsonl"
+    done = {(r["call"], r["recogniser"], r["pad"], r["listener"]) for r in read_jsonl(path)}
+    by_id = {c["id"]: c for c in read_jsonl(RESULTS / "calls.jsonl") if c["split"] == split}
+    rows = [r for r in read_jsonl(RESULTS / "call_transcripts.jsonl") if r["split"] == split and r["recogniser"] == recogniser]
+    spans = study.model_spans(study.call_texts([], rows))
+    red = Redactor(LAYERS["rules+model+spoken"], model=False)
+    for listener in listeners:
+        rec = None
+        for r in rows:
+            t = Transcript(r["text"], [Word(*w) for w in r["words"]])
+            found = red.spans(r["text"], spans[(r["call"], recogniser)])
+            for pad in pads:
+                if (r["call"], recogniser, pad, listener) in done:
+                    continue
+                rec = rec or recognisers.load(listener)
+                x = load_wav(WORK / "calls" / f"{r['call']}.wav")
+                where = mute.windows(t, found, pad)
+                out = recognisers.transcribe(rec, mute.silence(x, where))
+                append(path, {"call": r["call"], "split": by_id[r["call"]]["split"], "recogniser": recogniser, "pad": pad, "listener": listener,
+                              "silenced": [[round(a, 2), round(b, 2)] for a, b in where], "unplaced": mute.unplaced(t, found), "text": out.text})
+
+
+def bench(names: list[str] = RECOGNISERS, n_calls: int = 6, repeats: int = 2) -> None:
+    """Speed and memory on an otherwise idle machine, one recogniser per process (VmHWM, because ru_maxrss inherits the parent's peak)."""
+    import subprocess
+    import sys
+
+    path = RESULTS / "bench.jsonl"
+    done = {r["recogniser"] for r in read_jsonl(path)}
+    code = ("import json,re,sys,time;from calltext import recognisers as R,experiments as e;"
+            "t0=time.perf_counter();r=R.load(sys.argv[1]);load=time.perf_counter()-t0;"
+            "xs=[e.load_wav(e.WORK/'calls'/f'test-{i:02d}.wav') for i in range(1,int(sys.argv[2])+1)];"
+            "R.transcribe(r,xs[0][:80000]);a=sum(map(len,xs))/16000;"
+            "runs=[sum(R.transcribe(r,x,times=True).seconds for x in xs) for _ in range(int(sys.argv[3]))];"
+            "print(json.dumps({'recogniser':sys.argv[1],'audio_seconds':round(a,2),'compute_seconds':[round(s,2) for s in runs],"
+            "'load_seconds':round(load,2),'peak_mb':round(int(re.search(r'VmHWM:\\s+(\\d+)',open('/proc/self/status').read())[1])/1024)}))")
+    for name in names:
+        if name not in done:
+            out = subprocess.run([sys.executable, "-c", code, name, str(n_calls), str(repeats)], capture_output=True, text=True, check=True)
+            append(path, json.loads(out.stdout.strip().splitlines()[-1]))
+
+
+PIPELINES = ["whisper-turbo", "parakeet-v3"]
+PAD = 0.3       # chosen on the development calls
+
+
+def silence_study() -> None:
+    for recogniser in PIPELINES:
+        silence_and_listen(recogniser, "dev", PADS, ["parakeet-v3"])
+    for recogniser in PIPELINES:
+        silence_and_listen(recogniser, "test", [PAD])

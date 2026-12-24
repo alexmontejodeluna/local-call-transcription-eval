@@ -1,0 +1,173 @@
+"use strict";
+const D = window.DATA, M = D.metrics, $ = (id) => document.getElementById(id);
+const FULL = "rules+model+spoken", PLAIN = "rules+model", REW = "written form, then rules+model";
+const ORDER = ["parakeet-v3", "whisper-base", "whisper-small", "whisper-turbo", "qwen3-asr"];
+const NAMES = { "parakeet-v3": "Parakeet v3", "whisper-base": "Whisper base", "whisper-small": "Whisper small", "whisper-turbo": "Whisper large-v3-turbo", "qwen3-asr": "Qwen3-ASR 0.6B" };
+let lang = (navigator.language || "en").toLowerCase().startsWith("es") ? "es" : "en";
+const S = { call: 0, name: "whisper-turbo", mode: "none" };
+const N = (x, d = 0) => x.toLocaleString(lang === "es" ? "es-ES" : "en-GB", { minimumFractionDigits: d, maximumFractionDigits: d });
+const P = (x, d = 1) => N(100 * x, d) + (lang === "es" ? " %" : "%");
+const C = M.calls, src = (n) => C.sources[n], sil = (n, l) => M.silenced.test.find((r) => r.recogniser === n && r.listener === l);
+
+const T = {
+  en: {
+    code: "Code and results", other: "Español",
+    h1: "What is left in the call after you take out the personal data?",
+    lede: `A company that records its phone calls also records names, ID numbers and bank accounts. I transcribed ${C.calls} invented Spanish calls on a computer with two cores and no GPU, removed the personal data in several ways, and checked what could still be read or heard.`,
+    h_listen: "Listen to a call and see what each method misses",
+    p_listen: "The people and their details are invented and the voices are synthetic. The recordings have the bandwidth, codec and background talk of a phone line.",
+    pick: "Call", who: "Speech recogniser", how: "Personal data removed with",
+    calls: ["Bank account", "Broken parcel", "Dental clinic", "Lost password", "Double charge", "Electricity"],
+    modes: { none: "Nothing", ordinary: "Ordinary detectors", project: "This project" },
+    play: { none: "Play the original call", ordinary: "Play the original call", project: "Play the silenced call" }, stop: "Pause",
+    verdict: (n, left, kinds) => left ? `${left} of ${n} personal values can still be read: ${kinds}.` : `None of the ${n} personal values can be read.`,
+    kinds: { name: "name", dni: "ID number", phone: "phone", iban: "bank account", address: "address", email: "email", birth_date: "date of birth" },
+    labels: { NAME: "name", DNI: "ID number", PHONE: "phone", IBAN: "bank account", ADDRESS: "address", EMAIL: "email", BIRTH_DATE: "date of birth", DATE: "date", NUMBER: "number", URL: "address", SECRET: "secret" },
+    k_seen: "can be read", k_gone: "removed", strip: "Position in the call. Dark blocks are silenced.",
+    h_results: "Detectors made for documents miss what people say aloud",
+    p_results: `Share of the ${N(C.values)} personal values that could still be read, whole or in part, after each method. The ordinary detectors are checksum rules plus OpenAI's privacy-filter model. The second method writes spoken numbers as digits first. The third adds the rules of this project.`,
+    left: ["Transcript from", "No removal", "Ordinary detectors", "Digits first, then ordinary", "This project", "Calls with something left"],
+    perfect: "Perfect transcript, as spoken",
+    n_results: "A recogniser that hears worse also leaves fewer values to find, so compare across a row and not down a column.",
+    h_speed: "How well and how fast each recogniser works on two CPU cores",
+    p_speed: "Word error rate on real people calling a bank and on the invented calls, share of personal values written without a mistake, and hours of audio one machine gets through in an 8-hour shift.",
+    rec: ["Recogniser", "Errors, real calls", "Errors, invented calls", "Values written right", "Audio per 8 h", "Peak memory"],
+    n_speed: "The real calls are MInDS-14, whose reference transcripts contain mistakes of their own, so its error rates are higher than the true ones.",
+    h_limits: "What this does not prove",
+    limits: ["The calls with personal data use synthetic voices reading a script. Real callers interrupt, correct themselves and speak over each other.",
+      "I wrote both the calls used to develop the rules and the calls used to test them. They share no names, streets or sentences, but they share an author.",
+      "One call with a value left is a leak. Calls with doubts go to a person, and the service returns nothing for them until then."],
+    foot: "By Alejandro Montejo de Luna. Voices: Piper (davefx, sharvard, ald, claude, daniela). Background talk: FLEURS, CC BY 4.0. Typeface: Hanken Grotesk, OFL.",
+  },
+  es: {
+    code: "Código y resultados", other: "English",
+    h1: "¿Qué queda en la llamada después de quitar los datos personales?",
+    lede: `Una empresa que graba sus llamadas también graba nombres, DNI y cuentas bancarias. He transcrito ${C.calls} llamadas inventadas en español en un equipo de dos núcleos y sin GPU, he quitado los datos personales de varias formas y he comprobado qué se podía seguir leyendo u oyendo.`,
+    h_listen: "Escucha una llamada y mira qué se le escapa a cada método",
+    p_listen: "Las personas y sus datos son inventados y las voces son sintéticas. Las grabaciones tienen el ancho de banda, el códec y las voces de fondo de una línea telefónica.",
+    pick: "Llamada", who: "Reconocedor de voz", how: "Datos personales quitados con",
+    calls: ["Cuenta bancaria", "Paquete roto", "Clínica dental", "Clave olvidada", "Cobro doble", "Alta de luz"],
+    modes: { none: "Nada", ordinary: "Detectores habituales", project: "Este proyecto" },
+    play: { none: "Oír la llamada original", ordinary: "Oír la llamada original", project: "Oír la llamada silenciada" }, stop: "Pausar",
+    verdict: (n, left, kinds) => left ? `Se ${left === 1 ? "puede" : "pueden"} leer ${left} de ${n} datos personales: ${kinds}.` : `No se puede leer ninguno de los ${n} datos personales.`,
+    kinds: { name: "nombre", dni: "DNI", phone: "teléfono", iban: "cuenta bancaria", address: "dirección", email: "correo", birth_date: "fecha de nacimiento" },
+    labels: { NAME: "nombre", DNI: "DNI", PHONE: "teléfono", IBAN: "cuenta bancaria", ADDRESS: "dirección", EMAIL: "correo", BIRTH_DATE: "fecha de nacimiento", DATE: "fecha", NUMBER: "número", URL: "dirección web", SECRET: "clave" },
+    k_seen: "se puede leer", k_gone: "quitado", strip: "Posición en la llamada. Los bloques oscuros están silenciados.",
+    h_results: "Los detectores hechos para documentos no reconocen lo que se dice en voz alta",
+    p_results: `Parte de los ${N(C.values)} datos personales que se podía seguir leyendo, entera o en parte, tras cada método. Los detectores habituales son reglas con dígitos de control más el modelo privacy-filter de OpenAI. El segundo método escribe antes en cifras los números hablados. El tercero añade las reglas de este proyecto.`,
+    left: ["Transcripción de", "Sin quitar nada", "Detectores habituales", "Primero a cifras, luego habituales", "Este proyecto", "Llamadas con algún resto"],
+    perfect: "Transcripción perfecta, tal como se dice",
+    n_results: "Un reconocedor que oye peor también deja menos datos que encontrar, así que compara dentro de cada fila y no entre filas.",
+    h_speed: "Cuánto acierta y cuánto tarda cada reconocedor con dos núcleos",
+    p_speed: "Errores de palabra con personas reales que llaman a un banco y con las llamadas inventadas, parte de los datos personales escrita sin ningún fallo y horas de audio que procesa un equipo en una jornada de 8 horas.",
+    rec: ["Reconocedor", "Errores, llamadas reales", "Errores, llamadas inventadas", "Datos bien escritos", "Audio en 8 h", "Memoria máxima"],
+    n_speed: "Las llamadas reales son de MInDS-14, cuyas transcripciones de referencia tienen sus propios fallos, así que sus errores salen más altos de lo que son.",
+    h_limits: "Lo que esto no demuestra",
+    limits: ["Las llamadas con datos personales usan voces sintéticas que leen un guion. Quien llama de verdad interrumpe, se corrige y habla a la vez que el otro.",
+      "He escrito yo tanto las llamadas para desarrollar las reglas como las llamadas para probarlas. No comparten nombres, calles ni frases, pero sí autor.",
+      "Una llamada con un solo dato sin quitar ya es una fuga. Las llamadas con dudas pasan a una persona y, hasta entonces, el servicio no devuelve nada de ellas."],
+    foot: "Por Alejandro Montejo de Luna. Voces: Piper (davefx, sharvard, ald, claude, daniela). Voces de fondo: FLEURS, CC BY 4.0. Tipografía: Hanken Grotesk, OFL.",
+  },
+};
+
+const audio = $("audio"), svg = document.querySelector("#strip svg");
+let words = [];
+const call = () => D.calls[S.call], heard = () => call().heard[S.name];
+
+function choices(id, items, current, pick) {
+  $(id).replaceChildren(...items.map(([value, label]) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = label; b.setAttribute("aria-pressed", String(value === current));
+    b.onclick = () => { pick(value); render(); [...$(id).children].find((c) => c.textContent === label)?.focus(); };
+    return b;
+  }));
+}
+
+function transcript() {
+  const h = heard(), mode = h.modes[S.mode], out = $("text"), t = T[lang], n = h.text.length;
+  const seen = new Uint8Array(n + 1), gone = new Array(n + 1).fill(null);
+  h.personal.forEach(([a, b]) => seen.fill(1, a, b));
+  mode.masked.forEach((m) => { for (let i = m[0]; i < m[1]; i++) gone[i] = m; });
+  const wordAt = new Int32Array(n + 1).fill(-1);
+  h.times.forEach(([a, b], k) => wordAt.fill(k, a, b));
+  out.replaceChildren(); words = h.times.map(() => []);
+  for (let i = 0; i < n;) {
+    if (gone[i]) {
+      const m = gone[i], e = document.createElement("span");
+      e.className = "gone"; e.textContent = t.labels[m[2]] || m[2]; out.append(e);
+      while (i < n && gone[i] === m) { if (wordAt[i] >= 0) words[wordAt[i]].push(e); i++; }
+      continue;
+    }
+    let j = i; while (j < n && !gone[j] && seen[j] === seen[i] && wordAt[j] === wordAt[i]) j++;
+    const e = document.createElement(seen[i] ? "mark" : "span");
+    e.textContent = h.text.slice(i, j); out.append(e);
+    if (wordAt[i] >= 0) words[wordAt[i]].push(e);
+    i = j;
+  }
+  const kinds = [...new Set(mode.left)].map((k) => t.kinds[k]), last = kinds.pop();
+  $("verdict").textContent = t.verdict(h.values.length, mode.left.length, kinds.length ? kinds.join(", ") + (lang === "es" ? " y " : " and ") + last : last);
+  $("key").innerHTML = "";
+  for (const [css, label] of [["background:var(--seen);color:var(--seen-ink)", t.k_seen], ["background:var(--ink);color:#fff", t.k_gone]]) {
+    const s = document.createElement("span"), i = document.createElement("i");
+    i.style.cssText = css; i.textContent = "abc"; s.append(i, label); $("key").append(s);
+  }
+}
+
+function strip() {
+  const c = call(), cut = S.mode === "project" ? heard().silenced : [], NS = "http://www.w3.org/2000/svg";
+  svg.replaceChildren();
+  let d = "";
+  c.peaks.forEach((p, i) => { const h = Math.max(1, p * 0.46); d += `M${i + 0.5} ${50 - h}V${50 + h}`; });
+  const path = document.createElementNS(NS, "path");
+  path.setAttribute("d", d); path.setAttribute("stroke", "#8783a3"); path.setAttribute("stroke-width", "0.62"); svg.append(path);
+  for (const [a, b] of cut) {
+    const r = document.createElementNS(NS, "rect");
+    r.setAttribute("x", 400 * a / c.seconds); r.setAttribute("width", 400 * (b - a) / c.seconds); r.setAttribute("y", 0); r.setAttribute("height", 100); r.setAttribute("fill", "#1d1b2e"); svg.append(r);
+  }
+  $("strip").setAttribute("aria-label", T[lang].strip);
+}
+
+const file = () => S.mode === "project" ? `audio/${call().id}-${S.name}.mp3` : `audio/${call().id}.mp3`;
+function source() {
+  if (audio.dataset.file !== file()) { audio.pause(); audio.dataset.file = file(); audio.src = file(); $("head").style.left = "0"; }
+  $("play").textContent = audio.paused ? T[lang].play[S.mode] : T[lang].stop;
+}
+let shown = -1;
+function tick() {
+  const at = audio.currentTime, share = at / call().seconds;
+  $("head").style.left = 100 * Math.min(1, share) + "%"; $("strip").setAttribute("aria-valuenow", Math.round(100 * share));
+  const k = heard().times.findIndex((w) => at >= w[2] && at < w[3]);
+  if (k !== shown) { words[shown]?.forEach((e) => e.classList.remove("now")); words[k]?.forEach((e) => e.classList.add("now")); shown = k; }
+  if (!audio.paused) requestAnimationFrame(tick);
+}
+audio.onplay = () => { source(); tick(); };
+audio.onpause = audio.onended = source;
+$("play").onclick = () => audio.paused ? audio.play() : audio.pause();
+const seek = (s) => { audio.currentTime = Math.max(0, Math.min(call().seconds, s)); tick(); };
+$("strip").onclick = (e) => { const r = $("strip").getBoundingClientRect(), s = call().seconds * (e.clientX - r.left) / r.width; audio.readyState ? seek(s) : (audio.addEventListener("loadedmetadata", () => seek(s), { once: true }), audio.load()); };
+$("strip").onkeydown = (e) => { const s = { ArrowRight: 3, ArrowLeft: -3 }[e.key]; if (s) { e.preventDefault(); seek(audio.currentTime + s); } };
+
+function table(id, head, rows) {
+  const t = $(id), tr = (cells, tag) => { const r = document.createElement("tr"); cells.forEach((c, i) => { const e = document.createElement(tag === "th" || i === 0 ? "th" : "td"); if (e.tagName === "TH") e.scope = tag === "th" ? "col" : "row"; const best = typeof c === "object"; e.textContent = best ? c.best : c; if (best) e.className = "best"; r.append(e); }); return r; };
+  const h = document.createElement("thead"), b = document.createElement("tbody");
+  h.append(tr(head, "th")); b.append(...rows.map((r) => tr(r, "td"))); t.replaceChildren(h, b);
+}
+
+function render() {
+  const t = T[lang];
+  document.documentElement.lang = lang; document.title = t.h1;
+  document.querySelectorAll("[data-t]").forEach((e) => { e.textContent = t[e.dataset.t]; });
+  $("lang").textContent = t.other;
+  choices("calls", D.calls.map((c, i) => [i, t.calls[i]]), S.call, (v) => { S.call = v; });
+  choices("names", Object.entries(D.names), S.name, (v) => { S.name = v; });
+  choices("modes", Object.entries(t.modes), S.mode, (v) => { S.mode = v; });
+  shown = -1; transcript(); strip(); source();
+  const share = (s, r) => P(src(s).redactors[r].left / C.values);
+  table("left", t.left, ["perfect, spoken", ...ORDER].map((s) => [NAMES[s] || t.perfect, P(src(s).readable_before / C.values), share(s, PLAIN), share(s, REW), { best: share(s, FULL) }, `${src(s).redactors[FULL].calls_with_something_left} / ${C.calls}`]));
+  const low = (f) => Math.min(...ORDER.map(f)), cell = (v, best, txt) => v === best ? { best: txt } : txt;
+  const real = (n) => M.speech["real phone calls"].recognisers[n].wer[0], inv = (n) => src(n).wer[0], right = (n) => src(n).heard_whole[0], hours = (n) => M.speed[n].audio_hours_in_8h, mb = (n) => M.speed[n].peak_mb;
+  table("rec", t.rec, ORDER.map((n) => [NAMES[n], cell(real(n), low(real), P(real(n))), cell(inv(n), low(inv), P(inv(n))), cell(right(n), -low((x) => -right(x)), P(right(n))), cell(hours(n), -low((x) => -hours(x)), N(hours(n)) + " h"), cell(mb(n), low(mb), N(mb(n) / 1000, 1) + " GB")]));
+  $("limitlist").replaceChildren(...t.limits.map((x) => { const li = document.createElement("li"); li.textContent = x; return li; }));
+}
+$("lang").onclick = () => { lang = lang === "es" ? "en" : "es"; render(); };
+render();

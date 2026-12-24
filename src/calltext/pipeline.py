@@ -10,7 +10,7 @@ from . import mute, recognisers
 from .channel import RATE
 from .redact import Redactor, doubts, mask
 
-DEFAULT = "whisper-turbo"
+DEFAULT = "parakeet-v3"        # why: README, "What I would deploy"
 
 
 @dataclass

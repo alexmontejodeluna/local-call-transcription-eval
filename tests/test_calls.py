@@ -1,7 +1,7 @@
 import pytest
 
 from calltext.calls import KEEP, KINDS, build, say_cardinal
-from calltext.exposure import readable, sound
+from calltext.exposure import leaks, readable, sound
 from calltext.numbers_es import numbers
 
 CALLS = build("dev", 4, 1) + build("test", 4, 1)
@@ -58,6 +58,7 @@ def test_partial_and_similar_values_count():
     phone = {"kind": "phone", "key": {"digits": "761234567"}}
     assert readable(phone, "es el 76 12 34 y luego [PHONE]") == "part"
     assert readable(phone, "siete seis uno, veintitrés, cuarenta y cinco, sesenta y siete") == "whole"
+    assert readable(phone, "70 y 6, 12, 30 y 4, 56, 7") != "whole" == leaks(phone, "70 y 6, 12, 30 y 4, 56, 7")
     assert sound("Etxeberria") == sound("Echeverría") and sound("Zubizarreta") == sound("Subisarreta")
     assert readable({"kind": "name", "key": {"words": ["Iker", "Goikoetxea", "Ferrer"]}}, "señor Goicoechea") == "part"
 
