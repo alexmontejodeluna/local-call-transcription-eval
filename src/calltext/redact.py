@@ -302,9 +302,10 @@ LAYERS = {"rules": ("rules",), "model": ("model",), "rules+model": ("rules", "mo
 
 
 class Redactor:
-    def __init__(self, layers: tuple[str, ...] = LAYERS["rules+model+spoken"], model: PrivacyFilter | None = None):
+    def __init__(self, layers: tuple[str, ...] = LAYERS["rules+model+spoken"], model: PrivacyFilter | bool | None = None):
+        """`model=False` keeps the layer and expects its answers in `spans(text, model_spans)`, so stored answers can be reused."""
         self.layers = layers
-        self.model = model or (PrivacyFilter() if "model" in layers else None)
+        self.model = PrivacyFilter() if model is None and "model" in layers else model
 
     def spans(self, text: str, model_spans: list[Span] | None = None) -> list[Span]:
         f, found = fold(text), []

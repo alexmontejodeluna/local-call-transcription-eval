@@ -104,7 +104,7 @@ $ echo "El móvil es el siete seis uno, veintitrés, cuarenta y cinco, sesenta y
 El móvil es el [PHONE].
 ```
 
-The service answers `released`, `review` or `failed`. For `review` it gives the reasons and never the text, and an error never quotes the call. It keeps nothing on disk.
+The service answers `released`, `review` or `failed`. For `review` it gives the reasons and never the text, and an error never quotes the call. It stores nothing: a large upload passes through a temporary file that is deleted when the request ends.
 
 ## How it works
 
