@@ -7,6 +7,7 @@ import json
 import os
 import shutil
 import tarfile
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -37,7 +38,7 @@ def fetch(name: str) -> Path:
             continue
         dest.parent.mkdir(parents=True, exist_ok=True)
         kind = "datasets/" if a.get("dataset") else ""
-        url = f"https://huggingface.co/{kind}{a['repo']}/resolve/{a['revision']}/{rel}"
+        url = f"https://huggingface.co/{kind}{a['repo']}/resolve/{a['revision']}/{urllib.parse.quote(rel)}"
         tmp = dest.with_suffix(dest.suffix + ".part")
         with urllib.request.urlopen(url) as r, open(tmp, "wb") as f:
             shutil.copyfileobj(r, f, 1 << 20)
