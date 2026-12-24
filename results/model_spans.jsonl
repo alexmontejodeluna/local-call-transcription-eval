@@ -1,0 +1,204 @@
+{"call": "dev-01", "source": "perfect, written", "spans": [[198, 218, "NAME"], [237, 246, "NUMBER"], [302, 331, "NUMBER"], [342, 354, "NAME"], [385, 397, "PHONE"]]}
+{"call": "dev-02", "source": "perfect, written", "spans": [[162, 192, "NAME"], [230, 251, "ADDRESS"], [264, 269, "ADDRESS"], [349, 372, "EMAIL"], [409, 421, "PHONE"], [446, 458, "PHONE"]]}
+{"call": "dev-03", "source": "perfect, written", "spans": [[139, 159, "NAME"], [191, 212, "DATE"], [239, 248, "NUMBER"], [282, 318, "ADDRESS"], [345, 348, "ADDRESS"]]}
+{"call": "dev-04", "source": "perfect, written", "spans": [[198, 220, "NAME"], [239, 248, "NUMBER"], [304, 333, "NUMBER"], [344, 357, "NAME"], [388, 400, "PHONE"]]}
+{"call": "dev-05", "source": "perfect, written", "spans": [[97, 102, "ADDRESS"], [162, 179, "NAME"], [217, 239, "ADDRESS"], [252, 264, "ADDRESS"], [338, 361, "EMAIL"], [398, 410, "PHONE"], [435, 447, "PHONE"]]}
+{"call": "dev-06", "source": "perfect, written", "spans": [[139, 162, "NAME"], [194, 216, "DATE"], [243, 252, "NUMBER"], [286, 336, "ADDRESS"]]}
+{"call": "dev-07", "source": "perfect, written", "spans": [[198, 219, "NAME"], [238, 247, "NUMBER"], [303, 332, "NUMBER"], [343, 356, "NAME"], [387, 399, "PHONE"]]}
+{"call": "dev-08", "source": "perfect, written", "spans": [[97, 102, "NUMBER"], [162, 188, "NAME"], [258, 270, "ADDRESS"], [344, 367, "EMAIL"], [404, 416, "PHONE"], [441, 453, "PHONE"]]}
+{"call": "dev-09", "source": "perfect, written", "spans": [[139, 158, "NAME"], [190, 210, "DATE"], [237, 246, "NUMBER"], [280, 327, "ADDRESS"], [346, 349, "ADDRESS"]]}
+{"call": "dev-10", "source": "perfect, written", "spans": [[198, 219, "NAME"], [238, 247, "NUMBER"], [303, 332, "NUMBER"], [343, 355, "NAME"], [386, 398, "PHONE"]]}
+{"call": "dev-11", "source": "perfect, written", "spans": [[162, 182, "NAME"], [220, 268, "ADDRESS"], [342, 366, "EMAIL"], [403, 415, "NUMBER"], [440, 452, "PHONE"]]}
+{"call": "dev-12", "source": "perfect, written", "spans": [[139, 159, "NAME"], [191, 210, "DATE"], [237, 246, "NUMBER"], [280, 325, "ADDRESS"], [344, 347, "ADDRESS"]]}
+{"call": "dev-13", "source": "perfect, written", "spans": [[198, 218, "NAME"], [237, 246, "NUMBER"], [302, 331, "PHONE"], [333, 354, "NAME"], [385, 397, "PHONE"]]}
+{"call": "dev-14", "source": "perfect, written", "spans": [[97, 102, "ADDRESS"], [162, 186, "NAME"], [235, 248, "ADDRESS"], [261, 266, "ADDRESS"], [346, 370, "EMAIL"], [407, 419, "PHONE"], [444, 456, "PHONE"]]}
+{"call": "dev-15", "source": "perfect, written", "spans": [[139, 160, "NAME"], [192, 215, "DATE"], [242, 251, "NUMBER"], [285, 332, "ADDRESS"]]}
+{"call": "dev-01", "source": "perfect, spoken", "spans": [[198, 218, "NAME"], [497, 509, "NAME"]]}
+{"call": "dev-02", "source": "perfect, spoken", "spans": [[180, 209, "NAME"]]}
+{"call": "dev-03", "source": "perfect, spoken", "spans": [[139, 159, "NAME"], [205, 247, "DATE"]]}
+{"call": "dev-04", "source": "perfect, spoken", "spans": [[198, 220, "NAME"]]}
+{"call": "dev-05", "source": "perfect, spoken", "spans": [[192, 209, "NAME"]]}
+{"call": "dev-06", "source": "perfect, spoken", "spans": [[139, 163, "NAME"]]}
+{"call": "dev-07", "source": "perfect, spoken", "spans": [[198, 219, "NAME"], [515, 528, "NAME"]]}
+{"call": "dev-08", "source": "perfect, spoken", "spans": [[199, 224, "NAME"]]}
+{"call": "dev-09", "source": "perfect, spoken", "spans": [[139, 158, "NAME"]]}
+{"call": "dev-10", "source": "perfect, spoken", "spans": [[198, 219, "NAME"], [370, 392, "NUMBER"]]}
+{"call": "dev-11", "source": "perfect, spoken", "spans": [[191, 211, "NAME"]]}
+{"call": "dev-12", "source": "perfect, spoken", "spans": [[139, 158, "NAME"], [270, 331, "DATE"]]}
+{"call": "dev-13", "source": "perfect, spoken", "spans": [[198, 218, "NAME"]]}
+{"call": "dev-14", "source": "perfect, spoken", "spans": [[213, 221, "NAME"]]}
+{"call": "dev-15", "source": "perfect, spoken", "spans": [[139, 160, "NAME"]]}
+{"call": "dev-01", "source": "parakeet-v3", "spans": [[199, 216, "NAME"]]}
+{"call": "dev-02", "source": "parakeet-v3", "spans": [[179, 209, "NAME"]]}
+{"call": "dev-03", "source": "parakeet-v3", "spans": [[121, 141, "NAME"], [476, 482, "NAME"]]}
+{"call": "dev-04", "source": "parakeet-v3", "spans": [[200, 218, "NAME"]]}
+{"call": "dev-05", "source": "parakeet-v3", "spans": [[191, 208, "NAME"]]}
+{"call": "dev-06", "source": "parakeet-v3", "spans": [[135, 140, "NAME"], [147, 156, "NAME"], [363, 383, "ADDRESS"], [546, 551, "NAME"]]}
+{"call": "dev-07", "source": "parakeet-v3", "spans": [[198, 219, "NAME"]]}
+{"call": "dev-08", "source": "parakeet-v3", "spans": [[190, 202, "NAME"]]}
+{"call": "dev-09", "source": "parakeet-v3", "spans": [[139, 158, "NAME"], [367, 370, "ADDRESS"]]}
+{"call": "dev-10", "source": "parakeet-v3", "spans": []}
+{"call": "dev-11", "source": "parakeet-v3", "spans": [[190, 210, "NAME"], [246, 333, "ADDRESS"]]}
+{"call": "dev-12", "source": "parakeet-v3", "spans": []}
+{"call": "dev-13", "source": "parakeet-v3", "spans": [[194, 200, "NAME"], [275, 334, "NUMBER"], [336, 348, "NAME"]]}
+{"call": "dev-14", "source": "parakeet-v3", "spans": []}
+{"call": "dev-15", "source": "parakeet-v3", "spans": [[137, 158, "NAME"], [379, 391, "ADDRESS"]]}
+{"call": "dev-01", "source": "whisper-turbo", "spans": [[197, 217, "NAME"], [236, 245, "NUMBER"], [312, 314, "ADDRESS"], [316, 318, "ADDRESS"], [320, 322, "ADDRESS"], [357, 369, "NAME"], [404, 407, "PHONE"], [409, 412, "PHONE"]]}
+{"call": "dev-02", "source": "whisper-turbo", "spans": [[162, 187, "NAME"], [284, 290, "ADDRESS"], [449, 461, "PHONE"], [486, 496, "PHONE"], [499, 506, "PHONE"]]}
+{"call": "dev-03", "source": "whisper-turbo", "spans": [[137, 157, "NAME"], [188, 209, "DATE"], [235, 244, "NUMBER"]]}
+{"call": "dev-04", "source": "whisper-turbo", "spans": [[198, 219, "NAME"], [238, 251, "NUMBER"], [366, 379, "NAME"], [414, 417, "PHONE"], [419, 422, "ADDRESS"]]}
+{"call": "dev-05", "source": "whisper-turbo", "spans": [[163, 180, "NAME"], [245, 248, "ADDRESS"], [275, 280, "ADDRESS"], [361, 376, "EMAIL"], [411, 423, "PHONE"], [446, 458, "PHONE"]]}
+{"call": "dev-06", "source": "whisper-turbo", "spans": [[138, 160, "NAME"], [191, 213, "DATE"], [239, 251, "NUMBER"], [295, 323, "ADDRESS"], [324, 327, "ADDRESS"]]}
+{"call": "dev-07", "source": "whisper-turbo", "spans": [[199, 220, "NAME"], [239, 259, "PHONE"], [318, 339, "NUMBER"], [356, 363, "NAME"], [393, 404, "PHONE"]]}
+{"call": "dev-08", "source": "whisper-turbo", "spans": [[162, 172, "NAME"], [227, 241, "ADDRESS"], [250, 253, "ADDRESS"], [266, 272, "ADDRESS"], [281, 286, "ADDRESS"], [365, 377, "EMAIL"], [412, 423, "PHONE"], [446, 457, "PHONE"]]}
+{"call": "dev-09", "source": "whisper-turbo", "spans": [[138, 157, "NAME"], [188, 208, "DATE"], [234, 246, "NUMBER"], [298, 301, "ADDRESS"]]}
+{"call": "dev-10", "source": "whisper-turbo", "spans": [[186, 208, "NAME"], [227, 236, "NUMBER"], [291, 298, "NUMBER"], [300, 307, "NAME"], [309, 319, "NAME"], [349, 359, "PHONE"]]}
+{"call": "dev-11", "source": "whisper-turbo", "spans": [[162, 182, "NAME"], [220, 240, "ADDRESS"], [249, 275, "ADDRESS"], [277, 283, "ADDRESS"], [435, 446, "PHONE"], [471, 482, "PHONE"]]}
+{"call": "dev-12", "source": "whisper-turbo", "spans": [[138, 157, "NAME"], [188, 207, "DATE"], [233, 244, "NUMBER"], [316, 319, "ADDRESS"], [346, 361, "ADDRESS"]]}
+{"call": "dev-13", "source": "whisper-turbo", "spans": [[198, 218, "NAME"], [237, 246, "NUMBER"], [305, 318, "NUMBER"], [320, 332, "NAME"], [362, 373, "PHONE"]]}
+{"call": "dev-14", "source": "whisper-turbo", "spans": [[163, 186, "NAME"], [255, 258, "ADDRESS"], [285, 291, "ADDRESS"], [418, 430, "PHONE"], [455, 467, "PHONE"]]}
+{"call": "dev-15", "source": "whisper-turbo", "spans": [[138, 159, "NAME"], [190, 213, "DATE"], [239, 250, "NUMBER"], [283, 301, "ADDRESS"], [310, 312, "ADDRESS"], [314, 316, "ADDRESS"], [332, 338, "ADDRESS"], [340, 346, "ADDRESS"]]}
+{"call": "dev-01", "source": "whisper-small", "spans": [[198, 216, "NAME"], [235, 244, "NUMBER"], [312, 314, "ADDRESS"], [398, 414, "PHONE"]]}
+{"call": "dev-02", "source": "whisper-small", "spans": [[98, 105, "DATE"], [164, 174, "NAME"], [176, 194, "NAME"], [231, 294, "ADDRESS"], [370, 382, "NAME"], [385, 399, "NAME"], [432, 442, "PHONE"], [465, 478, "PHONE"]]}
+{"call": "dev-03", "source": "whisper-small", "spans": [[138, 158, "NAME"], [189, 210, "DATE"], [244, 249, "NAME"], [250, 258, "NUMBER"], [314, 317, "ADDRESS"], [318, 349, "ADDRESS"], [370, 373, "ADDRESS"], [394, 412, "NAME"]]}
+{"call": "dev-04", "source": "whisper-small", "spans": [[197, 216, "NAME"], [378, 385, "NAME"], [425, 428, "ADDRESS"]]}
+{"call": "dev-05", "source": "whisper-small", "spans": [[164, 181, "NAME"], [218, 236, "ADDRESS"], [245, 248, "ADDRESS"], [250, 259, "ADDRESS"], [275, 280, "ADDRESS"], [357, 390, "EMAIL"]]}
+{"call": "dev-06", "source": "whisper-small", "spans": [[138, 147, "NAME"], [149, 162, "NAME"], [193, 215, "DATE"], [322, 342, "ADDRESS"], [351, 392, "ADDRESS"], [430, 443, "NAME"]]}
+{"call": "dev-07", "source": "whisper-small", "spans": [[200, 221, "NAME"], [414, 437, "NAME"]]}
+{"call": "dev-08", "source": "whisper-small", "spans": [[64, 69, "NAME"], [165, 175, "NAME"], [284, 287, "ADDRESS"], [289, 292, "ADDRESS"], [369, 384, "EMAIL"], [418, 430, "PHONE"], [453, 465, "PHONE"]]}
+{"call": "dev-09", "source": "whisper-small", "spans": [[138, 156, "NAME"], [187, 207, "DATE"], [237, 240, "NUMBER"], [242, 245, "NUMBER"], [247, 250, "NUMBER"], [302, 305, "ADDRESS"]]}
+{"call": "dev-10", "source": "whisper-small", "spans": [[187, 206, "NAME"], [225, 234, "NUMBER"], [280, 288, "NUMBER"], [299, 309, "NAME"], [337, 348, "PHONE"]]}
+{"call": "dev-11", "source": "whisper-small", "spans": [[163, 183, "NAME"], [220, 240, "ADDRESS"], [249, 252, "ADDRESS"], [270, 277, "ADDRESS"], [279, 285, "ADDRESS"], [439, 450, "PHONE"], [454, 459, "PHONE"], [482, 493, "PHONE"]]}
+{"call": "dev-12", "source": "whisper-small", "spans": [[140, 145, "NAME"], [191, 210, "DATE"], [244, 255, "NUMBER"], [326, 329, "ADDRESS"], [360, 363, "ADDRESS"]]}
+{"call": "dev-13", "source": "whisper-small", "spans": [[192, 212, "NAME"], [305, 313, "NUMBER"], [356, 357, "PHONE"]]}
+{"call": "dev-14", "source": "whisper-small", "spans": [[95, 101, "NUMBER"], [224, 233, "ADDRESS"], [242, 245, "ADDRESS"], [273, 281, "ADDRESS"], [350, 371, "URL"], [405, 419, "PHONE"], [442, 456, "PHONE"]]}
+{"call": "dev-15", "source": "whisper-small", "spans": [[138, 159, "NAME"], [190, 213, "DATE"], [296, 346, "ADDRESS"], [348, 351, "ADDRESS"], [352, 358, "ADDRESS"], [379, 382, "ADDRESS"]]}
+{"call": "dev-01", "source": "whisper-base", "spans": [[193, 210, "NAME"], [228, 242, "NUMBER"], [336, 348, "NAME"], [377, 388, "PHONE"]]}
+{"call": "dev-02", "source": "whisper-base", "spans": [[162, 178, "NAME"], [287, 298, "ADDRESS"]]}
+{"call": "dev-03", "source": "whisper-base", "spans": [[137, 156, "NAME"], [187, 208, "DATE"], [334, 337, "ADDRESS"], [350, 378, "ADDRESS"], [436, 442, "NAME"]]}
+{"call": "dev-04", "source": "whisper-base", "spans": [[196, 207, "NAME"], [366, 373, "NAME"], [375, 389, "NAME"], [416, 427, "NAME"], [441, 444, "PHONE"], [446, 449, "ADDRESS"]]}
+{"call": "dev-05", "source": "whisper-base", "spans": [[165, 182, "NAME"], [250, 253, "ADDRESS"], [282, 293, "ADDRESS"], [449, 460, "PHONE"], [482, 495, "PHONE"]]}
+{"call": "dev-06", "source": "whisper-base", "spans": [[138, 158, "NAME"], [189, 211, "DATE"], [317, 337, "ADDRESS"], [346, 349, "ADDRESS"]]}
+{"call": "dev-07", "source": "whisper-base", "spans": [[197, 218, "NAME"]]}
+{"call": "dev-08", "source": "whisper-base", "spans": [[412, 423, "PHONE"], [446, 457, "PHONE"]]}
+{"call": "dev-09", "source": "whisper-base", "spans": [[145, 155, "NAME"], [186, 206, "DATE"], [236, 239, "ADDRESS"], [241, 244, "NUMBER"]]}
+{"call": "dev-10", "source": "whisper-base", "spans": [[186, 197, "NAME"], [220, 235, "NUMBER"], [285, 293, "NUMBER"], [294, 301, "NAME"], [303, 314, "NAME"], [344, 356, "PHONE"]]}
+{"call": "dev-11", "source": "whisper-base", "spans": [[64, 68, "NAME"], [165, 185, "NAME"], [274, 280, "ADDRESS"]]}
+{"call": "dev-12", "source": "whisper-base", "spans": [[189, 208, "DATE"], [249, 267, "NUMBER"], [329, 332, "ADDRESS"], [362, 365, "ADDRESS"]]}
+{"call": "dev-13", "source": "whisper-base", "spans": [[193, 213, "NAME"]]}
+{"call": "dev-14", "source": "whisper-base", "spans": [[357, 379, "NUMBER"], [414, 437, "PHONE"], [461, 474, "PHONE"]]}
+{"call": "dev-15", "source": "whisper-base", "spans": [[138, 159, "NAME"], [190, 213, "DATE"]]}
+{"call": "dev-01", "source": "qwen3-asr", "spans": [[192, 210, "NAME"], [226, 235, "NUMBER"]]}
+{"call": "dev-02", "source": "qwen3-asr", "spans": [[96, 101, "NUMBER"], [160, 188, "NAME"], [217, 287, "ADDRESS"], [366, 384, "ADDRESS"], [387, 412, "ADDRESS"], [447, 456, "PHONE"], [480, 490, "PHONE"]]}
+{"call": "dev-03", "source": "qwen3-asr", "spans": [[137, 157, "NAME"], [180, 212, "DATE"], [238, 247, "NUMBER"], [302, 305, "ADDRESS"], [307, 324, "ADDRESS"], [326, 343, "ADDRESS"], [412, 425, "NAME"]]}
+{"call": "dev-04", "source": "qwen3-asr", "spans": [[196, 207, "NAME"], [227, 240, "NUMBER"], [469, 479, "NAME"]]}
+{"call": "dev-05", "source": "qwen3-asr", "spans": [[166, 183, "NAME"], [247, 250, "ADDRESS"], [276, 281, "ADDRESS"], [283, 289, "ADDRESS"], [361, 368, "NAME"], [443, 453, "PHONE"], [477, 487, "PHONE"]]}
+{"call": "dev-06", "source": "qwen3-asr", "spans": [[186, 208, "DATE"], [304, 324, "ADDRESS"], [333, 336, "ADDRESS"], [339, 370, "ADDRESS"]]}
+{"call": "dev-07", "source": "qwen3-asr", "spans": [[195, 216, "NAME"], [434, 448, "NAME"]]}
+{"call": "dev-08", "source": "qwen3-asr", "spans": [[162, 183, "NAME"], [272, 277, "ADDRESS"], [349, 376, "EMAIL"], [411, 420, "PHONE"], [444, 453, "PHONE"]]}
+{"call": "dev-09", "source": "qwen3-asr", "spans": [[134, 150, "NAME"], [173, 193, "DATE"], [219, 227, "NUMBER"]]}
+{"call": "dev-10", "source": "qwen3-asr", "spans": [[187, 208, "NAME"], [224, 233, "NUMBER"], [285, 291, "NUMBER"], [301, 311, "NAME"], [341, 349, "PHONE"]]}
+{"call": "dev-11", "source": "qwen3-asr", "spans": [[162, 182, "NAME"], [210, 238, "ADDRESS"], [247, 251, "ADDRESS"], [270, 275, "ADDRESS"], [277, 283, "ADDRESS"], [368, 371, "ADDRESS"], [436, 446, "PHONE"], [470, 480, "PHONE"]]}
+{"call": "dev-12", "source": "qwen3-asr", "spans": [[27, 32, "NAME"], [136, 153, "NAME"], [176, 181, "NAME"], [185, 204, "DATE"], [238, 260, "NUMBER"], [293, 313, "ADDRESS"], [314, 317, "ADDRESS"], [344, 357, "ADDRESS"], [378, 381, "ADDRESS"], [414, 421, "NAME"]]}
+{"call": "dev-01", "source": "perfect, written | written form", "spans": [[198, 218, "NAME"], [237, 246, "NUMBER"], [302, 326, "NUMBER"], [337, 349, "NAME"], [379, 388, "PHONE"]]}
+{"call": "dev-01", "source": "perfect, spoken | written form", "spans": [[198, 218, "NAME"], [237, 246, "NUMBER"], [308, 330, "PHONE"], [341, 353, "NAME"], [383, 392, "PHONE"]]}
+{"call": "dev-02", "source": "perfect, written | written form", "spans": [[162, 192, "NAME"], [264, 269, "ADDRESS"], [348, 371, "EMAIL"], [407, 416, "NUMBER"], [441, 450, "PHONE"]]}
+{"call": "dev-02", "source": "perfect, spoken | written form", "spans": [[162, 188, "NAME"], [256, 258, "ADDRESS"], [286, 291, "ADDRESS"], [371, 394, "EMAIL"], [430, 439, "NUMBER"], [464, 473, "PHONE"]]}
+{"call": "dev-03", "source": "perfect, written | written form", "spans": [[138, 158, "NAME"], [190, 211, "DATE"], [238, 247, "NUMBER"], [281, 317, "ADDRESS"]]}
+{"call": "dev-03", "source": "perfect, spoken | written form", "spans": [[138, 158, "NAME"], [190, 211, "DATE"], [238, 247, "NUMBER"], [305, 308, "ADDRESS"], [335, 340, "ADDRESS"], [368, 371, "ADDRESS"]]}
+{"call": "dev-04", "source": "perfect, written | written form", "spans": [[198, 220, "NAME"], [239, 248, "NUMBER"], [304, 328, "NUMBER"], [330, 352, "NAME"], [382, 391, "PHONE"]]}
+{"call": "dev-04", "source": "perfect, spoken | written form", "spans": [[198, 220, "NAME"], [239, 248, "NUMBER"], [310, 332, "PHONE"], [334, 356, "NAME"], [386, 395, "PHONE"]]}
+{"call": "dev-05", "source": "perfect, written | written form", "spans": [[97, 102, "ADDRESS"], [162, 179, "NAME"], [217, 239, "ADDRESS"], [252, 264, "ADDRESS"], [337, 360, "EMAIL"], [396, 405, "NUMBER"], [430, 439, "PHONE"]]}
+{"call": "dev-05", "source": "perfect, spoken | written form", "spans": [[97, 102, "ADDRESS"], [162, 179, "NAME"], [244, 247, "ADDRESS"], [275, 280, "ADDRESS"], [282, 288, "ADDRESS"], [361, 384, "EMAIL"], [420, 429, "PHONE"], [454, 463, "PHONE"]]}
+{"call": "dev-06", "source": "perfect, written | written form", "spans": [[151, 161, "NAME"], [193, 215, "DATE"], [242, 251, "NUMBER"], [285, 335, "ADDRESS"]]}
+{"call": "dev-06", "source": "perfect, spoken | written form", "spans": [[138, 160, "NAME"], [192, 214, "DATE"], [241, 250, "NUMBER"], [284, 304, "ADDRESS"], [313, 316, "ADDRESS"], [343, 348, "ADDRESS"]]}
+{"call": "dev-07", "source": "perfect, written | written form", "spans": [[198, 219, "NAME"], [238, 247, "NUMBER"], [303, 327, "NUMBER"], [329, 351, "NAME"], [381, 390, "PHONE"]]}
+{"call": "dev-07", "source": "perfect, spoken | written form", "spans": [[198, 219, "NAME"], [238, 247, "NUMBER"], [309, 331, "PHONE"], [333, 355, "NAME"], [385, 394, "PHONE"]]}
+{"call": "dev-08", "source": "perfect, written | written form", "spans": [[97, 102, "NUMBER"], [162, 188, "NAME"], [258, 270, "ADDRESS"], [343, 366, "EMAIL"], [402, 411, "NUMBER"], [436, 445, "PHONE"]]}
+{"call": "dev-08", "source": "perfect, spoken | written form", "spans": [[162, 187, "NAME"], [279, 284, "ADDRESS"], [286, 292, "ADDRESS"], [365, 388, "EMAIL"], [424, 433, "NUMBER"], [458, 467, "PHONE"]]}
+{"call": "dev-09", "source": "perfect, written | written form", "spans": [[138, 157, "NAME"], [189, 209, "DATE"], [236, 245, "NUMBER"], [279, 326, "ADDRESS"], [345, 348, "ADDRESS"]]}
+{"call": "dev-09", "source": "perfect, spoken | written form", "spans": [[138, 157, "NAME"], [189, 209, "DATE"], [236, 245, "NUMBER"], [279, 297, "ADDRESS"], [306, 308, "ADDRESS"], [336, 341, "ADDRESS"], [369, 372, "ADDRESS"]]}
+{"call": "dev-10", "source": "perfect, written | written form", "spans": [[198, 219, "NAME"], [238, 247, "NUMBER"], [303, 327, "NUMBER"], [380, 389, "PHONE"]]}
+{"call": "dev-10", "source": "perfect, spoken | written form", "spans": [[198, 219, "NAME"], [238, 247, "NUMBER"], [309, 331, "NUMBER"], [342, 354, "NAME"], [384, 393, "PHONE"]]}
+{"call": "dev-11", "source": "perfect, written | written form", "spans": [[97, 102, "ADDRESS"], [162, 182, "NAME"], [220, 254, "ADDRESS"], [256, 268, "ADDRESS"], [341, 365, "EMAIL"], [401, 410, "NUMBER"], [435, 444, "PHONE"]]}
+{"call": "dev-11", "source": "perfect, spoken | written form", "spans": [[162, 182, "NAME"], [220, 240, "ADDRESS"], [249, 251, "ADDRESS"], [279, 284, "ADDRESS"], [286, 292, "ADDRESS"], [365, 389, "EMAIL"], [425, 434, "NUMBER"], [459, 468, "PHONE"]]}
+{"call": "dev-12", "source": "perfect, written | written form", "spans": [[138, 158, "NAME"], [190, 209, "DATE"], [236, 245, "NUMBER"], [279, 324, "ADDRESS"], [343, 348, "ADDRESS"]]}
+{"call": "dev-12", "source": "perfect, spoken | written form", "spans": [[138, 157, "NAME"], [189, 208, "DATE"], [235, 244, "NUMBER"], [302, 305, "ADDRESS"], [332, 337, "ADDRESS"], [365, 368, "ADDRESS"]]}
+{"call": "dev-13", "source": "perfect, written | written form", "spans": [[198, 218, "NAME"], [237, 246, "NUMBER"], [302, 326, "NUMBER"], [328, 349, "NAME"], [379, 388, "PHONE"]]}
+{"call": "dev-13", "source": "perfect, spoken | written form", "spans": [[198, 218, "NAME"], [237, 246, "NUMBER"], [308, 330, "PHONE"], [332, 353, "NAME"], [383, 392, "PHONE"]]}
+{"call": "dev-14", "source": "perfect, written | written form", "spans": [[97, 102, "ADDRESS"], [162, 186, "NAME"], [235, 248, "ADDRESS"], [261, 266, "ADDRESS"], [345, 369, "EMAIL"], [405, 414, "NUMBER"], [439, 448, "PHONE"]]}
+{"call": "dev-14", "source": "perfect, spoken | written form", "spans": [[97, 102, "NUMBER"], [178, 186, "NAME"], [235, 244, "ADDRESS"], [253, 256, "ADDRESS"], [284, 289, "ADDRESS"], [369, 393, "EMAIL"], [429, 438, "NUMBER"], [463, 472, "PHONE"]]}
+{"call": "dev-15", "source": "perfect, written | written form", "spans": [[138, 159, "NAME"], [191, 214, "DATE"], [241, 250, "NUMBER"], [284, 331, "ADDRESS"]]}
+{"call": "dev-15", "source": "perfect, spoken | written form", "spans": [[138, 159, "NAME"], [191, 214, "DATE"], [241, 250, "NUMBER"], [284, 302, "ADDRESS"], [311, 313, "ADDRESS"], [340, 345, "ADDRESS"], [347, 353, "ADDRESS"]]}
+{"call": "dev-01", "source": "parakeet-v3 | written form", "spans": [[199, 216, "NAME"], [234, 243, "NUMBER"], [296, 318, "NUMBER"], [319, 331, "NAME"], [358, 367, "PHONE"]]}
+{"call": "dev-02", "source": "parakeet-v3 | written form", "spans": [[97, 102, "NUMBER"], [162, 192, "NAME"], [285, 290, "ADDRESS"], [342, 379, "EMAIL"], [409, 418, "PHONE"], [443, 452, "PHONE"]]}
+{"call": "dev-03", "source": "parakeet-v3 | written form", "spans": [[120, 140, "NAME"], [150, 171, "DATE"], [197, 206, "NUMBER"], [262, 265, "ADDRESS"], [267, 275, "ADDRESS"], [291, 296, "ADDRESS"], [298, 302, "ADDRESS"], [322, 325, "ADDRESS"], [354, 360, "NAME"]]}
+{"call": "dev-04", "source": "parakeet-v3 | written form", "spans": [[200, 218, "NAME"], [284, 306, "NUMBER"]]}
+{"call": "dev-05", "source": "parakeet-v3 | written form", "spans": [[97, 102, "NUMBER"], [162, 179, "NAME"], [243, 246, "ADDRESS"], [273, 289, "ADDRESS"], [361, 384, "EMAIL"], [417, 426, "NUMBER"], [450, 459, "PHONE"]]}
+{"call": "dev-06", "source": "parakeet-v3 | written form", "spans": [[134, 139, "NAME"], [140, 155, "NAME"], [180, 197, "DATE"], [222, 231, "NUMBER"], [263, 283, "ADDRESS"], [292, 295, "ADDRESS"], [323, 328, "ADDRESS"]]}
+{"call": "dev-07", "source": "parakeet-v3 | written form", "spans": [[198, 219, "NAME"], [235, 253, "NUMBER"], [292, 313, "NUMBER"], [362, 382, "PHONE"]]}
+{"call": "dev-08", "source": "parakeet-v3 | written form", "spans": [[154, 166, "NAME"], [235, 238, "ADDRESS"], [263, 275, "ADDRESS"], [367, 376, "PHONE"], [400, 409, "PHONE"]]}
+{"call": "dev-09", "source": "parakeet-v3 | written form", "spans": [[138, 157, "NAME"], [187, 207, "DATE"], [237, 245, "NUMBER"], [296, 299, "ADDRESS"]]}
+{"call": "dev-10", "source": "parakeet-v3 | written form", "spans": [[152, 161, "NUMBER"]]}
+{"call": "dev-11", "source": "parakeet-v3 | written form", "spans": [[97, 102, "NUMBER"], [161, 181, "NAME"], [217, 237, "ADDRESS"], [246, 248, "ADDRESS"], [275, 280, "ADDRESS"], [282, 288, "ADDRESS"], [356, 379, "EMAIL"], [450, 462, "PHONE"]]}
+{"call": "dev-12", "source": "parakeet-v3 | written form", "spans": [[167, 186, "DATE"], [212, 221, "NUMBER"], [290, 293, "ADDRESS"], [320, 325, "ADDRESS"]]}
+{"call": "dev-13", "source": "parakeet-v3 | written form", "spans": [[194, 200, "NAME"], [201, 209, "NUMBER"], [234, 247, "NUMBER"], [249, 261, "NAME"], [290, 295, "PHONE"], [300, 304, "PHONE"]]}
+{"call": "dev-14", "source": "parakeet-v3 | written form", "spans": [[230, 235, "ADDRESS"], [299, 318, "EMAIL"], [353, 362, "PHONE"], [385, 394, "PHONE"]]}
+{"call": "dev-15", "source": "parakeet-v3 | written form", "spans": [[136, 157, "NAME"], [188, 211, "DATE"], [236, 245, "NUMBER"], [283, 295, "ADDRESS"], [304, 316, "ADDRESS"], [332, 337, "ADDRESS"]]}
+{"call": "dev-01", "source": "whisper-base | written form", "spans": [[192, 209, "NAME"], [227, 235, "NUMBER"], [288, 306, "NUMBER"], [361, 367, "PHONE"]]}
+{"call": "dev-02", "source": "whisper-base | written form", "spans": [[161, 177, "NAME"], [286, 296, "ADDRESS"], [382, 385, "PHONE"], [445, 454, "PHONE"], [479, 492, "PHONE"]]}
+{"call": "dev-03", "source": "whisper-base | written form", "spans": [[136, 155, "NAME"], [192, 207, "DATE"], [233, 244, "NUMBER"], [314, 317, "ADDRESS"], [330, 347, "ADDRESS"], [402, 408, "NAME"]]}
+{"call": "dev-04", "source": "whisper-base | written form", "spans": [[195, 206, "NAME"], [244, 249, "ADDRESS"], [324, 341, "NUMBER"], [343, 350, "NAME"], [352, 366, "NAME"], [413, 419, "PHONE"]]}
+{"call": "dev-05", "source": "whisper-base | written form", "spans": [[163, 180, "NAME"], [248, 251, "ADDRESS"], [280, 290, "ADDRESS"], [361, 392, "EMAIL"], [424, 432, "PHONE"], [454, 463, "PHONE"]]}
+{"call": "dev-06", "source": "whisper-base | written form", "spans": [[137, 157, "NAME"], [188, 210, "DATE"], [236, 250, "NUMBER"], [300, 328, "ADDRESS"], [329, 333, "ADDRESS"], [360, 365, "ADDRESS"]]}
+{"call": "dev-07", "source": "whisper-base | written form", "spans": [[195, 216, "NAME"], [239, 272, "ADDRESS"], [332, 445, "PHONE"]]}
+{"call": "dev-08", "source": "whisper-base | written form", "spans": [[84, 91, "NUMBER"], [406, 415, "PHONE"], [438, 447, "PHONE"]]}
+{"call": "dev-09", "source": "whisper-base | written form", "spans": [[144, 154, "NAME"], [185, 205, "DATE"], [231, 240, "NUMBER"]]}
+{"call": "dev-10", "source": "whisper-base | written form", "spans": [[185, 196, "NAME"], [219, 232, "NUMBER"], [282, 289, "NUMBER"], [290, 297, "NAME"], [299, 310, "NAME"], [336, 346, "PHONE"], [396, 400, "ADDRESS"]]}
+{"call": "dev-11", "source": "whisper-base | written form", "spans": [[64, 68, "NAME"], [97, 102, "NUMBER"], [163, 183, "NAME"], [248, 253, "ADDRESS"], [271, 276, "ADDRESS"], [418, 437, "PHONE"], [469, 475, "PHONE"]]}
+{"call": "dev-12", "source": "whisper-base | written form", "spans": [[188, 207, "DATE"], [248, 257, "NUMBER"], [323, 326, "ADDRESS"], [352, 357, "ADDRESS"]]}
+{"call": "dev-13", "source": "whisper-base | written form", "spans": [[193, 213, "NAME"], [334, 342, "NUMBER"], [387, 391, "PHONE"]]}
+{"call": "dev-14", "source": "whisper-base | written form", "spans": [[96, 101, "NUMBER"], [280, 285, "ADDRESS"], [350, 371, "NUMBER"], [406, 421, "PHONE"], [445, 455, "PHONE"]]}
+{"call": "dev-15", "source": "whisper-base | written form", "spans": [[137, 158, "NAME"], [189, 212, "DATE"], [238, 249, "NUMBER"], [285, 301, "ADDRESS"], [309, 312, "ADDRESS"], [329, 341, "ADDRESS"], [394, 405, "ADDRESS"]]}
+{"call": "dev-01", "source": "whisper-small | written form", "spans": [[197, 215, "NAME"], [234, 243, "NUMBER"], [303, 325, "NUMBER"], [338, 350, "NAME"], [379, 388, "PHONE"]]}
+{"call": "dev-02", "source": "whisper-small | written form", "spans": [[162, 172, "NAME"], [174, 192, "NAME"], [229, 290, "ADDRESS"], [365, 377, "NAME"], [380, 394, "NAME"], [426, 435, "PHONE"], [458, 469, "PHONE"]]}
+{"call": "dev-03", "source": "whisper-small | written form", "spans": [[137, 157, "NAME"], [188, 209, "DATE"], [249, 257, "NUMBER"], [313, 316, "ADDRESS"], [317, 341, "ADDRESS"], [342, 347, "ADDRESS"], [368, 371, "ADDRESS"], [392, 410, "NAME"]]}
+{"call": "dev-04", "source": "whisper-small | written form", "spans": [[196, 215, "NAME"], [234, 243, "NUMBER"], [307, 329, "NUMBER"], [347, 354, "NAME"], [383, 392, "PHONE"], [429, 441, "NUMBER"]]}
+{"call": "dev-05", "source": "whisper-small | written form", "spans": [[162, 179, "NAME"], [216, 234, "ADDRESS"], [243, 246, "ADDRESS"], [273, 278, "ADDRESS"], [354, 382, "EMAIL"], [416, 425, "PHONE"], [449, 458, "PHONE"]]}
+{"call": "dev-06", "source": "whisper-small | written form", "spans": [[137, 146, "NAME"], [148, 161, "NAME"], [192, 214, "DATE"], [240, 254, "NUMBER"], [301, 321, "ADDRESS"], [330, 369, "ADDRESS"], [390, 395, "ADDRESS"], [406, 418, "NAME"]]}
+{"call": "dev-07", "source": "whisper-small | written form", "spans": [[199, 220, "NAME"], [343, 357, "PHONE"], [363, 371, "PHONE"], [375, 398, "NAME"], [426, 438, "PHONE"]]}
+{"call": "dev-08", "source": "whisper-small | written form", "spans": [[64, 69, "NAME"], [98, 103, "NUMBER"], [162, 172, "NAME"], [281, 287, "ADDRESS"], [363, 378, "EMAIL"], [411, 420, "PHONE"], [443, 452, "PHONE"]]}
+{"call": "dev-09", "source": "whisper-small | written form", "spans": [[137, 155, "NAME"], [186, 206, "DATE"], [232, 240, "NUMBER"], [297, 302, "ADDRESS"]]}
+{"call": "dev-10", "source": "whisper-small | written form", "spans": [[186, 205, "NAME"], [224, 233, "NUMBER"], [279, 286, "NUMBER"], [297, 307, "NAME"], [334, 343, "PHONE"]]}
+{"call": "dev-11", "source": "whisper-small | written form", "spans": [[97, 102, "NUMBER"], [161, 181, "NAME"], [218, 238, "ADDRESS"], [247, 250, "ADDRESS"], [268, 273, "ADDRESS"], [275, 281, "ADDRESS"], [366, 369, "ADDRESS"], [438, 441, "PHONE"], [464, 470, "PHONE"], [474, 477, "PHONE"]]}
+{"call": "dev-12", "source": "whisper-small | written form", "spans": [[139, 144, "NAME"], [190, 210, "DATE"], [236, 244, "NUMBER"], [315, 318, "ADDRESS"], [345, 359, "ADDRESS"]]}
+{"call": "dev-13", "source": "whisper-small | written form", "spans": [[192, 212, "NAME"], [231, 239, "NUMBER"], [299, 309, "NUMBER"], [339, 351, "PHONE"]]}
+{"call": "dev-14", "source": "whisper-small | written form", "spans": [[95, 100, "ADDRESS"], [221, 230, "ADDRESS"], [239, 242, "ADDRESS"], [270, 276, "ADDRESS"], [344, 365, "URL"], [398, 407, "NUMBER"], [430, 439, "PHONE"]]}
+{"call": "dev-15", "source": "whisper-small | written form", "spans": [[137, 158, "NAME"], [189, 212, "DATE"], [238, 247, "NUMBER"], [280, 305, "ADDRESS"], [306, 331, "ADDRESS"]]}
+{"call": "dev-01", "source": "whisper-turbo | written form", "spans": [[197, 217, "NAME"], [236, 245, "NUMBER"], [304, 326, "NUMBER"], [328, 335, "NAME"], [337, 349, "NAME"], [378, 387, "PHONE"]]}
+{"call": "dev-02", "source": "whisper-turbo | written form", "spans": [[162, 190, "NAME"], [284, 289, "ADDRESS"], [368, 393, "EMAIL"], [425, 434, "PHONE"], [459, 470, "PHONE"]]}
+{"call": "dev-03", "source": "whisper-turbo | written form", "spans": [[136, 156, "NAME"], [187, 208, "DATE"], [234, 243, "NUMBER"], [331, 336, "ADDRESS"]]}
+{"call": "dev-04", "source": "whisper-turbo | written form", "spans": [[198, 219, "NAME"], [238, 247, "NUMBER"], [313, 333, "PHONE"], [335, 342, "NAME"], [344, 357, "NAME"], [386, 395, "PHONE"]]}
+{"call": "dev-05", "source": "whisper-turbo | written form", "spans": [[97, 102, "NUMBER"], [162, 179, "NAME"], [244, 247, "ADDRESS"], [274, 279, "ADDRESS"], [359, 374, "EMAIL"], [408, 417, "NUMBER"], [440, 449, "PHONE"]]}
+{"call": "dev-06", "source": "whisper-turbo | written form", "spans": [[137, 159, "NAME"], [190, 212, "DATE"], [238, 248, "NUMBER"], [281, 309, "ADDRESS"], [310, 314, "ADDRESS"], [340, 345, "ADDRESS"]]}
+{"call": "dev-07", "source": "whisper-turbo | written form", "spans": [[199, 220, "NAME"], [239, 251, "NUMBER"], [310, 331, "NUMBER"], [342, 355, "NAME"], [384, 393, "PHONE"], [430, 442, "ADDRESS"]]}
+{"call": "dev-08", "source": "whisper-turbo | written form", "spans": [[96, 101, "NUMBER"], [161, 171, "NAME"], [226, 240, "ADDRESS"], [249, 252, "ADDRESS"], [265, 271, "ADDRESS"], [280, 285, "ADDRESS"], [363, 375, "EMAIL"], [409, 418, "NUMBER"], [441, 450, "PHONE"]]}
+{"call": "dev-09", "source": "whisper-turbo | written form", "spans": [[137, 156, "NAME"], [187, 207, "DATE"], [233, 242, "NUMBER"], [294, 299, "ADDRESS"]]}
+{"call": "dev-10", "source": "whisper-turbo | written form", "spans": [[186, 208, "NAME"], [227, 236, "NUMBER"], [291, 298, "NUMBER"], [300, 307, "NAME"], [309, 319, "NAME"], [348, 358, "PHONE"]]}
+{"call": "dev-11", "source": "whisper-turbo | written form", "spans": [[96, 101, "NUMBER"], [161, 181, "NAME"], [219, 239, "ADDRESS"], [248, 251, "ADDRESS"], [269, 274, "ADDRESS"], [354, 377, "EMAIL"], [412, 421, "NUMBER"], [446, 455, "PHONE"]]}
+{"call": "dev-12", "source": "whisper-turbo | written form", "spans": [[137, 156, "NAME"], [187, 206, "DATE"], [232, 241, "NUMBER"], [310, 313, "ADDRESS"], [340, 345, "ADDRESS"]]}
+{"call": "dev-13", "source": "whisper-turbo | written form", "spans": [[198, 218, "NAME"], [237, 246, "NUMBER"], [305, 318, "NUMBER"], [320, 332, "NAME"], [361, 370, "PHONE"]]}
+{"call": "dev-14", "source": "whisper-turbo | written form", "spans": [[97, 102, "NUMBER"], [162, 185, "NAME"], [254, 257, "ADDRESS"], [284, 289, "ADDRESS"], [414, 423, "NUMBER"], [448, 457, "PHONE"]]}
+{"call": "dev-15", "source": "whisper-turbo | written form", "spans": [[137, 158, "NAME"], [189, 212, "DATE"], [238, 247, "NUMBER"], [280, 298, "ADDRESS"], [307, 311, "ADDRESS"], [327, 332, "ADDRESS"]]}
+{"call": "dev-01", "source": "qwen3-asr | written form", "spans": [[192, 210, "NAME"], [226, 235, "NUMBER"], [285, 307, "NUMBER"], [309, 329, "NAME"], [358, 367, "PHONE"]]}
+{"call": "dev-02", "source": "qwen3-asr | written form", "spans": [[160, 188, "NAME"], [217, 244, "ADDRESS"], [282, 287, "ADDRESS"], [358, 390, "EMAIL"], [421, 430, "PHONE"], [454, 464, "PHONE"]]}
+{"call": "dev-03", "source": "qwen3-asr | written form", "spans": [[136, 156, "NAME"], [179, 211, "DATE"], [237, 246, "NUMBER"], [301, 304, "ADDRESS"], [306, 323, "ADDRESS"], [325, 342, "ADDRESS"], [403, 416, "NAME"]]}
+{"call": "dev-04", "source": "qwen3-asr | written form", "spans": [[194, 205, "NAME"], [225, 238, "NUMBER"], [292, 314, "NUMBER"], [316, 323, "NAME"], [325, 335, "NAME"], [361, 373, "NAME"], [374, 382, "PHONE"]]}
+{"call": "dev-05", "source": "qwen3-asr | written form", "spans": [[100, 105, "NUMBER"], [164, 181, "NAME"], [245, 248, "ADDRESS"], [274, 279, "ADDRESS"], [281, 287, "ADDRESS"], [358, 388, "EMAIL"], [423, 432, "PHONE"], [456, 465, "PHONE"]]}
+{"call": "dev-06", "source": "qwen3-asr | written form", "spans": [[185, 207, "DATE"], [233, 247, "NUMBER"], [293, 321, "ADDRESS"], [322, 343, "ADDRESS"], [351, 356, "ADDRESS"]]}
+{"call": "dev-07", "source": "qwen3-asr | written form", "spans": [[195, 216, "NAME"], [233, 241, "NUMBER"], [284, 306, "NUMBER"], [308, 331, "NAME"], [357, 363, "PHONE"], [366, 372, "PHONE"]]}
+{"call": "dev-08", "source": "qwen3-asr | written form", "spans": [[97, 102, "NUMBER"], [161, 182, "NAME"], [269, 274, "ADDRESS"], [345, 372, "EMAIL"], [406, 415, "PHONE"], [439, 448, "PHONE"]]}
+{"call": "dev-09", "source": "qwen3-asr | written form", "spans": [[134, 150, "NAME"], [173, 193, "DATE"], [219, 227, "NUMBER"], [279, 282, "ADDRESS"], [311, 319, "ADDRESS"]]}
+{"call": "dev-10", "source": "qwen3-asr | written form", "spans": [[187, 208, "NAME"], [224, 243, "NUMBER"], [283, 289, "NUMBER"], [299, 309, "NAME"], [338, 346, "PHONE"]]}
+{"call": "dev-11", "source": "qwen3-asr | written form", "spans": [[96, 101, "NUMBER"], [160, 180, "NAME"], [208, 212, "ADDRESS"], [216, 236, "ADDRESS"], [245, 249, "ADDRESS"], [268, 273, "ADDRESS"], [345, 374, "EMAIL"], [408, 418, "PHONE"], [442, 452, "PHONE"]]}
+{"call": "dev-12", "source": "qwen3-asr | written form", "spans": [[27, 32, "NAME"], [135, 145, "NAME"], [146, 152, "NAME"], [175, 180, "NAME"], [184, 203, "DATE"], [237, 258, "NUMBER"], [312, 315, "ADDRESS"], [342, 356, "ADDRESS"], [376, 379, "ADDRESS"], [409, 416, "NAME"]]}

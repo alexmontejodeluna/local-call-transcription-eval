@@ -1,0 +1,5183 @@
+{
+ "whisper-base": {
+  "repo": "Systran/faster-whisper-base",
+  "revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+  "licence": "MIT",
+  "files": {
+   "config.json": {
+    "bytes": 2309,
+    "sha256": "56a6d8110d311f19c8f0471e562832c7527f146b567275bfca59fcf7c184da9a"
+   },
+   "model.bin": {
+    "bytes": 145217532,
+    "sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9"
+   },
+   "tokenizer.json": {
+    "bytes": 2203239,
+    "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+   },
+   "vocabulary.txt": {
+    "bytes": 459861,
+    "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+   }
+  }
+ },
+ "whisper-small": {
+  "repo": "Systran/faster-whisper-small",
+  "revision": "536b0662742c02347bc0e980a01041f333bce120",
+  "licence": "MIT",
+  "files": {
+   "config.json": {
+    "bytes": 2370,
+    "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828"
+   },
+   "model.bin": {
+    "bytes": 483546902,
+    "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671"
+   },
+   "tokenizer.json": {
+    "bytes": 2203239,
+    "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+   },
+   "vocabulary.txt": {
+    "bytes": 459861,
+    "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+   }
+  }
+ },
+ "whisper-turbo": {
+  "repo": "deepdml/faster-whisper-large-v3-turbo-ct2",
+  "revision": "4df90f75321148c3a29a9e2351b7ddf8f5b115a8",
+  "licence": "MIT",
+  "files": {
+   "config.json": {
+    "bytes": 2263,
+    "sha256": "b0253ea6c0d3bea6b1e19e91a02acfd3b53f4467362efcb5a3e6b16c9b3a9b7e"
+   },
+   "model.bin": {
+    "bytes": 1617884929,
+    "sha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da"
+   },
+   "preprocessor_config.json": {
+    "bytes": 340,
+    "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711"
+   },
+   "tokenizer.json": {
+    "bytes": 2710337,
+    "sha256": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd"
+   },
+   "vocabulary.json": {
+    "bytes": 1068114,
+    "sha256": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1"
+   }
+  }
+ },
+ "parakeet-v3": {
+  "repo": "csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8",
+  "revision": "47ae16ffe8296c615b38407145d645adf5f9e8c0",
+  "licence": "CC-BY-4.0 (NVIDIA)",
+  "files": {
+   "decoder.int8.onnx": {
+    "bytes": 11845274,
+    "sha256": "0222a86147299d4dee90edf95b6d13827edb42ad8b7c9cf0b2582f030937c0b5"
+   },
+   "encoder.int8.onnx": {
+    "bytes": 653312901,
+    "sha256": "269c3819b33395c9a85b68afa6378d76cb52ccb2f38cb9e657285c23e0a1ebe8"
+   },
+   "joiner.int8.onnx": {
+    "bytes": 6355277,
+    "sha256": "cbd02f3696e9944970111fb439d9c3fd365a80374565f13f2b9c7007d253fc98"
+   },
+   "tokens.txt": {
+    "bytes": 93939,
+    "sha256": "d58544679ea4bc6ac563d1f545eb7d474bd6cfa467f0a6e2c1dc1c7d37e3c35d"
+   }
+  }
+ },
+ "qwen3-asr": {
+  "repo": "csukuangfj2/sherpa-onnx-qwen3-asr-0.6B-int8-2026-03-25",
+  "revision": "68818b2313fe77bd06f6a7c5068ff3ef59d02b8a",
+  "licence": "Apache-2.0 (Qwen team)",
+  "files": {
+   "conv_frontend.onnx": {
+    "bytes": 44148281,
+    "sha256": "d22dc4423e0940e49884e903d2ea2f7e5567c14fc1aed97e4e26d6b8f208ef9e"
+   },
+   "decoder.int8.onnx": {
+    "bytes": 755914231,
+    "sha256": "4f6885be5959ae26af3089d38ee7972c5fafbeeb1cf8d5e76eab6d8b61ca5771"
+   },
+   "encoder.int8.onnx": {
+    "bytes": 182491662,
+    "sha256": "60748d3e6744a57c9c91e1b17424a6c2990567e8adceb0783940c03ed98fa9d9"
+   },
+   "tokenizer/merges.txt": {
+    "bytes": 1671853,
+    "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+   },
+   "tokenizer/tokenizer_config.json": {
+    "bytes": 12487,
+    "sha256": "4942d005604266809309cabc9f4e9cb89ce855d59b14681fdc0e1cc62ea26c4c"
+   },
+   "tokenizer/vocab.json": {
+    "bytes": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+   }
+  }
+ },
+ "privacy-filter": {
+  "repo": "openai/privacy-filter",
+  "revision": "7ffa9a043d54d1be65afb281eddf0ffbe629385b",
+  "licence": "Apache-2.0 (OpenAI)",
+  "files": {
+   "config.json": {
+    "bytes": 3039,
+    "sha256": "b2b26a4a4a000639ad30b0c264adbefe365bdb567fbd7bb27303b8c438375bd1"
+   },
+   "onnx/model_q4.onnx": {
+    "bytes": 160219,
+    "sha256": "8f7dee8b46d096f052b359375dfba5d983cc4d18c44a783bf548615c472f8dea"
+   },
+   "onnx/model_q4.onnx_data": {
+    "bytes": 917120144,
+    "sha256": "f30998e28c71c5374cc7e8b7de8f0f83e981592c0c2d652d2ad4928454dbb496"
+   },
+   "tokenizer.json": {
+    "bytes": 27868174,
+    "sha256": "0614fe83cadab421296e664e1f48f4261fa8fef6e03e63bb75c20f38e37d07d3"
+   },
+   "tokenizer_config.json": {
+    "bytes": 234,
+    "sha256": "6c14af9ce1a284d3c3c5146b26efe4cd589c68e1dd4e9d94455606ec911ba774"
+   },
+   "viterbi_calibration.json": {
+    "bytes": 372,
+    "sha256": "bbc8611ef08a55ed72d64856cbbbb9a91db8dfa881f0a92e2afbad6e4bbc775a"
+   }
+  }
+ },
+ "piper-davefx": {
+  "repo": "csukuangfj/vits-piper-es_ES-davefx-medium",
+  "revision": "d5cddb304d484989611c1684db8878d4ef2fc506",
+  "licence": "CC0 voice",
+  "files": {
+   "MODEL_CARD": {
+    "bytes": 275,
+    "sha256": "17523d253d605b262341aac23226b49686c31992af90236bd0abb7d4d154774d"
+   },
+   "es_ES-davefx-medium.onnx": {
+    "bytes": 63201422,
+    "sha256": "329fc723ef304f8688df9ef819eea169a4181f60a77f53e087b19dbca07b09f8"
+   },
+   "es_ES-davefx-medium.onnx.json": {
+    "bytes": 4817,
+    "sha256": "0e0dda87c732f6f38771ff274a6380d9252f327dca77aa2963d5fbdf9ec54842"
+   },
+   "espeak-ng-data/en_dict": {
+    "bytes": 166944,
+    "sha256": "71bd330ba8a2e3e8076e631508208ef49449d6147c17b7bd2b4b1e1468292e35"
+   },
+   "espeak-ng-data/es_dict": {
+    "bytes": 49252,
+    "sha256": "3fa93e251eab80838a2d6207ee58c9c847270a65fe3fae98850e0185b5a2186c"
+   },
+   "espeak-ng-data/intonations": {
+    "bytes": 2040,
+    "sha256": "3f8af65fd3eda9759a10f021d61361c120871f463515229c925995c7f90918cc"
+   },
+   "espeak-ng-data/lang/aav/vi": {
+    "bytes": 111,
+    "sha256": "3199c980f9e23a88a2aa693cd631bf4fcb0f3408c4272bc01b7ac0ff8e79d778"
+   },
+   "espeak-ng-data/lang/aav/vi-VN-x-central": {
+    "bytes": 143,
+    "sha256": "b351f13c6ed0da37561df25f45579872ff9863920ad66b94e27327a2c611755b"
+   },
+   "espeak-ng-data/lang/aav/vi-VN-x-south": {
+    "bytes": 142,
+    "sha256": "c0a0a2c894cd57b0bbacf9ef4efb8d89bfaf9feb164830e1539f599e7cc4e021"
+   },
+   "espeak-ng-data/lang/art/eo": {
+    "bytes": 41,
+    "sha256": "0254b93c8af79d9666a7667ca8b33b21a5453012da4ea0acd79660a9695f89d4"
+   },
+   "espeak-ng-data/lang/art/ia": {
+    "bytes": 29,
+    "sha256": "8fb11718030f8b29146f773ca462b838a6c660f166933eb6f1498c361f2e958b"
+   },
+   "espeak-ng-data/lang/art/io": {
+    "bytes": 50,
+    "sha256": "8e8391c7f40b7f9d2307faff8018a40dd2b448df4bd581a2950ee8393a00cebf"
+   },
+   "espeak-ng-data/lang/art/jbo": {
+    "bytes": 69,
+    "sha256": "d9529de82dccbd95f83c1de401f4ea661609bde644546e9ef421241b7043c00e"
+   },
+   "espeak-ng-data/lang/art/lfn": {
+    "bytes": 135,
+    "sha256": "394874fd9022e37cdc307c3386e81f1c0c133a8e9c5fdff74888b519f2c6d648"
+   },
+   "espeak-ng-data/lang/art/piqd": {
+    "bytes": 56,
+    "sha256": "d1a559b714cd8dd0ea9e46c4574e06c4f451957fb17bf39b945a89b9586f8b97"
+   },
+   "espeak-ng-data/lang/art/py": {
+    "bytes": 140,
+    "sha256": "59e54b95e8571417f43db37a7fd7e351af4e22a8c250cfb66af394f8ed6c4e9c"
+   },
+   "espeak-ng-data/lang/art/qdb": {
+    "bytes": 57,
+    "sha256": "52b83fc4f294580ebabd71df641ab5beec6b308758a3458b497124737589a7d8"
+   },
+   "espeak-ng-data/lang/art/qya": {
+    "bytes": 173,
+    "sha256": "78ae3f4d70208a9f69e2c26a6a3b5db28d7e6a58740fae937f51dd7fc9faeb1b"
+   },
+   "espeak-ng-data/lang/art/sjn": {
+    "bytes": 175,
+    "sha256": "61d85974b6841dfbfcc8cb92ad0742696cb87a6a85d5a28fe99895e46ef9de6f"
+   },
+   "espeak-ng-data/lang/azc/nci": {
+    "bytes": 114,
+    "sha256": "7bf70cb18e969398f74428b91c694a4483eaebd6733ecc437eb8714bbf7fff76"
+   },
+   "espeak-ng-data/lang/bat/lt": {
+    "bytes": 28,
+    "sha256": "7691c7ca1e79fc9728c70a0d22830eb113a0124bf96807e2a1ace3c6bf0c2f89"
+   },
+   "espeak-ng-data/lang/bat/ltg": {
+    "bytes": 312,
+    "sha256": "be716cbbdcb5fe319eed88abd4a44c3329a06e1dc468c8363d3f43cca2683a11"
+   },
+   "espeak-ng-data/lang/bat/lv": {
+    "bytes": 229,
+    "sha256": "f08a801dacccace62f5b90166428e90e088818d92dd5f9333ebbe834b0f21c16"
+   },
+   "espeak-ng-data/lang/bnt/sw": {
+    "bytes": 41,
+    "sha256": "271dd28b3ec41adeea53f1146249ba6cab61572963ab2743041114d95784e368"
+   },
+   "espeak-ng-data/lang/bnt/tn": {
+    "bytes": 42,
+    "sha256": "2243a1fc208dfdc37e154e837c0e782afc325d4acfbacc22718b7f05583ace92"
+   },
+   "espeak-ng-data/lang/ccs/ka": {
+    "bytes": 124,
+    "sha256": "68788b99dba7b82cdf8fc9dd05134bd72cf21f0b4c07b13b67b6f036e6294cba"
+   },
+   "espeak-ng-data/lang/cel/cy": {
+    "bytes": 37,
+    "sha256": "67bc33b4a66041e6343dfb98e1950d1089eecb68731f346fcc4f47cd07e79970"
+   },
+   "espeak-ng-data/lang/cel/ga": {
+    "bytes": 66,
+    "sha256": "29c2cc5736ceb2bd9ef745694d4abf7ed363a33569dfbe745811d4703b7b6cce"
+   },
+   "espeak-ng-data/lang/cel/gd": {
+    "bytes": 51,
+    "sha256": "7da0ba464579c367089109826ec15c2584a17417cca4a2c66dae0318d33e3128"
+   },
+   "espeak-ng-data/lang/cus/om": {
+    "bytes": 39,
+    "sha256": "b7c563f1effd83c08f3d229fb5a13d074513b85165ce4359a674ef30ca71786b"
+   },
+   "espeak-ng-data/lang/dra/kn": {
+    "bytes": 55,
+    "sha256": "c988a5226fa27ee6768b45566ce999ced9a4b68f8e79232b323d5903f4bb2258"
+   },
+   "espeak-ng-data/lang/dra/ml": {
+    "bytes": 57,
+    "sha256": "aa7e1f1f239ba55a8a79ed1f3544e9a51b94efe53925de60d4ff737273660b5c"
+   },
+   "espeak-ng-data/lang/dra/ta": {
+    "bytes": 51,
+    "sha256": "5bc213eb163bbf069cbfe4f2e9f7e7db71a719d8c0a96e95401d94c992960ed7"
+   },
+   "espeak-ng-data/lang/dra/te": {
+    "bytes": 70,
+    "sha256": "176ca4a81feb2181393edff3e2d5c0253cb52239392c4b809c61501d60c69811"
+   },
+   "espeak-ng-data/lang/esx/kl": {
+    "bytes": 30,
+    "sha256": "d08cf6ff60b99e6c2ceda549bcbb1a57580915d6a4d50c7f0f5d75289d9fb45a"
+   },
+   "espeak-ng-data/lang/eu": {
+    "bytes": 54,
+    "sha256": "a16e4e4d9b910a6e25a2a55913c812badc4fc3cbece0b8d49a64af112782d5a5"
+   },
+   "espeak-ng-data/lang/gmq/da": {
+    "bytes": 43,
+    "sha256": "e8dd5e0d30ff0694a7ee839faa8ed35c015eb927a737aba1f120c00005692eaf"
+   },
+   "espeak-ng-data/lang/gmq/is": {
+    "bytes": 27,
+    "sha256": "16c077e6222acfc7702046fa3579bb5d6b57ece98646229e13be2233f9fdcbd7"
+   },
+   "espeak-ng-data/lang/gmq/nb": {
+    "bytes": 87,
+    "sha256": "d47966621312fb95570539f446982f6deb98fd46d9b71fec4a0005a6bace8f46"
+   },
+   "espeak-ng-data/lang/gmq/sv": {
+    "bytes": 25,
+    "sha256": "02727d3b25fc82409bd2cd1ebb444fdb2d5d3f3de7f76b95fc9ed9164c3e59c3"
+   },
+   "espeak-ng-data/lang/gmw/af": {
+    "bytes": 123,
+    "sha256": "fb8ccc05f5eae1754b5aa7e92cb919defdd0810b70eec19f7c77cf836e51db09"
+   },
+   "espeak-ng-data/lang/gmw/de": {
+    "bytes": 42,
+    "sha256": "f3cca92f94b70f8c25a29ee0a4c9ce4c7f1022241532e0647fa2b7f698bf104e"
+   },
+   "espeak-ng-data/lang/gmw/en": {
+    "bytes": 140,
+    "sha256": "4605d5330801de3641c6e366d15f129ea1f5ffbce8722642aba01ace07ab9c83"
+   },
+   "espeak-ng-data/lang/gmw/en-029": {
+    "bytes": 335,
+    "sha256": "faeb8cb201056775f733acbd908c66555fe57bf01cb063920f178f389cbf85d3"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-scotland": {
+    "bytes": 295,
+    "sha256": "1ce4282c1f4385dbaf0035e799b2ab1ee9e9a3ab4829100594a3047727b52353"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-gbclan": {
+    "bytes": 238,
+    "sha256": "2040e176f1f7f27bdce81c32d7e2b1662449d54d264afd3c0ed871b8e42b6e46"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-gbcwmd": {
+    "bytes": 188,
+    "sha256": "927a5ab891c65b30b4426b151d1623a01024f6b773a38497ba1c90cd77a95747"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-rp": {
+    "bytes": 249,
+    "sha256": "d0625af7f58561b1b8cf96fd7f93eee6553bcb3eadb9020ae0757bf96e5115e5"
+   },
+   "espeak-ng-data/lang/gmw/en-US": {
+    "bytes": 257,
+    "sha256": "41534c2a22df5dd4f1052ff9e1a33a3ea7bff5a26b5c02bdad5ba8ddb7524704"
+   },
+   "espeak-ng-data/lang/gmw/en-US-nyc": {
+    "bytes": 271,
+    "sha256": "e8ee9168376d1f7d9e7dcda7c4644c36c529a8bea816e6380895364db46ea2e3"
+   },
+   "espeak-ng-data/lang/gmw/lb": {
+    "bytes": 31,
+    "sha256": "071beb0e769afeba32177796fc0f1386bdc89a3234bed2bf720e76cbf73f5b99"
+   },
+   "espeak-ng-data/lang/gmw/nl": {
+    "bytes": 23,
+    "sha256": "56ae04fae28ae9371ed6db28193189e4ee962ba8236f0bcdeef6a06ea4dee374"
+   },
+   "espeak-ng-data/lang/grk/el": {
+    "bytes": 23,
+    "sha256": "0b529c998af07c72bf516b5750709464f6258c56c6916b8b8f0c843be9836fca"
+   },
+   "espeak-ng-data/lang/grk/grc": {
+    "bytes": 99,
+    "sha256": "319f950b1ad7b1f37efaa390540bf957bddac16d0557a6c3adaff27e0c64e12e"
+   },
+   "espeak-ng-data/lang/inc/as": {
+    "bytes": 42,
+    "sha256": "3f58f5628f792b00a5ae6e8fe3bf8696f64af2838e5723799ddbab6027a0b378"
+   },
+   "espeak-ng-data/lang/inc/bn": {
+    "bytes": 25,
+    "sha256": "bc3ce23384b9d0bb3bac06a09d90f690fae32a492dcbb030f0e56ba67b5d656c"
+   },
+   "espeak-ng-data/lang/inc/bpy": {
+    "bytes": 39,
+    "sha256": "e528d1189b995b94966cef4cc182469cc54f7da8efc5860375c4ecf186ce6146"
+   },
+   "espeak-ng-data/lang/inc/gu": {
+    "bytes": 42,
+    "sha256": "f938a755d270745188c2cf2aacba06642a96bb73ba2a0325384121b9d5ec5407"
+   },
+   "espeak-ng-data/lang/inc/hi": {
+    "bytes": 23,
+    "sha256": "3c1c3f916f57f2d6d6cbf7923c0f39a36ac2140e2a69ddffce917d7b8bf3ccab"
+   },
+   "espeak-ng-data/lang/inc/kok": {
+    "bytes": 26,
+    "sha256": "810ee23fbbe9c186a036bc12f4e5c0de674a132e2e099c9b3dece2a1c9cdb28a"
+   },
+   "espeak-ng-data/lang/inc/mr": {
+    "bytes": 41,
+    "sha256": "29063ff3a5257d0d3d7c215dfd4c14deed39e1d48f15894202e6712459720efd"
+   },
+   "espeak-ng-data/lang/inc/ne": {
+    "bytes": 37,
+    "sha256": "d53fda082ec174ef33ed3c3468fc973c43b4ef71aca8c1a28cb344668f4838dc"
+   },
+   "espeak-ng-data/lang/inc/or": {
+    "bytes": 39,
+    "sha256": "9b52ede7d19659f884854de3dff12597a96f4d6ec7cb4146d2f8dad1453c742f"
+   },
+   "espeak-ng-data/lang/inc/pa": {
+    "bytes": 25,
+    "sha256": "eed3cf477f81d13559dbb367256f9532b20dad1432c15b206c777217b8f570ca"
+   },
+   "espeak-ng-data/lang/inc/sd": {
+    "bytes": 66,
+    "sha256": "65bfe0e37799029d42a370eb627cca5aa4108b967fba6c8141878d693c903619"
+   },
+   "espeak-ng-data/lang/inc/si": {
+    "bytes": 55,
+    "sha256": "8f0993b35ba5b075c38ae76640971256e560abfbd721b608d16a48588932596d"
+   },
+   "espeak-ng-data/lang/inc/ur": {
+    "bytes": 94,
+    "sha256": "5b7af7474fac265c7bd7d269111994a09610f954690698f55a8613f3fa973318"
+   },
+   "espeak-ng-data/lang/ine/hy": {
+    "bytes": 61,
+    "sha256": "b6ad6129079c49ca915c3005ecb74a02bf5d69cbbc8ec3f8e0f6b949cb3a768f"
+   },
+   "espeak-ng-data/lang/ine/hyw": {
+    "bytes": 365,
+    "sha256": "26f8a863c74b3d19c9c42fcf16ae5151c12ac52ef8fab36cae1e5f0d4ad30e6a"
+   },
+   "espeak-ng-data/lang/ine/sq": {
+    "bytes": 103,
+    "sha256": "865fde9017b5af82acb844e5f9793998fed422a208ad8aaf9dedacad3bf27af1"
+   },
+   "espeak-ng-data/lang/ira/fa": {
+    "bytes": 90,
+    "sha256": "0dc7e93be4d1fbdf7ff52de2fe8bcdc23304e6d86e012b4ab8276d626b5d980c"
+   },
+   "espeak-ng-data/lang/ira/fa-Latn": {
+    "bytes": 269,
+    "sha256": "a04cf8efed8db1ac33b306f1f8c6f42733dace87c9fc9f34a2d227b3bb291e28"
+   },
+   "espeak-ng-data/lang/ira/ku": {
+    "bytes": 40,
+    "sha256": "57db3a210d73412a49e961dbed9b27077f5c7b967a19a0eb9f9363ea4b16cea5"
+   },
+   "espeak-ng-data/lang/iro/chr": {
+    "bytes": 569,
+    "sha256": "f0e2fb8549306c07f571d3e77c89b1d3e9022d448d58e5d424441e01ccce88be"
+   },
+   "espeak-ng-data/lang/itc/la": {
+    "bytes": 297,
+    "sha256": "b70d13a264352eba2d22a5d0ef21730849509d18f7277320b008a56decc6efc2"
+   },
+   "espeak-ng-data/lang/jpx/ja": {
+    "bytes": 52,
+    "sha256": "6fd980445bc52e0f593062929f5b62831448abaae2a92739beba49df27a79743"
+   },
+   "espeak-ng-data/lang/ko": {
+    "bytes": 51,
+    "sha256": "c2dfbf88d9aa2ac9bf2f30e92e260120e4f2c21123a02265014ae98d59d5774e"
+   },
+   "espeak-ng-data/lang/map/haw": {
+    "bytes": 42,
+    "sha256": "b19f22efb6714354d8d1360f449e05f0f84d50d6fa3c98fcfd619ea1b4ba8996"
+   },
+   "espeak-ng-data/lang/miz/mto": {
+    "bytes": 183,
+    "sha256": "e33aba5e8159730f62004b22518d627c796f7d039431e5d9217b498f10341976"
+   },
+   "espeak-ng-data/lang/myn/quc": {
+    "bytes": 210,
+    "sha256": "76a75b77c672c432b56b84d517310d6aa75c4b3f9de580e290199804366174ea"
+   },
+   "espeak-ng-data/lang/poz/id": {
+    "bytes": 134,
+    "sha256": "ce1fcddab3e756a7cdba3dd009ad24cd57e1fde29ce395698355da24e32a6075"
+   },
+   "espeak-ng-data/lang/poz/mi": {
+    "bytes": 367,
+    "sha256": "2146cf3868c79b853bb5e41ddbf611d51b4b0a14087199f16194313562b98987"
+   },
+   "espeak-ng-data/lang/poz/ms": {
+    "bytes": 430,
+    "sha256": "8a965182ee0c5a41357197c05cf047d21b96744775a57a344d831a961e30351b"
+   },
+   "espeak-ng-data/lang/qu": {
+    "bytes": 88,
+    "sha256": "3069e443ecf3421bcb3b35b864e1a89fa9465af072f86eedd46a415990aba6e6"
+   },
+   "espeak-ng-data/lang/roa/an": {
+    "bytes": 27,
+    "sha256": "ff8aa97c55286cc90531cad5df3cd36165abba11502a84d53b0fcd923f965f23"
+   },
+   "espeak-ng-data/lang/roa/ca": {
+    "bytes": 25,
+    "sha256": "787df034320467236292bb46f1f8781a2998a185f117d350c018b6cfcf360854"
+   },
+   "espeak-ng-data/lang/roa/es": {
+    "bytes": 63,
+    "sha256": "966aa015ea5646d79f0ca4807cf5da7339aabd3782b55cfa5eb0d8c3fc8fc588"
+   },
+   "espeak-ng-data/lang/roa/es-419": {
+    "bytes": 167,
+    "sha256": "ff0f84457ac40e3bcf61d6de58028312be74e0e6cbc3b742f31b3ce729c2aa0c"
+   },
+   "espeak-ng-data/lang/roa/fr": {
+    "bytes": 79,
+    "sha256": "95f44834b48c075dad13eace54d2c98ff79b81aa0074dd67eebaf66c2909eef8"
+   },
+   "espeak-ng-data/lang/roa/fr-BE": {
+    "bytes": 84,
+    "sha256": "72496a316e47b997f893500b8953dc01a10b86a2d4238e13c1260f50b47d792a"
+   },
+   "espeak-ng-data/lang/roa/fr-CH": {
+    "bytes": 86,
+    "sha256": "b449b0fd99d9cd93261fe1c6b816448b99b4a10420bee3f301e669568ad0de55"
+   },
+   "espeak-ng-data/lang/roa/ht": {
+    "bytes": 140,
+    "sha256": "389bdf3e984a2f93b7060baad82452dac65b83bf4482d3884525a176ae0e0524"
+   },
+   "espeak-ng-data/lang/roa/it": {
+    "bytes": 109,
+    "sha256": "0d9069eb9a96db1c55c131b2bb7d1f5255c68fbddc2199ffd3295b52519a3256"
+   },
+   "espeak-ng-data/lang/roa/pap": {
+    "bytes": 62,
+    "sha256": "41a5b5e91482a5498a66711c05873a634bbd418786b0ba037032df846344cfc1"
+   },
+   "espeak-ng-data/lang/roa/pt": {
+    "bytes": 95,
+    "sha256": "a44060072f790e41912c57b7d52f7b6438c4383e0dabdb052f6fdb7aacc23493"
+   },
+   "espeak-ng-data/lang/roa/pt-BR": {
+    "bytes": 109,
+    "sha256": "84dd4e34c970fadbe32211eadecfdfaab52432479c0911e43300da88a33398ba"
+   },
+   "espeak-ng-data/lang/roa/ro": {
+    "bytes": 26,
+    "sha256": "b12af10ffc3f89cb87767ca701c6fea0def8a712de63426a9c3d0bf2432467f8"
+   },
+   "espeak-ng-data/lang/sai/gn": {
+    "bytes": 47,
+    "sha256": "ff82d2d163d3e06adb580254d89012e689b2615c46579883562838ab401fb5d5"
+   },
+   "espeak-ng-data/lang/sem/am": {
+    "bytes": 41,
+    "sha256": "5970b16bf865528ee96a78c08498244bc8f54218fc2add499716b0e0c09969fb"
+   },
+   "espeak-ng-data/lang/sem/ar": {
+    "bytes": 50,
+    "sha256": "43f418f8140e5a7bd7096963da20ccba9247f6be1fcdb08cb53dd7967dd72eee"
+   },
+   "espeak-ng-data/lang/sem/he": {
+    "bytes": 40,
+    "sha256": "de9195e743b91fb7fbef7493bd5ddccad14c380a58d5aeb7c1d11d3419ef3b86"
+   },
+   "espeak-ng-data/lang/sem/mt": {
+    "bytes": 41,
+    "sha256": "d23f38fae3253b6fb42e3336760ab482e676893692455465448bc9fbc0ac3e83"
+   },
+   "espeak-ng-data/lang/sit/cmn": {
+    "bytes": 686,
+    "sha256": "a130a38e3b622735c2401cb37f6719f46995e84a133729185cef9a543ec0b072"
+   },
+   "espeak-ng-data/lang/sit/cmn-Latn-pinyin": {
+    "bytes": 161,
+    "sha256": "14c2fc097db280416b688c2bf97de2e5da532c279754020fde7bf6cd624cdd10"
+   },
+   "espeak-ng-data/lang/sit/hak": {
+    "bytes": 128,
+    "sha256": "c03c30b43e0b0abdfa689445baf9f442664a0373154a5d0ca75a33d30f46aeed"
+   },
+   "espeak-ng-data/lang/sit/my": {
+    "bytes": 56,
+    "sha256": "4b5ae2566cbf30aa59207020469e09832e66a7883818788f253996c534303dca"
+   },
+   "espeak-ng-data/lang/sit/yue": {
+    "bytes": 194,
+    "sha256": "83f3dac92af5b4aaecc119515698a6979524be236b28ea8f1024ec707d99ea5b"
+   },
+   "espeak-ng-data/lang/sit/yue-Latn-jyutping": {
+    "bytes": 213,
+    "sha256": "c56d45bb9a9cd97efb38edabe31c7dd3feb0518cc900aac6a891dcb6bd8eb428"
+   },
+   "espeak-ng-data/lang/tai/shn": {
+    "bytes": 92,
+    "sha256": "f16bf2de219d3ae9a6aec263ce9c684d9cd3e61258d04c7948db0757c67e2c96"
+   },
+   "espeak-ng-data/lang/tai/th": {
+    "bytes": 37,
+    "sha256": "6c8ac809868de659e06673f1fc2b56dbf4637ff9980da7a4726b846478b4cfe6"
+   },
+   "espeak-ng-data/lang/trk/az": {
+    "bytes": 45,
+    "sha256": "52b424332de4c443f3e9c5ce4de5aed6fbfd421269fc825756dfc6bcbd7e1ad8"
+   },
+   "espeak-ng-data/lang/trk/ba": {
+    "bytes": 25,
+    "sha256": "a0cc3a06293962093c66533f9c1cffbccf083a2eb666751f2778a02a5316d98c"
+   },
+   "espeak-ng-data/lang/trk/cv": {
+    "bytes": 40,
+    "sha256": "94baf6bacf581cc20337471c599f85ecbbe211f0b8476351ff19450c6541ea92"
+   },
+   "espeak-ng-data/lang/trk/kk": {
+    "bytes": 40,
+    "sha256": "2219f4d6de0fbb1dc9982157c6f3cc5f4c8abe5fcb605908a9d1054b9880cd51"
+   },
+   "espeak-ng-data/lang/trk/ky": {
+    "bytes": 43,
+    "sha256": "8239dfe8bdc6d4725880f5192b4eaf645f839e40cadfd145a4409c8387ac2d59"
+   },
+   "espeak-ng-data/lang/trk/nog": {
+    "bytes": 39,
+    "sha256": "e0e27fe61d406b6f4a4879fb8f81a14bc65997106666933991b818c7d79fabc1"
+   },
+   "espeak-ng-data/lang/trk/tk": {
+    "bytes": 25,
+    "sha256": "d78263398c135119909ad63a3ecb6ffe3aff08383212934dd03695222a9786d0"
+   },
+   "espeak-ng-data/lang/trk/tr": {
+    "bytes": 25,
+    "sha256": "490eb5a2f777a2f3396f3a824ed8021bd77a94be801214411461bde6689738c9"
+   },
+   "espeak-ng-data/lang/trk/tt": {
+    "bytes": 23,
+    "sha256": "8b9617a9b6c56f4a2fe2f59d9ce55426837196567962716f9330f70948f8f9b0"
+   },
+   "espeak-ng-data/lang/trk/ug": {
+    "bytes": 24,
+    "sha256": "65d0cdbc96efab4d9e3cd0095440752a31dc7f425edd3ba0a53c4dd33eac5d63"
+   },
+   "espeak-ng-data/lang/trk/uz": {
+    "bytes": 39,
+    "sha256": "04fd711dfda1e00d17dc8b1b250c24d70cc3c498b27e35d31065ac47441a6759"
+   },
+   "espeak-ng-data/lang/urj/et": {
+    "bytes": 237,
+    "sha256": "59c77747c4774e54a63ab74d2c6a95bc3c5b5b0a50d3781f187bd1fc3a613de5"
+   },
+   "espeak-ng-data/lang/urj/fi": {
+    "bytes": 237,
+    "sha256": "61f58ec3bba5b55a392aff7ecf8a84d024200aeaa404b5553fcfb47770936928"
+   },
+   "espeak-ng-data/lang/urj/hu": {
+    "bytes": 73,
+    "sha256": "c575421d2ae397065d35af0eb4f79dff4e85f3435ccf45da874f46b3fee1338b"
+   },
+   "espeak-ng-data/lang/urj/smj": {
+    "bytes": 45,
+    "sha256": "3d709dec77bb633af0d57b89668dbaaa72d9be8688118d6909f7d457bec12a50"
+   },
+   "espeak-ng-data/lang/zle/be": {
+    "bytes": 52,
+    "sha256": "5beb002d15a36bf3d0d764ed0d483c75a1df6909eaa3b10fe5f6546700c9bfec"
+   },
+   "espeak-ng-data/lang/zle/ru": {
+    "bytes": 57,
+    "sha256": "9f52d00a279aaeaa45a786b4fd3a98b34e95fedbf823f8cdb9fecc1339751d3a"
+   },
+   "espeak-ng-data/lang/zle/ru-LV": {
+    "bytes": 280,
+    "sha256": "980e379667ccb94abe33b9c9c660c08800e3f31e36fe4a939551398ab98457ae"
+   },
+   "espeak-ng-data/lang/zle/ru-cl": {
+    "bytes": 91,
+    "sha256": "200ea345b505ec9e7b8838490aeaf1822af41033429aeae4ea68159047f59f90"
+   },
+   "espeak-ng-data/lang/zle/uk": {
+    "bytes": 97,
+    "sha256": "df3d1a9f77bac0531e72f87be398d9eb1e903bd6f839d4f04ffec5abb4e34634"
+   },
+   "espeak-ng-data/lang/zls/bg": {
+    "bytes": 111,
+    "sha256": "9b91accccb0d53bb2a7bf21922846ba58c74bc082ba71ae32bf12cb0d092f853"
+   },
+   "espeak-ng-data/lang/zls/bs": {
+    "bytes": 230,
+    "sha256": "0820e7c78b68fbdaf86d83c782cdde1901b642d1cdbeae4181c6f5f5e21e5e89"
+   },
+   "espeak-ng-data/lang/zls/hr": {
+    "bytes": 262,
+    "sha256": "cef3ef0411c66f154e6c82f7decd95beffa8cbfbe953335658df9f125bdd6096"
+   },
+   "espeak-ng-data/lang/zls/mk": {
+    "bytes": 28,
+    "sha256": "6dbc2cfb8999141bd0782cd463d4880468161088190c6b4c9412f43552dc39e2"
+   },
+   "espeak-ng-data/lang/zls/sl": {
+    "bytes": 43,
+    "sha256": "e1c2bd1f75c0eeb86f64182472d5f597ce23e64ad7478c248c2f75b694655942"
+   },
+   "espeak-ng-data/lang/zls/sr": {
+    "bytes": 250,
+    "sha256": "0e076528d3566f6e59b807e16e274dee505e88a6d477da188ab8ec442eae44f4"
+   },
+   "espeak-ng-data/lang/zlw/cs": {
+    "bytes": 23,
+    "sha256": "1477cdba5ba3bce85db559accbbd8a24b86b3f6d9d9988bc587e89357c1c4431"
+   },
+   "espeak-ng-data/lang/zlw/pl": {
+    "bytes": 38,
+    "sha256": "83c586a2b724b24b9f98d21ade5022112c465ac446ca09930286980ceae1c781"
+   },
+   "espeak-ng-data/lang/zlw/sk": {
+    "bytes": 24,
+    "sha256": "f46ff673c7d58c1646096c174d58da34047d893d0d2993dbca260ce54abe77ef"
+   },
+   "espeak-ng-data/phondata": {
+    "bytes": 550424,
+    "sha256": "4e0288957874029a8c3c9f41a8f517ad4bf18127046decbdd4b9d1d6807ce3a3"
+   },
+   "espeak-ng-data/phondata-manifest": {
+    "bytes": 21821,
+    "sha256": "7b387af0702c7cf0b61f0bead68feded0bd8e1620729b0b252e76acbc30d3813"
+   },
+   "espeak-ng-data/phonindex": {
+    "bytes": 39074,
+    "sha256": "3ca7b8fa3b42624e4b0f152707e7a39245fce569aa99ea47c055d9e622fcf0c4"
+   },
+   "espeak-ng-data/phontab": {
+    "bytes": 55796,
+    "sha256": "886f3fa402cb0ba73d483aa8ad000af47a6b7cc06293c75a97913fba68a530f6"
+   },
+   "espeak-ng-data/voices/!v/Alex": {
+    "bytes": 128,
+    "sha256": "1cf9874567f4fa8109329f084e9ad9ed788fb2362298921d0a04a57b24f1141f"
+   },
+   "espeak-ng-data/voices/!v/Alicia": {
+    "bytes": 474,
+    "sha256": "6d3f60ec866706e9d4ab7da2a79eedb8c11b50f63620f87e58317f316ea3d58e"
+   },
+   "espeak-ng-data/voices/!v/Andrea": {
+    "bytes": 357,
+    "sha256": "6ca52734ec2cf7c419d2d3ad7c3449cd1a1776342c4d152ea12c5b1e72801e89"
+   },
+   "espeak-ng-data/voices/!v/Andy": {
+    "bytes": 320,
+    "sha256": "0e13ba1a940cd9df7e65358c36445c9740f3d75f1360c7f7c71ab9f74b45edca"
+   },
+   "espeak-ng-data/voices/!v/Annie": {
+    "bytes": 315,
+    "sha256": "40f0f829c5c6e7abf4a02a21f128a572756d6f6693014c26d09a5c29ede5ec33"
+   },
+   "espeak-ng-data/voices/!v/AnxiousAndy": {
+    "bytes": 361,
+    "sha256": "7dfe126f517b76cc78269618dbee2c30d324bea9460b400938756ec93995eaf8"
+   },
+   "espeak-ng-data/voices/!v/Demonic": {
+    "bytes": 3858,
+    "sha256": "241b0e78362bd3208bb586b65bdf52330e1e8322f8f226c4790c4abeb47cfb09"
+   },
+   "espeak-ng-data/voices/!v/Denis": {
+    "bytes": 305,
+    "sha256": "a09fe9f7a4e478d2ba1e139c2995633e2b99de9abdaaa82307954599b0e3d6fd"
+   },
+   "espeak-ng-data/voices/!v/Diogo": {
+    "bytes": 379,
+    "sha256": "a4a17c453d13242b48783c247816bff8d2cf7bc8931c3f8237887d88a2881b18"
+   },
+   "espeak-ng-data/voices/!v/Gene": {
+    "bytes": 281,
+    "sha256": "06258dae680cde2122a4939dbd4f23ed4ea145b7475068bf7dd4d466090afd2a"
+   },
+   "espeak-ng-data/voices/!v/Gene2": {
+    "bytes": 283,
+    "sha256": "bcdb3039296eea37398e4423dc9bb6849cda9c5c812b83702ebc49682c649f57"
+   },
+   "espeak-ng-data/voices/!v/Henrique": {
+    "bytes": 381,
+    "sha256": "5c6bf1cf5b6bc7c7d48f2a8368ae348c6ff64232c047f40f9d9a6e6824b4ce6a"
+   },
+   "espeak-ng-data/voices/!v/Hugo": {
+    "bytes": 378,
+    "sha256": "906acbef890dc4da67cb54b5b0ddc2cab7ee308a95d350c899f0b0cb6a83dd5f"
+   },
+   "espeak-ng-data/voices/!v/Jacky": {
+    "bytes": 267,
+    "sha256": "41884ed9b66160aeb5a0dc418370a59fe39ead0013d93e023e6d607ef01c1a6e"
+   },
+   "espeak-ng-data/voices/!v/Lee": {
+    "bytes": 338,
+    "sha256": "a1584887cddb40c10e04992fb770025b52e66b70504656094f80975f1d6bbf6b"
+   },
+   "espeak-ng-data/voices/!v/Marco": {
+    "bytes": 467,
+    "sha256": "04025677360c0270f094bbb6716b83c8284902f6da9b496bedbbf590963835fb"
+   },
+   "espeak-ng-data/voices/!v/Mario": {
+    "bytes": 270,
+    "sha256": "a94ac65d132030df496e8aa364d5cde5f2eafa4b6b3ae361a2901d512c6029d8"
+   },
+   "espeak-ng-data/voices/!v/Michael": {
+    "bytes": 270,
+    "sha256": "4409be23ef5fedf4c8bffbfaa8a802a342824d7e97f1d92938336a25f92f0ebe"
+   },
+   "espeak-ng-data/voices/!v/Mike": {
+    "bytes": 112,
+    "sha256": "8999b264606c0af23d346a877e10ca05aa757f7ea433e6cfcb3bef50a56ba2cf"
+   },
+   "espeak-ng-data/voices/!v/Mr serious": {
+    "bytes": 3193,
+    "sha256": "794abd78deb07ce9b03419d20f7744df4c0151d5abff7981217e9d0926a2f240"
+   },
+   "espeak-ng-data/voices/!v/Nguyen": {
+    "bytes": 280,
+    "sha256": "4f3d557d9c045080f56022a96e5b3659c4d1caa5fa1d702e12d3ef6bec2e3a45"
+   },
+   "espeak-ng-data/voices/!v/Reed": {
+    "bytes": 202,
+    "sha256": "727dbc3f6bff0be4dd7d0438f66d3bb82cff68ed148cf52cb58e73314aaec1e4"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax": {
+    "bytes": 233,
+    "sha256": "7ddc7a57711ccd7a736540f14271adadf1e2e0422941ecaa7cc43ab87f8e2017"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax2": {
+    "bytes": 435,
+    "sha256": "3de5e414d4b2ef082a7b974bb7ede94937e93b5b873d2b2f7928b19d30745180"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax3": {
+    "bytes": 435,
+    "sha256": "36d20550b68a8c229d34d956657b7d642929962f7e5d4fddd6396af9e5378b56"
+   },
+   "espeak-ng-data/voices/!v/Storm": {
+    "bytes": 420,
+    "sha256": "e817c7d1ce10de527ebc19c0835f580cb584c3ae7d36d30a4f414482602e7b89"
+   },
+   "espeak-ng-data/voices/!v/Tweaky": {
+    "bytes": 3189,
+    "sha256": "c34d1c1d8b7922ceb886b95ad6ab534ca048f9c47e19698ec2aae5cf0c32cdbc"
+   },
+   "espeak-ng-data/voices/!v/UniRobot": {
+    "bytes": 417,
+    "sha256": "23dba52c2d1cb332db6225304818d85488f110a668ddcdbfd7f0438afe37794b"
+   },
+   "espeak-ng-data/voices/!v/adam": {
+    "bytes": 75,
+    "sha256": "b21efbf56fd7d58470e7ce4759c6ef9f23949706b269f2d777832204658ee0dd"
+   },
+   "espeak-ng-data/voices/!v/anika": {
+    "bytes": 493,
+    "sha256": "228771ce84cad16a089e0b23efe2e69edf25f1ab7c0cb3a50d366ac70e82fbbd"
+   },
+   "espeak-ng-data/voices/!v/anikaRobot": {
+    "bytes": 512,
+    "sha256": "3ba724be6aab2fc1a084b25cdb16f469250eb9de4c6c0924a18788d0246fc32f"
+   },
+   "espeak-ng-data/voices/!v/announcer": {
+    "bytes": 300,
+    "sha256": "4af6a6748c720cbbaac1e3dcac17bb3bc7a4c553499ec7ee69e054db51a50de3"
+   },
+   "espeak-ng-data/voices/!v/antonio": {
+    "bytes": 381,
+    "sha256": "c90477080cd9aa9c384770c0ec18901d01e9851f1bc7d15526a2565a3b0c4da5"
+   },
+   "espeak-ng-data/voices/!v/aunty": {
+    "bytes": 358,
+    "sha256": "0aede4d1ca614f32c348f3d728eab58322ccd016e8531234fdc3dfcf00e32bf1"
+   },
+   "espeak-ng-data/voices/!v/belinda": {
+    "bytes": 340,
+    "sha256": "9bd791b7115820e25ada82b4911134d5116e8238b4fd4d214dfccf162576141c"
+   },
+   "espeak-ng-data/voices/!v/benjamin": {
+    "bytes": 201,
+    "sha256": "3fa10b0d865fc751fd9c8ed1dabac4bb9b011ea2b95064d4d25a8c719f7785d8"
+   },
+   "espeak-ng-data/voices/!v/boris": {
+    "bytes": 224,
+    "sha256": "f23d0a6ee2eeb7e3340506d61d422b691fb04f4e98977ea15c1e0ee5715846d5"
+   },
+   "espeak-ng-data/voices/!v/caleb": {
+    "bytes": 57,
+    "sha256": "bcde145ec713eae6d3451a6f25dbbdc0b6756fd44e9e092b7aef89f2cff25be8"
+   },
+   "espeak-ng-data/voices/!v/croak": {
+    "bytes": 93,
+    "sha256": "2906a2c6f7b7687db2f1c862164a9b80435d5afc3ba16d74619728bf8c3a8ca7"
+   },
+   "espeak-ng-data/voices/!v/david": {
+    "bytes": 112,
+    "sha256": "50b5cb5f61a50f5ff5299dd22e5d645446746dbc36909595f6ae47bac0bda9c3"
+   },
+   "espeak-ng-data/voices/!v/ed": {
+    "bytes": 287,
+    "sha256": "12ddb6355b40a2e39a3b6cef66a2bf4db15a25045769b330a9a3b344a608026d"
+   },
+   "espeak-ng-data/voices/!v/edward": {
+    "bytes": 151,
+    "sha256": "b7a12bcb2af280c40e4be4280b675001024619ed529262dbf3e819db53b5b310"
+   },
+   "espeak-ng-data/voices/!v/edward2": {
+    "bytes": 152,
+    "sha256": "59d166f7adfee4515a492993405e95432889050aaa47b6cd7eaeeb457fbca227"
+   },
+   "espeak-ng-data/voices/!v/f1": {
+    "bytes": 324,
+    "sha256": "7cdef453c6b0391d50a02b8f35392e6f41249cea65df1021affd68a64917b85f"
+   },
+   "espeak-ng-data/voices/!v/f2": {
+    "bytes": 357,
+    "sha256": "62b17f6c8f94add0310db032f5e463c13510c5ff83ef1f21e8894ccbf00b00e3"
+   },
+   "espeak-ng-data/voices/!v/f3": {
+    "bytes": 375,
+    "sha256": "d0342ee8ceebe3047831774634d234e90281ec73ce2aed8dd0bdd915ccf500fc"
+   },
+   "espeak-ng-data/voices/!v/f4": {
+    "bytes": 350,
+    "sha256": "ff9e2907a818920e3b976232c90eabaf270fff0de0b8a479af9a3633e9b7921f"
+   },
+   "espeak-ng-data/voices/!v/f5": {
+    "bytes": 432,
+    "sha256": "6c76406d94540d59dee16de11520c37124a1f6dfc236981e483877075f0271b3"
+   },
+   "espeak-ng-data/voices/!v/fast": {
+    "bytes": 149,
+    "sha256": "fa2f9c2918f351499037f6bffb25294d9b781b2785d9772a8ae3293c0c0037fe"
+   },
+   "espeak-ng-data/voices/!v/grandma": {
+    "bytes": 263,
+    "sha256": "e033d57ba9b098971fdb995c13830f9c709206add081c586daaec323ff69a392"
+   },
+   "espeak-ng-data/voices/!v/grandpa": {
+    "bytes": 256,
+    "sha256": "f25627887b95e8bccac5e6ce99cb97c6e34290ff0bf919febe64a9987138796d"
+   },
+   "espeak-ng-data/voices/!v/gustave": {
+    "bytes": 253,
+    "sha256": "5fa89cf8625cd460b9309748eca019ab5b325a04dccbd29f1a9b2a00caa2e848"
+   },
+   "espeak-ng-data/voices/!v/ian": {
+    "bytes": 3168,
+    "sha256": "c0722c7954d3e6582e3f5b3f584140675ab060ac3c6cac5dd11a74592db5550a"
+   },
+   "espeak-ng-data/voices/!v/iven": {
+    "bytes": 261,
+    "sha256": "10ab9de8365ff7bf5a20621d08f1a2019d4bf5521f3c6f65447c9256057406c8"
+   },
+   "espeak-ng-data/voices/!v/iven2": {
+    "bytes": 279,
+    "sha256": "f94830e5abe118dc4c0909630d66637ba2a7c94957279c31fd78e313374054cd"
+   },
+   "espeak-ng-data/voices/!v/iven3": {
+    "bytes": 262,
+    "sha256": "27ccf2d2f7bb8f1ff28c705c39cf6ff575eb2458c39a518ed33741ad9c1af252"
+   },
+   "espeak-ng-data/voices/!v/iven4": {
+    "bytes": 261,
+    "sha256": "11b3d46c01d4307eedcb60bd8dbcc73a40f3eb86c289176d6fd5bb418223b92f"
+   },
+   "espeak-ng-data/voices/!v/john": {
+    "bytes": 3186,
+    "sha256": "bfbcc1cec33ef0581fdeb4955fbcd0d824a5d4be5493d731e4a2ef7f8f3ba670"
+   },
+   "espeak-ng-data/voices/!v/kaukovalta": {
+    "bytes": 361,
+    "sha256": "b9f6016145835c3999bcd5872b8a53442729bd903591781ea3340746b3b4956b"
+   },
+   "espeak-ng-data/voices/!v/klatt": {
+    "bytes": 38,
+    "sha256": "9abb6d05d0ca354831c570e14323dd4e821459b53166d96395875a48bacdbde2"
+   },
+   "espeak-ng-data/voices/!v/klatt2": {
+    "bytes": 38,
+    "sha256": "afab662a55953532ff8d6f9c615b824ecec87f7aef6790a58c4ccbc4505a742a"
+   },
+   "espeak-ng-data/voices/!v/klatt3": {
+    "bytes": 39,
+    "sha256": "f1c0cd147bd656f6c4830b3341c9694483438c43aea15c982dcc1945dbb334b9"
+   },
+   "espeak-ng-data/voices/!v/klatt4": {
+    "bytes": 39,
+    "sha256": "3459c15aa8fa7d7218ac34388dfc0833c850ffc923013949308c2f643f3daad2"
+   },
+   "espeak-ng-data/voices/!v/klatt5": {
+    "bytes": 39,
+    "sha256": "44397d8282454a2974078d25509caa470bceb093e484e727843a5147b4193e60"
+   },
+   "espeak-ng-data/voices/!v/klatt6": {
+    "bytes": 39,
+    "sha256": "7d3930cd97ef7a0732f2e19f53f84e480f2d441d263390647b92bb0b4c645d05"
+   },
+   "espeak-ng-data/voices/!v/linda": {
+    "bytes": 350,
+    "sha256": "df06b4c29f5953034e7815ea7062e356917266f8fab576f76c036045525c8e28"
+   },
+   "espeak-ng-data/voices/!v/m1": {
+    "bytes": 335,
+    "sha256": "7f2de023bdfe18651d2d0453d2e7ff5e8ade9f094912a79247336ddc90fd7783"
+   },
+   "espeak-ng-data/voices/!v/m2": {
+    "bytes": 264,
+    "sha256": "6eb925eb6691621a6de66c87596c6ed879c80a04215a9a8437dffc28fcfa14dd"
+   },
+   "espeak-ng-data/voices/!v/m3": {
+    "bytes": 300,
+    "sha256": "7a4ac872387439814ddd65f5e1ff73017122975911df6b5dc62c5709e6fdb611"
+   },
+   "espeak-ng-data/voices/!v/m4": {
+    "bytes": 290,
+    "sha256": "6bef82cea3538da1246b7a2c203206e90155cbb4af86faa8ef03366c3119ceee"
+   },
+   "espeak-ng-data/voices/!v/m5": {
+    "bytes": 262,
+    "sha256": "08590ef7ce37630a6875d9cbe200dc473a9054b4184287808a4fd1c8e27dd02a"
+   },
+   "espeak-ng-data/voices/!v/m6": {
+    "bytes": 188,
+    "sha256": "fc0e01af458a96d43f55878010d3abcbbda85e846922b25361a78d27c3a9ca00"
+   },
+   "espeak-ng-data/voices/!v/m7": {
+    "bytes": 254,
+    "sha256": "bdfc54a3558ca98f9ca082479c5211034a824d8721db91804f9d77867db6fab3"
+   },
+   "espeak-ng-data/voices/!v/m8": {
+    "bytes": 284,
+    "sha256": "060130540e2fae5f8acfb19bcd4ef3dc5dc8f8d2134c502bb57af277fd4cc491"
+   },
+   "espeak-ng-data/voices/!v/marcelo": {
+    "bytes": 251,
+    "sha256": "3238a933a17c40c61cdd385c0e742bf54c42c008f4110d4b0353a6ae72a5d1a0"
+   },
+   "espeak-ng-data/voices/!v/max": {
+    "bytes": 225,
+    "sha256": "c88f70a60a19e76a6774dfbd7664be639b9aa8aa587c680834c305ffa434aaaf"
+   },
+   "espeak-ng-data/voices/!v/michel": {
+    "bytes": 404,
+    "sha256": "c0068ad9cb792dfb78aedbdff9c3cec68e5083736bae0c33bf19088186101087"
+   },
+   "espeak-ng-data/voices/!v/miguel": {
+    "bytes": 382,
+    "sha256": "9c8c2bbe9fba6d1f06eb63ee67d98d7ebb8846b2bf13847a9b359c90ba9fa8fe"
+   },
+   "espeak-ng-data/voices/!v/mike2": {
+    "bytes": 188,
+    "sha256": "274ebc5df252b3258e8996f1276137b2cf9d6e5006e1145a5172997284f1dba0"
+   },
+   "espeak-ng-data/voices/!v/norbert": {
+    "bytes": 3189,
+    "sha256": "35b9923e15caf36280542270282bd2392c6d86ef5db9a8be7be92ce2241a46cb"
+   },
+   "espeak-ng-data/voices/!v/pablo": {
+    "bytes": 3142,
+    "sha256": "053a85c8a6d7e7a0f6432a3158fe73fa9accf06202e5d69c273d4e5bae8bafc8"
+   },
+   "espeak-ng-data/voices/!v/paul": {
+    "bytes": 284,
+    "sha256": "75fb8098bea28859513de6ce033092307382d6f20455e71b051193dfc0793d5e"
+   },
+   "espeak-ng-data/voices/!v/pedro": {
+    "bytes": 352,
+    "sha256": "7429792ba833fa2446bec6db790068f5862b9ed099392002cd0e724ec6ab2a66"
+   },
+   "espeak-ng-data/voices/!v/quincy": {
+    "bytes": 354,
+    "sha256": "e9945bee7b4f3240221866f497bf2511a886ed7702d8389688a03c2ea120caf0"
+   },
+   "espeak-ng-data/voices/!v/rob": {
+    "bytes": 265,
+    "sha256": "fbfffcdb0afb2e3b70f886c02282feae22509d77fe6e7103daf907f7a356595d"
+   },
+   "espeak-ng-data/voices/!v/robert": {
+    "bytes": 274,
+    "sha256": "72604f85afe5bb52a5ce7e3427b196e1e3e426a14a64e2d93b6617e248a46417"
+   },
+   "espeak-ng-data/voices/!v/robosoft": {
+    "bytes": 451,
+    "sha256": "ce2820edd349f3fbc734bfe94095518f10ecbefdb304560109f37106f9f4d2fa"
+   },
+   "espeak-ng-data/voices/!v/robosoft2": {
+    "bytes": 454,
+    "sha256": "249a44f4069b323640e6b532ff6a9bc30dca35f5f9a5f666b647937cbc58c685"
+   },
+   "espeak-ng-data/voices/!v/robosoft3": {
+    "bytes": 455,
+    "sha256": "f8543efe18019c735ebad99d1cab4e06e0efd565ac269a895415dfebf342c383"
+   },
+   "espeak-ng-data/voices/!v/robosoft4": {
+    "bytes": 447,
+    "sha256": "d5f728e0d0a9d27f604f34e835e059590fd01411fd467c91328b573c7597bb2d"
+   },
+   "espeak-ng-data/voices/!v/robosoft5": {
+    "bytes": 445,
+    "sha256": "39da0efe1768e14eefe05a7019fab416795bbffb222fce23ad7f963991447f7b"
+   },
+   "espeak-ng-data/voices/!v/robosoft6": {
+    "bytes": 287,
+    "sha256": "46426971d76c34266580133fad2c26ab829395a71c1713e6205d9d46b0871672"
+   },
+   "espeak-ng-data/voices/!v/robosoft7": {
+    "bytes": 410,
+    "sha256": "e19c1045259d9cfb078c229d5d1372f7c5af971d0e2536a41b89c40ca3e23ede"
+   },
+   "espeak-ng-data/voices/!v/robosoft8": {
+    "bytes": 243,
+    "sha256": "389230461647836c1b66c51939c0a493e3fbc81e2b7afc01c6f88b8f9da21e2b"
+   },
+   "espeak-ng-data/voices/!v/sandro": {
+    "bytes": 530,
+    "sha256": "1b8c36a3ce35a27cbbabf4679df0264cd37f4c79b66aa1f4c310eb31b9c80490"
+   },
+   "espeak-ng-data/voices/!v/shelby": {
+    "bytes": 280,
+    "sha256": "5e96565045bcdd5b42e7ad0eab2bbd670c67cf5c9e3f2ac6b50b30580fb92be4"
+   },
+   "espeak-ng-data/voices/!v/steph": {
+    "bytes": 364,
+    "sha256": "78186aeddce4c449348f368046b2665375b1a492e948d739249b0c964f082861"
+   },
+   "espeak-ng-data/voices/!v/steph2": {
+    "bytes": 367,
+    "sha256": "ca88414b48553fed1fd409389548a94ea90cf282d6340e3cb968c8538a2ac2ec"
+   },
+   "espeak-ng-data/voices/!v/steph3": {
+    "bytes": 377,
+    "sha256": "a7d796211b6969ba92213f89de54b053890306af774424ee38fb02ace45e852d"
+   },
+   "espeak-ng-data/voices/!v/travis": {
+    "bytes": 383,
+    "sha256": "7d5a34be05778ee850d97b0491a62db7683c058d660ff2afc71c08c87360f30d"
+   },
+   "espeak-ng-data/voices/!v/victor": {
+    "bytes": 253,
+    "sha256": "a880a8083ac5eaadf94f71c63b51f34c1426d4bfe0a26f6761ddec5c6e9a5c76"
+   },
+   "espeak-ng-data/voices/!v/whisper": {
+    "bytes": 186,
+    "sha256": "1e3534c843768898cea47a3f83b2fd91720c0775b438ea5c0134676940a66e96"
+   },
+   "espeak-ng-data/voices/!v/whisperf": {
+    "bytes": 392,
+    "sha256": "7fea42b10114f1bfd2004181e6b0eb626997cca987893e23d24b5c616aac89d7"
+   },
+   "espeak-ng-data/voices/!v/zac": {
+    "bytes": 275,
+    "sha256": "edaf508b2cfbfd6088a163dcc78d5f6a26850a7d39a5a0e5128b09526f56b6db"
+   },
+   "tokens.txt": {
+    "bytes": 907,
+    "sha256": "2619c1a9de1bcf928162f40c583caf39368cfd6b2340c7bcad51dc634411ec36"
+   }
+  }
+ },
+ "piper-sharvard": {
+  "repo": "csukuangfj/vits-piper-es_ES-sharvard-medium",
+  "revision": "2306b73bae558eddfdaee0a7ef3048a966a291d4",
+  "licence": "CC-BY-3.0 voice",
+  "files": {
+   "MODEL_CARD": {
+    "bytes": 392,
+    "sha256": "37655314d08fe8a0900abc628d3bcbee48ffbdd8fad9306b89525a0ada20fefc"
+   },
+   "es_ES-sharvard-medium.onnx": {
+    "bytes": 76733743,
+    "sha256": "f26006cd03e2d558966fa3c49cfa9361dfa22d72197d74b6b50437cb02b8faaf"
+   },
+   "es_ES-sharvard-medium.onnx.json": {
+    "bytes": 4903,
+    "sha256": "7438c9b699c72b0c3388dae1b68d3f364dc66a2150fe554a1c11f03372957b2c"
+   },
+   "espeak-ng-data/en_dict": {
+    "bytes": 166944,
+    "sha256": "71bd330ba8a2e3e8076e631508208ef49449d6147c17b7bd2b4b1e1468292e35"
+   },
+   "espeak-ng-data/es_dict": {
+    "bytes": 49252,
+    "sha256": "3fa93e251eab80838a2d6207ee58c9c847270a65fe3fae98850e0185b5a2186c"
+   },
+   "espeak-ng-data/intonations": {
+    "bytes": 2040,
+    "sha256": "3f8af65fd3eda9759a10f021d61361c120871f463515229c925995c7f90918cc"
+   },
+   "espeak-ng-data/lang/aav/vi": {
+    "bytes": 111,
+    "sha256": "3199c980f9e23a88a2aa693cd631bf4fcb0f3408c4272bc01b7ac0ff8e79d778"
+   },
+   "espeak-ng-data/lang/aav/vi-VN-x-central": {
+    "bytes": 143,
+    "sha256": "b351f13c6ed0da37561df25f45579872ff9863920ad66b94e27327a2c611755b"
+   },
+   "espeak-ng-data/lang/aav/vi-VN-x-south": {
+    "bytes": 142,
+    "sha256": "c0a0a2c894cd57b0bbacf9ef4efb8d89bfaf9feb164830e1539f599e7cc4e021"
+   },
+   "espeak-ng-data/lang/art/eo": {
+    "bytes": 41,
+    "sha256": "0254b93c8af79d9666a7667ca8b33b21a5453012da4ea0acd79660a9695f89d4"
+   },
+   "espeak-ng-data/lang/art/ia": {
+    "bytes": 29,
+    "sha256": "8fb11718030f8b29146f773ca462b838a6c660f166933eb6f1498c361f2e958b"
+   },
+   "espeak-ng-data/lang/art/io": {
+    "bytes": 50,
+    "sha256": "8e8391c7f40b7f9d2307faff8018a40dd2b448df4bd581a2950ee8393a00cebf"
+   },
+   "espeak-ng-data/lang/art/jbo": {
+    "bytes": 69,
+    "sha256": "d9529de82dccbd95f83c1de401f4ea661609bde644546e9ef421241b7043c00e"
+   },
+   "espeak-ng-data/lang/art/lfn": {
+    "bytes": 135,
+    "sha256": "394874fd9022e37cdc307c3386e81f1c0c133a8e9c5fdff74888b519f2c6d648"
+   },
+   "espeak-ng-data/lang/art/piqd": {
+    "bytes": 56,
+    "sha256": "d1a559b714cd8dd0ea9e46c4574e06c4f451957fb17bf39b945a89b9586f8b97"
+   },
+   "espeak-ng-data/lang/art/py": {
+    "bytes": 140,
+    "sha256": "59e54b95e8571417f43db37a7fd7e351af4e22a8c250cfb66af394f8ed6c4e9c"
+   },
+   "espeak-ng-data/lang/art/qdb": {
+    "bytes": 57,
+    "sha256": "52b83fc4f294580ebabd71df641ab5beec6b308758a3458b497124737589a7d8"
+   },
+   "espeak-ng-data/lang/art/qya": {
+    "bytes": 173,
+    "sha256": "78ae3f4d70208a9f69e2c26a6a3b5db28d7e6a58740fae937f51dd7fc9faeb1b"
+   },
+   "espeak-ng-data/lang/art/sjn": {
+    "bytes": 175,
+    "sha256": "61d85974b6841dfbfcc8cb92ad0742696cb87a6a85d5a28fe99895e46ef9de6f"
+   },
+   "espeak-ng-data/lang/azc/nci": {
+    "bytes": 114,
+    "sha256": "7bf70cb18e969398f74428b91c694a4483eaebd6733ecc437eb8714bbf7fff76"
+   },
+   "espeak-ng-data/lang/bat/lt": {
+    "bytes": 28,
+    "sha256": "7691c7ca1e79fc9728c70a0d22830eb113a0124bf96807e2a1ace3c6bf0c2f89"
+   },
+   "espeak-ng-data/lang/bat/ltg": {
+    "bytes": 312,
+    "sha256": "be716cbbdcb5fe319eed88abd4a44c3329a06e1dc468c8363d3f43cca2683a11"
+   },
+   "espeak-ng-data/lang/bat/lv": {
+    "bytes": 229,
+    "sha256": "f08a801dacccace62f5b90166428e90e088818d92dd5f9333ebbe834b0f21c16"
+   },
+   "espeak-ng-data/lang/bnt/sw": {
+    "bytes": 41,
+    "sha256": "271dd28b3ec41adeea53f1146249ba6cab61572963ab2743041114d95784e368"
+   },
+   "espeak-ng-data/lang/bnt/tn": {
+    "bytes": 42,
+    "sha256": "2243a1fc208dfdc37e154e837c0e782afc325d4acfbacc22718b7f05583ace92"
+   },
+   "espeak-ng-data/lang/ccs/ka": {
+    "bytes": 124,
+    "sha256": "68788b99dba7b82cdf8fc9dd05134bd72cf21f0b4c07b13b67b6f036e6294cba"
+   },
+   "espeak-ng-data/lang/cel/cy": {
+    "bytes": 37,
+    "sha256": "67bc33b4a66041e6343dfb98e1950d1089eecb68731f346fcc4f47cd07e79970"
+   },
+   "espeak-ng-data/lang/cel/ga": {
+    "bytes": 66,
+    "sha256": "29c2cc5736ceb2bd9ef745694d4abf7ed363a33569dfbe745811d4703b7b6cce"
+   },
+   "espeak-ng-data/lang/cel/gd": {
+    "bytes": 51,
+    "sha256": "7da0ba464579c367089109826ec15c2584a17417cca4a2c66dae0318d33e3128"
+   },
+   "espeak-ng-data/lang/cus/om": {
+    "bytes": 39,
+    "sha256": "b7c563f1effd83c08f3d229fb5a13d074513b85165ce4359a674ef30ca71786b"
+   },
+   "espeak-ng-data/lang/dra/kn": {
+    "bytes": 55,
+    "sha256": "c988a5226fa27ee6768b45566ce999ced9a4b68f8e79232b323d5903f4bb2258"
+   },
+   "espeak-ng-data/lang/dra/ml": {
+    "bytes": 57,
+    "sha256": "aa7e1f1f239ba55a8a79ed1f3544e9a51b94efe53925de60d4ff737273660b5c"
+   },
+   "espeak-ng-data/lang/dra/ta": {
+    "bytes": 51,
+    "sha256": "5bc213eb163bbf069cbfe4f2e9f7e7db71a719d8c0a96e95401d94c992960ed7"
+   },
+   "espeak-ng-data/lang/dra/te": {
+    "bytes": 70,
+    "sha256": "176ca4a81feb2181393edff3e2d5c0253cb52239392c4b809c61501d60c69811"
+   },
+   "espeak-ng-data/lang/esx/kl": {
+    "bytes": 30,
+    "sha256": "d08cf6ff60b99e6c2ceda549bcbb1a57580915d6a4d50c7f0f5d75289d9fb45a"
+   },
+   "espeak-ng-data/lang/eu": {
+    "bytes": 54,
+    "sha256": "a16e4e4d9b910a6e25a2a55913c812badc4fc3cbece0b8d49a64af112782d5a5"
+   },
+   "espeak-ng-data/lang/gmq/da": {
+    "bytes": 43,
+    "sha256": "e8dd5e0d30ff0694a7ee839faa8ed35c015eb927a737aba1f120c00005692eaf"
+   },
+   "espeak-ng-data/lang/gmq/is": {
+    "bytes": 27,
+    "sha256": "16c077e6222acfc7702046fa3579bb5d6b57ece98646229e13be2233f9fdcbd7"
+   },
+   "espeak-ng-data/lang/gmq/nb": {
+    "bytes": 87,
+    "sha256": "d47966621312fb95570539f446982f6deb98fd46d9b71fec4a0005a6bace8f46"
+   },
+   "espeak-ng-data/lang/gmq/sv": {
+    "bytes": 25,
+    "sha256": "02727d3b25fc82409bd2cd1ebb444fdb2d5d3f3de7f76b95fc9ed9164c3e59c3"
+   },
+   "espeak-ng-data/lang/gmw/af": {
+    "bytes": 123,
+    "sha256": "fb8ccc05f5eae1754b5aa7e92cb919defdd0810b70eec19f7c77cf836e51db09"
+   },
+   "espeak-ng-data/lang/gmw/de": {
+    "bytes": 42,
+    "sha256": "f3cca92f94b70f8c25a29ee0a4c9ce4c7f1022241532e0647fa2b7f698bf104e"
+   },
+   "espeak-ng-data/lang/gmw/en": {
+    "bytes": 140,
+    "sha256": "4605d5330801de3641c6e366d15f129ea1f5ffbce8722642aba01ace07ab9c83"
+   },
+   "espeak-ng-data/lang/gmw/en-029": {
+    "bytes": 335,
+    "sha256": "faeb8cb201056775f733acbd908c66555fe57bf01cb063920f178f389cbf85d3"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-scotland": {
+    "bytes": 295,
+    "sha256": "1ce4282c1f4385dbaf0035e799b2ab1ee9e9a3ab4829100594a3047727b52353"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-gbclan": {
+    "bytes": 238,
+    "sha256": "2040e176f1f7f27bdce81c32d7e2b1662449d54d264afd3c0ed871b8e42b6e46"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-gbcwmd": {
+    "bytes": 188,
+    "sha256": "927a5ab891c65b30b4426b151d1623a01024f6b773a38497ba1c90cd77a95747"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-rp": {
+    "bytes": 249,
+    "sha256": "d0625af7f58561b1b8cf96fd7f93eee6553bcb3eadb9020ae0757bf96e5115e5"
+   },
+   "espeak-ng-data/lang/gmw/en-US": {
+    "bytes": 257,
+    "sha256": "41534c2a22df5dd4f1052ff9e1a33a3ea7bff5a26b5c02bdad5ba8ddb7524704"
+   },
+   "espeak-ng-data/lang/gmw/en-US-nyc": {
+    "bytes": 271,
+    "sha256": "e8ee9168376d1f7d9e7dcda7c4644c36c529a8bea816e6380895364db46ea2e3"
+   },
+   "espeak-ng-data/lang/gmw/lb": {
+    "bytes": 31,
+    "sha256": "071beb0e769afeba32177796fc0f1386bdc89a3234bed2bf720e76cbf73f5b99"
+   },
+   "espeak-ng-data/lang/gmw/nl": {
+    "bytes": 23,
+    "sha256": "56ae04fae28ae9371ed6db28193189e4ee962ba8236f0bcdeef6a06ea4dee374"
+   },
+   "espeak-ng-data/lang/grk/el": {
+    "bytes": 23,
+    "sha256": "0b529c998af07c72bf516b5750709464f6258c56c6916b8b8f0c843be9836fca"
+   },
+   "espeak-ng-data/lang/grk/grc": {
+    "bytes": 99,
+    "sha256": "319f950b1ad7b1f37efaa390540bf957bddac16d0557a6c3adaff27e0c64e12e"
+   },
+   "espeak-ng-data/lang/inc/as": {
+    "bytes": 42,
+    "sha256": "3f58f5628f792b00a5ae6e8fe3bf8696f64af2838e5723799ddbab6027a0b378"
+   },
+   "espeak-ng-data/lang/inc/bn": {
+    "bytes": 25,
+    "sha256": "bc3ce23384b9d0bb3bac06a09d90f690fae32a492dcbb030f0e56ba67b5d656c"
+   },
+   "espeak-ng-data/lang/inc/bpy": {
+    "bytes": 39,
+    "sha256": "e528d1189b995b94966cef4cc182469cc54f7da8efc5860375c4ecf186ce6146"
+   },
+   "espeak-ng-data/lang/inc/gu": {
+    "bytes": 42,
+    "sha256": "f938a755d270745188c2cf2aacba06642a96bb73ba2a0325384121b9d5ec5407"
+   },
+   "espeak-ng-data/lang/inc/hi": {
+    "bytes": 23,
+    "sha256": "3c1c3f916f57f2d6d6cbf7923c0f39a36ac2140e2a69ddffce917d7b8bf3ccab"
+   },
+   "espeak-ng-data/lang/inc/kok": {
+    "bytes": 26,
+    "sha256": "810ee23fbbe9c186a036bc12f4e5c0de674a132e2e099c9b3dece2a1c9cdb28a"
+   },
+   "espeak-ng-data/lang/inc/mr": {
+    "bytes": 41,
+    "sha256": "29063ff3a5257d0d3d7c215dfd4c14deed39e1d48f15894202e6712459720efd"
+   },
+   "espeak-ng-data/lang/inc/ne": {
+    "bytes": 37,
+    "sha256": "d53fda082ec174ef33ed3c3468fc973c43b4ef71aca8c1a28cb344668f4838dc"
+   },
+   "espeak-ng-data/lang/inc/or": {
+    "bytes": 39,
+    "sha256": "9b52ede7d19659f884854de3dff12597a96f4d6ec7cb4146d2f8dad1453c742f"
+   },
+   "espeak-ng-data/lang/inc/pa": {
+    "bytes": 25,
+    "sha256": "eed3cf477f81d13559dbb367256f9532b20dad1432c15b206c777217b8f570ca"
+   },
+   "espeak-ng-data/lang/inc/sd": {
+    "bytes": 66,
+    "sha256": "65bfe0e37799029d42a370eb627cca5aa4108b967fba6c8141878d693c903619"
+   },
+   "espeak-ng-data/lang/inc/si": {
+    "bytes": 55,
+    "sha256": "8f0993b35ba5b075c38ae76640971256e560abfbd721b608d16a48588932596d"
+   },
+   "espeak-ng-data/lang/inc/ur": {
+    "bytes": 94,
+    "sha256": "5b7af7474fac265c7bd7d269111994a09610f954690698f55a8613f3fa973318"
+   },
+   "espeak-ng-data/lang/ine/hy": {
+    "bytes": 61,
+    "sha256": "b6ad6129079c49ca915c3005ecb74a02bf5d69cbbc8ec3f8e0f6b949cb3a768f"
+   },
+   "espeak-ng-data/lang/ine/hyw": {
+    "bytes": 365,
+    "sha256": "26f8a863c74b3d19c9c42fcf16ae5151c12ac52ef8fab36cae1e5f0d4ad30e6a"
+   },
+   "espeak-ng-data/lang/ine/sq": {
+    "bytes": 103,
+    "sha256": "865fde9017b5af82acb844e5f9793998fed422a208ad8aaf9dedacad3bf27af1"
+   },
+   "espeak-ng-data/lang/ira/fa": {
+    "bytes": 90,
+    "sha256": "0dc7e93be4d1fbdf7ff52de2fe8bcdc23304e6d86e012b4ab8276d626b5d980c"
+   },
+   "espeak-ng-data/lang/ira/fa-Latn": {
+    "bytes": 269,
+    "sha256": "a04cf8efed8db1ac33b306f1f8c6f42733dace87c9fc9f34a2d227b3bb291e28"
+   },
+   "espeak-ng-data/lang/ira/ku": {
+    "bytes": 40,
+    "sha256": "57db3a210d73412a49e961dbed9b27077f5c7b967a19a0eb9f9363ea4b16cea5"
+   },
+   "espeak-ng-data/lang/iro/chr": {
+    "bytes": 569,
+    "sha256": "f0e2fb8549306c07f571d3e77c89b1d3e9022d448d58e5d424441e01ccce88be"
+   },
+   "espeak-ng-data/lang/itc/la": {
+    "bytes": 297,
+    "sha256": "b70d13a264352eba2d22a5d0ef21730849509d18f7277320b008a56decc6efc2"
+   },
+   "espeak-ng-data/lang/jpx/ja": {
+    "bytes": 52,
+    "sha256": "6fd980445bc52e0f593062929f5b62831448abaae2a92739beba49df27a79743"
+   },
+   "espeak-ng-data/lang/ko": {
+    "bytes": 51,
+    "sha256": "c2dfbf88d9aa2ac9bf2f30e92e260120e4f2c21123a02265014ae98d59d5774e"
+   },
+   "espeak-ng-data/lang/map/haw": {
+    "bytes": 42,
+    "sha256": "b19f22efb6714354d8d1360f449e05f0f84d50d6fa3c98fcfd619ea1b4ba8996"
+   },
+   "espeak-ng-data/lang/miz/mto": {
+    "bytes": 183,
+    "sha256": "e33aba5e8159730f62004b22518d627c796f7d039431e5d9217b498f10341976"
+   },
+   "espeak-ng-data/lang/myn/quc": {
+    "bytes": 210,
+    "sha256": "76a75b77c672c432b56b84d517310d6aa75c4b3f9de580e290199804366174ea"
+   },
+   "espeak-ng-data/lang/poz/id": {
+    "bytes": 134,
+    "sha256": "ce1fcddab3e756a7cdba3dd009ad24cd57e1fde29ce395698355da24e32a6075"
+   },
+   "espeak-ng-data/lang/poz/mi": {
+    "bytes": 367,
+    "sha256": "2146cf3868c79b853bb5e41ddbf611d51b4b0a14087199f16194313562b98987"
+   },
+   "espeak-ng-data/lang/poz/ms": {
+    "bytes": 430,
+    "sha256": "8a965182ee0c5a41357197c05cf047d21b96744775a57a344d831a961e30351b"
+   },
+   "espeak-ng-data/lang/qu": {
+    "bytes": 88,
+    "sha256": "3069e443ecf3421bcb3b35b864e1a89fa9465af072f86eedd46a415990aba6e6"
+   },
+   "espeak-ng-data/lang/roa/an": {
+    "bytes": 27,
+    "sha256": "ff8aa97c55286cc90531cad5df3cd36165abba11502a84d53b0fcd923f965f23"
+   },
+   "espeak-ng-data/lang/roa/ca": {
+    "bytes": 25,
+    "sha256": "787df034320467236292bb46f1f8781a2998a185f117d350c018b6cfcf360854"
+   },
+   "espeak-ng-data/lang/roa/es": {
+    "bytes": 63,
+    "sha256": "966aa015ea5646d79f0ca4807cf5da7339aabd3782b55cfa5eb0d8c3fc8fc588"
+   },
+   "espeak-ng-data/lang/roa/es-419": {
+    "bytes": 167,
+    "sha256": "ff0f84457ac40e3bcf61d6de58028312be74e0e6cbc3b742f31b3ce729c2aa0c"
+   },
+   "espeak-ng-data/lang/roa/fr": {
+    "bytes": 79,
+    "sha256": "95f44834b48c075dad13eace54d2c98ff79b81aa0074dd67eebaf66c2909eef8"
+   },
+   "espeak-ng-data/lang/roa/fr-BE": {
+    "bytes": 84,
+    "sha256": "72496a316e47b997f893500b8953dc01a10b86a2d4238e13c1260f50b47d792a"
+   },
+   "espeak-ng-data/lang/roa/fr-CH": {
+    "bytes": 86,
+    "sha256": "b449b0fd99d9cd93261fe1c6b816448b99b4a10420bee3f301e669568ad0de55"
+   },
+   "espeak-ng-data/lang/roa/ht": {
+    "bytes": 140,
+    "sha256": "389bdf3e984a2f93b7060baad82452dac65b83bf4482d3884525a176ae0e0524"
+   },
+   "espeak-ng-data/lang/roa/it": {
+    "bytes": 109,
+    "sha256": "0d9069eb9a96db1c55c131b2bb7d1f5255c68fbddc2199ffd3295b52519a3256"
+   },
+   "espeak-ng-data/lang/roa/pap": {
+    "bytes": 62,
+    "sha256": "41a5b5e91482a5498a66711c05873a634bbd418786b0ba037032df846344cfc1"
+   },
+   "espeak-ng-data/lang/roa/pt": {
+    "bytes": 95,
+    "sha256": "a44060072f790e41912c57b7d52f7b6438c4383e0dabdb052f6fdb7aacc23493"
+   },
+   "espeak-ng-data/lang/roa/pt-BR": {
+    "bytes": 109,
+    "sha256": "84dd4e34c970fadbe32211eadecfdfaab52432479c0911e43300da88a33398ba"
+   },
+   "espeak-ng-data/lang/roa/ro": {
+    "bytes": 26,
+    "sha256": "b12af10ffc3f89cb87767ca701c6fea0def8a712de63426a9c3d0bf2432467f8"
+   },
+   "espeak-ng-data/lang/sai/gn": {
+    "bytes": 47,
+    "sha256": "ff82d2d163d3e06adb580254d89012e689b2615c46579883562838ab401fb5d5"
+   },
+   "espeak-ng-data/lang/sem/am": {
+    "bytes": 41,
+    "sha256": "5970b16bf865528ee96a78c08498244bc8f54218fc2add499716b0e0c09969fb"
+   },
+   "espeak-ng-data/lang/sem/ar": {
+    "bytes": 50,
+    "sha256": "43f418f8140e5a7bd7096963da20ccba9247f6be1fcdb08cb53dd7967dd72eee"
+   },
+   "espeak-ng-data/lang/sem/he": {
+    "bytes": 40,
+    "sha256": "de9195e743b91fb7fbef7493bd5ddccad14c380a58d5aeb7c1d11d3419ef3b86"
+   },
+   "espeak-ng-data/lang/sem/mt": {
+    "bytes": 41,
+    "sha256": "d23f38fae3253b6fb42e3336760ab482e676893692455465448bc9fbc0ac3e83"
+   },
+   "espeak-ng-data/lang/sit/cmn": {
+    "bytes": 686,
+    "sha256": "a130a38e3b622735c2401cb37f6719f46995e84a133729185cef9a543ec0b072"
+   },
+   "espeak-ng-data/lang/sit/cmn-Latn-pinyin": {
+    "bytes": 161,
+    "sha256": "14c2fc097db280416b688c2bf97de2e5da532c279754020fde7bf6cd624cdd10"
+   },
+   "espeak-ng-data/lang/sit/hak": {
+    "bytes": 128,
+    "sha256": "c03c30b43e0b0abdfa689445baf9f442664a0373154a5d0ca75a33d30f46aeed"
+   },
+   "espeak-ng-data/lang/sit/my": {
+    "bytes": 56,
+    "sha256": "4b5ae2566cbf30aa59207020469e09832e66a7883818788f253996c534303dca"
+   },
+   "espeak-ng-data/lang/sit/yue": {
+    "bytes": 194,
+    "sha256": "83f3dac92af5b4aaecc119515698a6979524be236b28ea8f1024ec707d99ea5b"
+   },
+   "espeak-ng-data/lang/sit/yue-Latn-jyutping": {
+    "bytes": 213,
+    "sha256": "c56d45bb9a9cd97efb38edabe31c7dd3feb0518cc900aac6a891dcb6bd8eb428"
+   },
+   "espeak-ng-data/lang/tai/shn": {
+    "bytes": 92,
+    "sha256": "f16bf2de219d3ae9a6aec263ce9c684d9cd3e61258d04c7948db0757c67e2c96"
+   },
+   "espeak-ng-data/lang/tai/th": {
+    "bytes": 37,
+    "sha256": "6c8ac809868de659e06673f1fc2b56dbf4637ff9980da7a4726b846478b4cfe6"
+   },
+   "espeak-ng-data/lang/trk/az": {
+    "bytes": 45,
+    "sha256": "52b424332de4c443f3e9c5ce4de5aed6fbfd421269fc825756dfc6bcbd7e1ad8"
+   },
+   "espeak-ng-data/lang/trk/ba": {
+    "bytes": 25,
+    "sha256": "a0cc3a06293962093c66533f9c1cffbccf083a2eb666751f2778a02a5316d98c"
+   },
+   "espeak-ng-data/lang/trk/cv": {
+    "bytes": 40,
+    "sha256": "94baf6bacf581cc20337471c599f85ecbbe211f0b8476351ff19450c6541ea92"
+   },
+   "espeak-ng-data/lang/trk/kk": {
+    "bytes": 40,
+    "sha256": "2219f4d6de0fbb1dc9982157c6f3cc5f4c8abe5fcb605908a9d1054b9880cd51"
+   },
+   "espeak-ng-data/lang/trk/ky": {
+    "bytes": 43,
+    "sha256": "8239dfe8bdc6d4725880f5192b4eaf645f839e40cadfd145a4409c8387ac2d59"
+   },
+   "espeak-ng-data/lang/trk/nog": {
+    "bytes": 39,
+    "sha256": "e0e27fe61d406b6f4a4879fb8f81a14bc65997106666933991b818c7d79fabc1"
+   },
+   "espeak-ng-data/lang/trk/tk": {
+    "bytes": 25,
+    "sha256": "d78263398c135119909ad63a3ecb6ffe3aff08383212934dd03695222a9786d0"
+   },
+   "espeak-ng-data/lang/trk/tr": {
+    "bytes": 25,
+    "sha256": "490eb5a2f777a2f3396f3a824ed8021bd77a94be801214411461bde6689738c9"
+   },
+   "espeak-ng-data/lang/trk/tt": {
+    "bytes": 23,
+    "sha256": "8b9617a9b6c56f4a2fe2f59d9ce55426837196567962716f9330f70948f8f9b0"
+   },
+   "espeak-ng-data/lang/trk/ug": {
+    "bytes": 24,
+    "sha256": "65d0cdbc96efab4d9e3cd0095440752a31dc7f425edd3ba0a53c4dd33eac5d63"
+   },
+   "espeak-ng-data/lang/trk/uz": {
+    "bytes": 39,
+    "sha256": "04fd711dfda1e00d17dc8b1b250c24d70cc3c498b27e35d31065ac47441a6759"
+   },
+   "espeak-ng-data/lang/urj/et": {
+    "bytes": 237,
+    "sha256": "59c77747c4774e54a63ab74d2c6a95bc3c5b5b0a50d3781f187bd1fc3a613de5"
+   },
+   "espeak-ng-data/lang/urj/fi": {
+    "bytes": 237,
+    "sha256": "61f58ec3bba5b55a392aff7ecf8a84d024200aeaa404b5553fcfb47770936928"
+   },
+   "espeak-ng-data/lang/urj/hu": {
+    "bytes": 73,
+    "sha256": "c575421d2ae397065d35af0eb4f79dff4e85f3435ccf45da874f46b3fee1338b"
+   },
+   "espeak-ng-data/lang/urj/smj": {
+    "bytes": 45,
+    "sha256": "3d709dec77bb633af0d57b89668dbaaa72d9be8688118d6909f7d457bec12a50"
+   },
+   "espeak-ng-data/lang/zle/be": {
+    "bytes": 52,
+    "sha256": "5beb002d15a36bf3d0d764ed0d483c75a1df6909eaa3b10fe5f6546700c9bfec"
+   },
+   "espeak-ng-data/lang/zle/ru": {
+    "bytes": 57,
+    "sha256": "9f52d00a279aaeaa45a786b4fd3a98b34e95fedbf823f8cdb9fecc1339751d3a"
+   },
+   "espeak-ng-data/lang/zle/ru-LV": {
+    "bytes": 280,
+    "sha256": "980e379667ccb94abe33b9c9c660c08800e3f31e36fe4a939551398ab98457ae"
+   },
+   "espeak-ng-data/lang/zle/ru-cl": {
+    "bytes": 91,
+    "sha256": "200ea345b505ec9e7b8838490aeaf1822af41033429aeae4ea68159047f59f90"
+   },
+   "espeak-ng-data/lang/zle/uk": {
+    "bytes": 97,
+    "sha256": "df3d1a9f77bac0531e72f87be398d9eb1e903bd6f839d4f04ffec5abb4e34634"
+   },
+   "espeak-ng-data/lang/zls/bg": {
+    "bytes": 111,
+    "sha256": "9b91accccb0d53bb2a7bf21922846ba58c74bc082ba71ae32bf12cb0d092f853"
+   },
+   "espeak-ng-data/lang/zls/bs": {
+    "bytes": 230,
+    "sha256": "0820e7c78b68fbdaf86d83c782cdde1901b642d1cdbeae4181c6f5f5e21e5e89"
+   },
+   "espeak-ng-data/lang/zls/hr": {
+    "bytes": 262,
+    "sha256": "cef3ef0411c66f154e6c82f7decd95beffa8cbfbe953335658df9f125bdd6096"
+   },
+   "espeak-ng-data/lang/zls/mk": {
+    "bytes": 28,
+    "sha256": "6dbc2cfb8999141bd0782cd463d4880468161088190c6b4c9412f43552dc39e2"
+   },
+   "espeak-ng-data/lang/zls/sl": {
+    "bytes": 43,
+    "sha256": "e1c2bd1f75c0eeb86f64182472d5f597ce23e64ad7478c248c2f75b694655942"
+   },
+   "espeak-ng-data/lang/zls/sr": {
+    "bytes": 250,
+    "sha256": "0e076528d3566f6e59b807e16e274dee505e88a6d477da188ab8ec442eae44f4"
+   },
+   "espeak-ng-data/lang/zlw/cs": {
+    "bytes": 23,
+    "sha256": "1477cdba5ba3bce85db559accbbd8a24b86b3f6d9d9988bc587e89357c1c4431"
+   },
+   "espeak-ng-data/lang/zlw/pl": {
+    "bytes": 38,
+    "sha256": "83c586a2b724b24b9f98d21ade5022112c465ac446ca09930286980ceae1c781"
+   },
+   "espeak-ng-data/lang/zlw/sk": {
+    "bytes": 24,
+    "sha256": "f46ff673c7d58c1646096c174d58da34047d893d0d2993dbca260ce54abe77ef"
+   },
+   "espeak-ng-data/phondata": {
+    "bytes": 550424,
+    "sha256": "4e0288957874029a8c3c9f41a8f517ad4bf18127046decbdd4b9d1d6807ce3a3"
+   },
+   "espeak-ng-data/phondata-manifest": {
+    "bytes": 21821,
+    "sha256": "7b387af0702c7cf0b61f0bead68feded0bd8e1620729b0b252e76acbc30d3813"
+   },
+   "espeak-ng-data/phonindex": {
+    "bytes": 39074,
+    "sha256": "3ca7b8fa3b42624e4b0f152707e7a39245fce569aa99ea47c055d9e622fcf0c4"
+   },
+   "espeak-ng-data/phontab": {
+    "bytes": 55796,
+    "sha256": "886f3fa402cb0ba73d483aa8ad000af47a6b7cc06293c75a97913fba68a530f6"
+   },
+   "espeak-ng-data/voices/!v/Alex": {
+    "bytes": 128,
+    "sha256": "1cf9874567f4fa8109329f084e9ad9ed788fb2362298921d0a04a57b24f1141f"
+   },
+   "espeak-ng-data/voices/!v/Alicia": {
+    "bytes": 474,
+    "sha256": "6d3f60ec866706e9d4ab7da2a79eedb8c11b50f63620f87e58317f316ea3d58e"
+   },
+   "espeak-ng-data/voices/!v/Andrea": {
+    "bytes": 357,
+    "sha256": "6ca52734ec2cf7c419d2d3ad7c3449cd1a1776342c4d152ea12c5b1e72801e89"
+   },
+   "espeak-ng-data/voices/!v/Andy": {
+    "bytes": 320,
+    "sha256": "0e13ba1a940cd9df7e65358c36445c9740f3d75f1360c7f7c71ab9f74b45edca"
+   },
+   "espeak-ng-data/voices/!v/Annie": {
+    "bytes": 315,
+    "sha256": "40f0f829c5c6e7abf4a02a21f128a572756d6f6693014c26d09a5c29ede5ec33"
+   },
+   "espeak-ng-data/voices/!v/AnxiousAndy": {
+    "bytes": 361,
+    "sha256": "7dfe126f517b76cc78269618dbee2c30d324bea9460b400938756ec93995eaf8"
+   },
+   "espeak-ng-data/voices/!v/Demonic": {
+    "bytes": 3858,
+    "sha256": "241b0e78362bd3208bb586b65bdf52330e1e8322f8f226c4790c4abeb47cfb09"
+   },
+   "espeak-ng-data/voices/!v/Denis": {
+    "bytes": 305,
+    "sha256": "a09fe9f7a4e478d2ba1e139c2995633e2b99de9abdaaa82307954599b0e3d6fd"
+   },
+   "espeak-ng-data/voices/!v/Diogo": {
+    "bytes": 379,
+    "sha256": "a4a17c453d13242b48783c247816bff8d2cf7bc8931c3f8237887d88a2881b18"
+   },
+   "espeak-ng-data/voices/!v/Gene": {
+    "bytes": 281,
+    "sha256": "06258dae680cde2122a4939dbd4f23ed4ea145b7475068bf7dd4d466090afd2a"
+   },
+   "espeak-ng-data/voices/!v/Gene2": {
+    "bytes": 283,
+    "sha256": "bcdb3039296eea37398e4423dc9bb6849cda9c5c812b83702ebc49682c649f57"
+   },
+   "espeak-ng-data/voices/!v/Henrique": {
+    "bytes": 381,
+    "sha256": "5c6bf1cf5b6bc7c7d48f2a8368ae348c6ff64232c047f40f9d9a6e6824b4ce6a"
+   },
+   "espeak-ng-data/voices/!v/Hugo": {
+    "bytes": 378,
+    "sha256": "906acbef890dc4da67cb54b5b0ddc2cab7ee308a95d350c899f0b0cb6a83dd5f"
+   },
+   "espeak-ng-data/voices/!v/Jacky": {
+    "bytes": 267,
+    "sha256": "41884ed9b66160aeb5a0dc418370a59fe39ead0013d93e023e6d607ef01c1a6e"
+   },
+   "espeak-ng-data/voices/!v/Lee": {
+    "bytes": 338,
+    "sha256": "a1584887cddb40c10e04992fb770025b52e66b70504656094f80975f1d6bbf6b"
+   },
+   "espeak-ng-data/voices/!v/Marco": {
+    "bytes": 467,
+    "sha256": "04025677360c0270f094bbb6716b83c8284902f6da9b496bedbbf590963835fb"
+   },
+   "espeak-ng-data/voices/!v/Mario": {
+    "bytes": 270,
+    "sha256": "a94ac65d132030df496e8aa364d5cde5f2eafa4b6b3ae361a2901d512c6029d8"
+   },
+   "espeak-ng-data/voices/!v/Michael": {
+    "bytes": 270,
+    "sha256": "4409be23ef5fedf4c8bffbfaa8a802a342824d7e97f1d92938336a25f92f0ebe"
+   },
+   "espeak-ng-data/voices/!v/Mike": {
+    "bytes": 112,
+    "sha256": "8999b264606c0af23d346a877e10ca05aa757f7ea433e6cfcb3bef50a56ba2cf"
+   },
+   "espeak-ng-data/voices/!v/Mr serious": {
+    "bytes": 3193,
+    "sha256": "794abd78deb07ce9b03419d20f7744df4c0151d5abff7981217e9d0926a2f240"
+   },
+   "espeak-ng-data/voices/!v/Nguyen": {
+    "bytes": 280,
+    "sha256": "4f3d557d9c045080f56022a96e5b3659c4d1caa5fa1d702e12d3ef6bec2e3a45"
+   },
+   "espeak-ng-data/voices/!v/Reed": {
+    "bytes": 202,
+    "sha256": "727dbc3f6bff0be4dd7d0438f66d3bb82cff68ed148cf52cb58e73314aaec1e4"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax": {
+    "bytes": 233,
+    "sha256": "7ddc7a57711ccd7a736540f14271adadf1e2e0422941ecaa7cc43ab87f8e2017"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax2": {
+    "bytes": 435,
+    "sha256": "3de5e414d4b2ef082a7b974bb7ede94937e93b5b873d2b2f7928b19d30745180"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax3": {
+    "bytes": 435,
+    "sha256": "36d20550b68a8c229d34d956657b7d642929962f7e5d4fddd6396af9e5378b56"
+   },
+   "espeak-ng-data/voices/!v/Storm": {
+    "bytes": 420,
+    "sha256": "e817c7d1ce10de527ebc19c0835f580cb584c3ae7d36d30a4f414482602e7b89"
+   },
+   "espeak-ng-data/voices/!v/Tweaky": {
+    "bytes": 3189,
+    "sha256": "c34d1c1d8b7922ceb886b95ad6ab534ca048f9c47e19698ec2aae5cf0c32cdbc"
+   },
+   "espeak-ng-data/voices/!v/UniRobot": {
+    "bytes": 417,
+    "sha256": "23dba52c2d1cb332db6225304818d85488f110a668ddcdbfd7f0438afe37794b"
+   },
+   "espeak-ng-data/voices/!v/adam": {
+    "bytes": 75,
+    "sha256": "b21efbf56fd7d58470e7ce4759c6ef9f23949706b269f2d777832204658ee0dd"
+   },
+   "espeak-ng-data/voices/!v/anika": {
+    "bytes": 493,
+    "sha256": "228771ce84cad16a089e0b23efe2e69edf25f1ab7c0cb3a50d366ac70e82fbbd"
+   },
+   "espeak-ng-data/voices/!v/anikaRobot": {
+    "bytes": 512,
+    "sha256": "3ba724be6aab2fc1a084b25cdb16f469250eb9de4c6c0924a18788d0246fc32f"
+   },
+   "espeak-ng-data/voices/!v/announcer": {
+    "bytes": 300,
+    "sha256": "4af6a6748c720cbbaac1e3dcac17bb3bc7a4c553499ec7ee69e054db51a50de3"
+   },
+   "espeak-ng-data/voices/!v/antonio": {
+    "bytes": 381,
+    "sha256": "c90477080cd9aa9c384770c0ec18901d01e9851f1bc7d15526a2565a3b0c4da5"
+   },
+   "espeak-ng-data/voices/!v/aunty": {
+    "bytes": 358,
+    "sha256": "0aede4d1ca614f32c348f3d728eab58322ccd016e8531234fdc3dfcf00e32bf1"
+   },
+   "espeak-ng-data/voices/!v/belinda": {
+    "bytes": 340,
+    "sha256": "9bd791b7115820e25ada82b4911134d5116e8238b4fd4d214dfccf162576141c"
+   },
+   "espeak-ng-data/voices/!v/benjamin": {
+    "bytes": 201,
+    "sha256": "3fa10b0d865fc751fd9c8ed1dabac4bb9b011ea2b95064d4d25a8c719f7785d8"
+   },
+   "espeak-ng-data/voices/!v/boris": {
+    "bytes": 224,
+    "sha256": "f23d0a6ee2eeb7e3340506d61d422b691fb04f4e98977ea15c1e0ee5715846d5"
+   },
+   "espeak-ng-data/voices/!v/caleb": {
+    "bytes": 57,
+    "sha256": "bcde145ec713eae6d3451a6f25dbbdc0b6756fd44e9e092b7aef89f2cff25be8"
+   },
+   "espeak-ng-data/voices/!v/croak": {
+    "bytes": 93,
+    "sha256": "2906a2c6f7b7687db2f1c862164a9b80435d5afc3ba16d74619728bf8c3a8ca7"
+   },
+   "espeak-ng-data/voices/!v/david": {
+    "bytes": 112,
+    "sha256": "50b5cb5f61a50f5ff5299dd22e5d645446746dbc36909595f6ae47bac0bda9c3"
+   },
+   "espeak-ng-data/voices/!v/ed": {
+    "bytes": 287,
+    "sha256": "12ddb6355b40a2e39a3b6cef66a2bf4db15a25045769b330a9a3b344a608026d"
+   },
+   "espeak-ng-data/voices/!v/edward": {
+    "bytes": 151,
+    "sha256": "b7a12bcb2af280c40e4be4280b675001024619ed529262dbf3e819db53b5b310"
+   },
+   "espeak-ng-data/voices/!v/edward2": {
+    "bytes": 152,
+    "sha256": "59d166f7adfee4515a492993405e95432889050aaa47b6cd7eaeeb457fbca227"
+   },
+   "espeak-ng-data/voices/!v/f1": {
+    "bytes": 324,
+    "sha256": "7cdef453c6b0391d50a02b8f35392e6f41249cea65df1021affd68a64917b85f"
+   },
+   "espeak-ng-data/voices/!v/f2": {
+    "bytes": 357,
+    "sha256": "62b17f6c8f94add0310db032f5e463c13510c5ff83ef1f21e8894ccbf00b00e3"
+   },
+   "espeak-ng-data/voices/!v/f3": {
+    "bytes": 375,
+    "sha256": "d0342ee8ceebe3047831774634d234e90281ec73ce2aed8dd0bdd915ccf500fc"
+   },
+   "espeak-ng-data/voices/!v/f4": {
+    "bytes": 350,
+    "sha256": "ff9e2907a818920e3b976232c90eabaf270fff0de0b8a479af9a3633e9b7921f"
+   },
+   "espeak-ng-data/voices/!v/f5": {
+    "bytes": 432,
+    "sha256": "6c76406d94540d59dee16de11520c37124a1f6dfc236981e483877075f0271b3"
+   },
+   "espeak-ng-data/voices/!v/fast": {
+    "bytes": 149,
+    "sha256": "fa2f9c2918f351499037f6bffb25294d9b781b2785d9772a8ae3293c0c0037fe"
+   },
+   "espeak-ng-data/voices/!v/grandma": {
+    "bytes": 263,
+    "sha256": "e033d57ba9b098971fdb995c13830f9c709206add081c586daaec323ff69a392"
+   },
+   "espeak-ng-data/voices/!v/grandpa": {
+    "bytes": 256,
+    "sha256": "f25627887b95e8bccac5e6ce99cb97c6e34290ff0bf919febe64a9987138796d"
+   },
+   "espeak-ng-data/voices/!v/gustave": {
+    "bytes": 253,
+    "sha256": "5fa89cf8625cd460b9309748eca019ab5b325a04dccbd29f1a9b2a00caa2e848"
+   },
+   "espeak-ng-data/voices/!v/ian": {
+    "bytes": 3168,
+    "sha256": "c0722c7954d3e6582e3f5b3f584140675ab060ac3c6cac5dd11a74592db5550a"
+   },
+   "espeak-ng-data/voices/!v/iven": {
+    "bytes": 261,
+    "sha256": "10ab9de8365ff7bf5a20621d08f1a2019d4bf5521f3c6f65447c9256057406c8"
+   },
+   "espeak-ng-data/voices/!v/iven2": {
+    "bytes": 279,
+    "sha256": "f94830e5abe118dc4c0909630d66637ba2a7c94957279c31fd78e313374054cd"
+   },
+   "espeak-ng-data/voices/!v/iven3": {
+    "bytes": 262,
+    "sha256": "27ccf2d2f7bb8f1ff28c705c39cf6ff575eb2458c39a518ed33741ad9c1af252"
+   },
+   "espeak-ng-data/voices/!v/iven4": {
+    "bytes": 261,
+    "sha256": "11b3d46c01d4307eedcb60bd8dbcc73a40f3eb86c289176d6fd5bb418223b92f"
+   },
+   "espeak-ng-data/voices/!v/john": {
+    "bytes": 3186,
+    "sha256": "bfbcc1cec33ef0581fdeb4955fbcd0d824a5d4be5493d731e4a2ef7f8f3ba670"
+   },
+   "espeak-ng-data/voices/!v/kaukovalta": {
+    "bytes": 361,
+    "sha256": "b9f6016145835c3999bcd5872b8a53442729bd903591781ea3340746b3b4956b"
+   },
+   "espeak-ng-data/voices/!v/klatt": {
+    "bytes": 38,
+    "sha256": "9abb6d05d0ca354831c570e14323dd4e821459b53166d96395875a48bacdbde2"
+   },
+   "espeak-ng-data/voices/!v/klatt2": {
+    "bytes": 38,
+    "sha256": "afab662a55953532ff8d6f9c615b824ecec87f7aef6790a58c4ccbc4505a742a"
+   },
+   "espeak-ng-data/voices/!v/klatt3": {
+    "bytes": 39,
+    "sha256": "f1c0cd147bd656f6c4830b3341c9694483438c43aea15c982dcc1945dbb334b9"
+   },
+   "espeak-ng-data/voices/!v/klatt4": {
+    "bytes": 39,
+    "sha256": "3459c15aa8fa7d7218ac34388dfc0833c850ffc923013949308c2f643f3daad2"
+   },
+   "espeak-ng-data/voices/!v/klatt5": {
+    "bytes": 39,
+    "sha256": "44397d8282454a2974078d25509caa470bceb093e484e727843a5147b4193e60"
+   },
+   "espeak-ng-data/voices/!v/klatt6": {
+    "bytes": 39,
+    "sha256": "7d3930cd97ef7a0732f2e19f53f84e480f2d441d263390647b92bb0b4c645d05"
+   },
+   "espeak-ng-data/voices/!v/linda": {
+    "bytes": 350,
+    "sha256": "df06b4c29f5953034e7815ea7062e356917266f8fab576f76c036045525c8e28"
+   },
+   "espeak-ng-data/voices/!v/m1": {
+    "bytes": 335,
+    "sha256": "7f2de023bdfe18651d2d0453d2e7ff5e8ade9f094912a79247336ddc90fd7783"
+   },
+   "espeak-ng-data/voices/!v/m2": {
+    "bytes": 264,
+    "sha256": "6eb925eb6691621a6de66c87596c6ed879c80a04215a9a8437dffc28fcfa14dd"
+   },
+   "espeak-ng-data/voices/!v/m3": {
+    "bytes": 300,
+    "sha256": "7a4ac872387439814ddd65f5e1ff73017122975911df6b5dc62c5709e6fdb611"
+   },
+   "espeak-ng-data/voices/!v/m4": {
+    "bytes": 290,
+    "sha256": "6bef82cea3538da1246b7a2c203206e90155cbb4af86faa8ef03366c3119ceee"
+   },
+   "espeak-ng-data/voices/!v/m5": {
+    "bytes": 262,
+    "sha256": "08590ef7ce37630a6875d9cbe200dc473a9054b4184287808a4fd1c8e27dd02a"
+   },
+   "espeak-ng-data/voices/!v/m6": {
+    "bytes": 188,
+    "sha256": "fc0e01af458a96d43f55878010d3abcbbda85e846922b25361a78d27c3a9ca00"
+   },
+   "espeak-ng-data/voices/!v/m7": {
+    "bytes": 254,
+    "sha256": "bdfc54a3558ca98f9ca082479c5211034a824d8721db91804f9d77867db6fab3"
+   },
+   "espeak-ng-data/voices/!v/m8": {
+    "bytes": 284,
+    "sha256": "060130540e2fae5f8acfb19bcd4ef3dc5dc8f8d2134c502bb57af277fd4cc491"
+   },
+   "espeak-ng-data/voices/!v/marcelo": {
+    "bytes": 251,
+    "sha256": "3238a933a17c40c61cdd385c0e742bf54c42c008f4110d4b0353a6ae72a5d1a0"
+   },
+   "espeak-ng-data/voices/!v/max": {
+    "bytes": 225,
+    "sha256": "c88f70a60a19e76a6774dfbd7664be639b9aa8aa587c680834c305ffa434aaaf"
+   },
+   "espeak-ng-data/voices/!v/michel": {
+    "bytes": 404,
+    "sha256": "c0068ad9cb792dfb78aedbdff9c3cec68e5083736bae0c33bf19088186101087"
+   },
+   "espeak-ng-data/voices/!v/miguel": {
+    "bytes": 382,
+    "sha256": "9c8c2bbe9fba6d1f06eb63ee67d98d7ebb8846b2bf13847a9b359c90ba9fa8fe"
+   },
+   "espeak-ng-data/voices/!v/mike2": {
+    "bytes": 188,
+    "sha256": "274ebc5df252b3258e8996f1276137b2cf9d6e5006e1145a5172997284f1dba0"
+   },
+   "espeak-ng-data/voices/!v/norbert": {
+    "bytes": 3189,
+    "sha256": "35b9923e15caf36280542270282bd2392c6d86ef5db9a8be7be92ce2241a46cb"
+   },
+   "espeak-ng-data/voices/!v/pablo": {
+    "bytes": 3142,
+    "sha256": "053a85c8a6d7e7a0f6432a3158fe73fa9accf06202e5d69c273d4e5bae8bafc8"
+   },
+   "espeak-ng-data/voices/!v/paul": {
+    "bytes": 284,
+    "sha256": "75fb8098bea28859513de6ce033092307382d6f20455e71b051193dfc0793d5e"
+   },
+   "espeak-ng-data/voices/!v/pedro": {
+    "bytes": 352,
+    "sha256": "7429792ba833fa2446bec6db790068f5862b9ed099392002cd0e724ec6ab2a66"
+   },
+   "espeak-ng-data/voices/!v/quincy": {
+    "bytes": 354,
+    "sha256": "e9945bee7b4f3240221866f497bf2511a886ed7702d8389688a03c2ea120caf0"
+   },
+   "espeak-ng-data/voices/!v/rob": {
+    "bytes": 265,
+    "sha256": "fbfffcdb0afb2e3b70f886c02282feae22509d77fe6e7103daf907f7a356595d"
+   },
+   "espeak-ng-data/voices/!v/robert": {
+    "bytes": 274,
+    "sha256": "72604f85afe5bb52a5ce7e3427b196e1e3e426a14a64e2d93b6617e248a46417"
+   },
+   "espeak-ng-data/voices/!v/robosoft": {
+    "bytes": 451,
+    "sha256": "ce2820edd349f3fbc734bfe94095518f10ecbefdb304560109f37106f9f4d2fa"
+   },
+   "espeak-ng-data/voices/!v/robosoft2": {
+    "bytes": 454,
+    "sha256": "249a44f4069b323640e6b532ff6a9bc30dca35f5f9a5f666b647937cbc58c685"
+   },
+   "espeak-ng-data/voices/!v/robosoft3": {
+    "bytes": 455,
+    "sha256": "f8543efe18019c735ebad99d1cab4e06e0efd565ac269a895415dfebf342c383"
+   },
+   "espeak-ng-data/voices/!v/robosoft4": {
+    "bytes": 447,
+    "sha256": "d5f728e0d0a9d27f604f34e835e059590fd01411fd467c91328b573c7597bb2d"
+   },
+   "espeak-ng-data/voices/!v/robosoft5": {
+    "bytes": 445,
+    "sha256": "39da0efe1768e14eefe05a7019fab416795bbffb222fce23ad7f963991447f7b"
+   },
+   "espeak-ng-data/voices/!v/robosoft6": {
+    "bytes": 287,
+    "sha256": "46426971d76c34266580133fad2c26ab829395a71c1713e6205d9d46b0871672"
+   },
+   "espeak-ng-data/voices/!v/robosoft7": {
+    "bytes": 410,
+    "sha256": "e19c1045259d9cfb078c229d5d1372f7c5af971d0e2536a41b89c40ca3e23ede"
+   },
+   "espeak-ng-data/voices/!v/robosoft8": {
+    "bytes": 243,
+    "sha256": "389230461647836c1b66c51939c0a493e3fbc81e2b7afc01c6f88b8f9da21e2b"
+   },
+   "espeak-ng-data/voices/!v/sandro": {
+    "bytes": 530,
+    "sha256": "1b8c36a3ce35a27cbbabf4679df0264cd37f4c79b66aa1f4c310eb31b9c80490"
+   },
+   "espeak-ng-data/voices/!v/shelby": {
+    "bytes": 280,
+    "sha256": "5e96565045bcdd5b42e7ad0eab2bbd670c67cf5c9e3f2ac6b50b30580fb92be4"
+   },
+   "espeak-ng-data/voices/!v/steph": {
+    "bytes": 364,
+    "sha256": "78186aeddce4c449348f368046b2665375b1a492e948d739249b0c964f082861"
+   },
+   "espeak-ng-data/voices/!v/steph2": {
+    "bytes": 367,
+    "sha256": "ca88414b48553fed1fd409389548a94ea90cf282d6340e3cb968c8538a2ac2ec"
+   },
+   "espeak-ng-data/voices/!v/steph3": {
+    "bytes": 377,
+    "sha256": "a7d796211b6969ba92213f89de54b053890306af774424ee38fb02ace45e852d"
+   },
+   "espeak-ng-data/voices/!v/travis": {
+    "bytes": 383,
+    "sha256": "7d5a34be05778ee850d97b0491a62db7683c058d660ff2afc71c08c87360f30d"
+   },
+   "espeak-ng-data/voices/!v/victor": {
+    "bytes": 253,
+    "sha256": "a880a8083ac5eaadf94f71c63b51f34c1426d4bfe0a26f6761ddec5c6e9a5c76"
+   },
+   "espeak-ng-data/voices/!v/whisper": {
+    "bytes": 186,
+    "sha256": "1e3534c843768898cea47a3f83b2fd91720c0775b438ea5c0134676940a66e96"
+   },
+   "espeak-ng-data/voices/!v/whisperf": {
+    "bytes": 392,
+    "sha256": "7fea42b10114f1bfd2004181e6b0eb626997cca987893e23d24b5c616aac89d7"
+   },
+   "espeak-ng-data/voices/!v/zac": {
+    "bytes": 275,
+    "sha256": "edaf508b2cfbfd6088a163dcc78d5f6a26850a7d39a5a0e5128b09526f56b6db"
+   },
+   "tokens.txt": {
+    "bytes": 921,
+    "sha256": "87c8ef66eae5473ed0cc0366b3964c736ca6c5f676c979522ea31234e47430b9"
+   }
+  }
+ },
+ "piper-ald": {
+  "repo": "csukuangfj/vits-piper-es_MX-ald-medium",
+  "revision": "7e97a71dada30e05c6bdb069f64c9e021401bfef",
+  "licence": "Unlicense voice",
+  "files": {
+   "MODEL_CARD": {
+    "bytes": 320,
+    "sha256": "1f0694ceb3f1e78c1e2ee0e2d5da40f19f965bc638e1b4fb4fca9bdca420d713"
+   },
+   "es_MX-ald-medium.onnx": {
+    "bytes": 63201426,
+    "sha256": "b5e77074846d97651421244167a11d53c762fa41f953de98ab21957a6036eab4"
+   },
+   "es_MX-ald-medium.onnx.json": {
+    "bytes": 4889,
+    "sha256": "efab736e62e5321dd5d063d1b46e63c59ce655419816355b81d025c1a8d6b03c"
+   },
+   "espeak-ng-data/en_dict": {
+    "bytes": 166944,
+    "sha256": "71bd330ba8a2e3e8076e631508208ef49449d6147c17b7bd2b4b1e1468292e35"
+   },
+   "espeak-ng-data/es_dict": {
+    "bytes": 49252,
+    "sha256": "3fa93e251eab80838a2d6207ee58c9c847270a65fe3fae98850e0185b5a2186c"
+   },
+   "espeak-ng-data/intonations": {
+    "bytes": 2040,
+    "sha256": "3f8af65fd3eda9759a10f021d61361c120871f463515229c925995c7f90918cc"
+   },
+   "espeak-ng-data/lang/aav/vi": {
+    "bytes": 111,
+    "sha256": "3199c980f9e23a88a2aa693cd631bf4fcb0f3408c4272bc01b7ac0ff8e79d778"
+   },
+   "espeak-ng-data/lang/aav/vi-VN-x-central": {
+    "bytes": 143,
+    "sha256": "b351f13c6ed0da37561df25f45579872ff9863920ad66b94e27327a2c611755b"
+   },
+   "espeak-ng-data/lang/aav/vi-VN-x-south": {
+    "bytes": 142,
+    "sha256": "c0a0a2c894cd57b0bbacf9ef4efb8d89bfaf9feb164830e1539f599e7cc4e021"
+   },
+   "espeak-ng-data/lang/art/eo": {
+    "bytes": 41,
+    "sha256": "0254b93c8af79d9666a7667ca8b33b21a5453012da4ea0acd79660a9695f89d4"
+   },
+   "espeak-ng-data/lang/art/ia": {
+    "bytes": 29,
+    "sha256": "8fb11718030f8b29146f773ca462b838a6c660f166933eb6f1498c361f2e958b"
+   },
+   "espeak-ng-data/lang/art/io": {
+    "bytes": 50,
+    "sha256": "8e8391c7f40b7f9d2307faff8018a40dd2b448df4bd581a2950ee8393a00cebf"
+   },
+   "espeak-ng-data/lang/art/jbo": {
+    "bytes": 69,
+    "sha256": "d9529de82dccbd95f83c1de401f4ea661609bde644546e9ef421241b7043c00e"
+   },
+   "espeak-ng-data/lang/art/lfn": {
+    "bytes": 135,
+    "sha256": "394874fd9022e37cdc307c3386e81f1c0c133a8e9c5fdff74888b519f2c6d648"
+   },
+   "espeak-ng-data/lang/art/piqd": {
+    "bytes": 56,
+    "sha256": "d1a559b714cd8dd0ea9e46c4574e06c4f451957fb17bf39b945a89b9586f8b97"
+   },
+   "espeak-ng-data/lang/art/py": {
+    "bytes": 140,
+    "sha256": "59e54b95e8571417f43db37a7fd7e351af4e22a8c250cfb66af394f8ed6c4e9c"
+   },
+   "espeak-ng-data/lang/art/qdb": {
+    "bytes": 57,
+    "sha256": "52b83fc4f294580ebabd71df641ab5beec6b308758a3458b497124737589a7d8"
+   },
+   "espeak-ng-data/lang/art/qya": {
+    "bytes": 173,
+    "sha256": "78ae3f4d70208a9f69e2c26a6a3b5db28d7e6a58740fae937f51dd7fc9faeb1b"
+   },
+   "espeak-ng-data/lang/art/sjn": {
+    "bytes": 175,
+    "sha256": "61d85974b6841dfbfcc8cb92ad0742696cb87a6a85d5a28fe99895e46ef9de6f"
+   },
+   "espeak-ng-data/lang/azc/nci": {
+    "bytes": 114,
+    "sha256": "7bf70cb18e969398f74428b91c694a4483eaebd6733ecc437eb8714bbf7fff76"
+   },
+   "espeak-ng-data/lang/bat/lt": {
+    "bytes": 28,
+    "sha256": "7691c7ca1e79fc9728c70a0d22830eb113a0124bf96807e2a1ace3c6bf0c2f89"
+   },
+   "espeak-ng-data/lang/bat/ltg": {
+    "bytes": 312,
+    "sha256": "be716cbbdcb5fe319eed88abd4a44c3329a06e1dc468c8363d3f43cca2683a11"
+   },
+   "espeak-ng-data/lang/bat/lv": {
+    "bytes": 229,
+    "sha256": "f08a801dacccace62f5b90166428e90e088818d92dd5f9333ebbe834b0f21c16"
+   },
+   "espeak-ng-data/lang/bnt/sw": {
+    "bytes": 41,
+    "sha256": "271dd28b3ec41adeea53f1146249ba6cab61572963ab2743041114d95784e368"
+   },
+   "espeak-ng-data/lang/bnt/tn": {
+    "bytes": 42,
+    "sha256": "2243a1fc208dfdc37e154e837c0e782afc325d4acfbacc22718b7f05583ace92"
+   },
+   "espeak-ng-data/lang/ccs/ka": {
+    "bytes": 124,
+    "sha256": "68788b99dba7b82cdf8fc9dd05134bd72cf21f0b4c07b13b67b6f036e6294cba"
+   },
+   "espeak-ng-data/lang/cel/cy": {
+    "bytes": 37,
+    "sha256": "67bc33b4a66041e6343dfb98e1950d1089eecb68731f346fcc4f47cd07e79970"
+   },
+   "espeak-ng-data/lang/cel/ga": {
+    "bytes": 66,
+    "sha256": "29c2cc5736ceb2bd9ef745694d4abf7ed363a33569dfbe745811d4703b7b6cce"
+   },
+   "espeak-ng-data/lang/cel/gd": {
+    "bytes": 51,
+    "sha256": "7da0ba464579c367089109826ec15c2584a17417cca4a2c66dae0318d33e3128"
+   },
+   "espeak-ng-data/lang/cus/om": {
+    "bytes": 39,
+    "sha256": "b7c563f1effd83c08f3d229fb5a13d074513b85165ce4359a674ef30ca71786b"
+   },
+   "espeak-ng-data/lang/dra/kn": {
+    "bytes": 55,
+    "sha256": "c988a5226fa27ee6768b45566ce999ced9a4b68f8e79232b323d5903f4bb2258"
+   },
+   "espeak-ng-data/lang/dra/ml": {
+    "bytes": 57,
+    "sha256": "aa7e1f1f239ba55a8a79ed1f3544e9a51b94efe53925de60d4ff737273660b5c"
+   },
+   "espeak-ng-data/lang/dra/ta": {
+    "bytes": 51,
+    "sha256": "5bc213eb163bbf069cbfe4f2e9f7e7db71a719d8c0a96e95401d94c992960ed7"
+   },
+   "espeak-ng-data/lang/dra/te": {
+    "bytes": 70,
+    "sha256": "176ca4a81feb2181393edff3e2d5c0253cb52239392c4b809c61501d60c69811"
+   },
+   "espeak-ng-data/lang/esx/kl": {
+    "bytes": 30,
+    "sha256": "d08cf6ff60b99e6c2ceda549bcbb1a57580915d6a4d50c7f0f5d75289d9fb45a"
+   },
+   "espeak-ng-data/lang/eu": {
+    "bytes": 54,
+    "sha256": "a16e4e4d9b910a6e25a2a55913c812badc4fc3cbece0b8d49a64af112782d5a5"
+   },
+   "espeak-ng-data/lang/gmq/da": {
+    "bytes": 43,
+    "sha256": "e8dd5e0d30ff0694a7ee839faa8ed35c015eb927a737aba1f120c00005692eaf"
+   },
+   "espeak-ng-data/lang/gmq/is": {
+    "bytes": 27,
+    "sha256": "16c077e6222acfc7702046fa3579bb5d6b57ece98646229e13be2233f9fdcbd7"
+   },
+   "espeak-ng-data/lang/gmq/nb": {
+    "bytes": 87,
+    "sha256": "d47966621312fb95570539f446982f6deb98fd46d9b71fec4a0005a6bace8f46"
+   },
+   "espeak-ng-data/lang/gmq/sv": {
+    "bytes": 25,
+    "sha256": "02727d3b25fc82409bd2cd1ebb444fdb2d5d3f3de7f76b95fc9ed9164c3e59c3"
+   },
+   "espeak-ng-data/lang/gmw/af": {
+    "bytes": 123,
+    "sha256": "fb8ccc05f5eae1754b5aa7e92cb919defdd0810b70eec19f7c77cf836e51db09"
+   },
+   "espeak-ng-data/lang/gmw/de": {
+    "bytes": 42,
+    "sha256": "f3cca92f94b70f8c25a29ee0a4c9ce4c7f1022241532e0647fa2b7f698bf104e"
+   },
+   "espeak-ng-data/lang/gmw/en": {
+    "bytes": 140,
+    "sha256": "4605d5330801de3641c6e366d15f129ea1f5ffbce8722642aba01ace07ab9c83"
+   },
+   "espeak-ng-data/lang/gmw/en-029": {
+    "bytes": 335,
+    "sha256": "faeb8cb201056775f733acbd908c66555fe57bf01cb063920f178f389cbf85d3"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-scotland": {
+    "bytes": 295,
+    "sha256": "1ce4282c1f4385dbaf0035e799b2ab1ee9e9a3ab4829100594a3047727b52353"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-gbclan": {
+    "bytes": 238,
+    "sha256": "2040e176f1f7f27bdce81c32d7e2b1662449d54d264afd3c0ed871b8e42b6e46"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-gbcwmd": {
+    "bytes": 188,
+    "sha256": "927a5ab891c65b30b4426b151d1623a01024f6b773a38497ba1c90cd77a95747"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-rp": {
+    "bytes": 249,
+    "sha256": "d0625af7f58561b1b8cf96fd7f93eee6553bcb3eadb9020ae0757bf96e5115e5"
+   },
+   "espeak-ng-data/lang/gmw/en-US": {
+    "bytes": 257,
+    "sha256": "41534c2a22df5dd4f1052ff9e1a33a3ea7bff5a26b5c02bdad5ba8ddb7524704"
+   },
+   "espeak-ng-data/lang/gmw/en-US-nyc": {
+    "bytes": 271,
+    "sha256": "e8ee9168376d1f7d9e7dcda7c4644c36c529a8bea816e6380895364db46ea2e3"
+   },
+   "espeak-ng-data/lang/gmw/lb": {
+    "bytes": 31,
+    "sha256": "071beb0e769afeba32177796fc0f1386bdc89a3234bed2bf720e76cbf73f5b99"
+   },
+   "espeak-ng-data/lang/gmw/nl": {
+    "bytes": 23,
+    "sha256": "56ae04fae28ae9371ed6db28193189e4ee962ba8236f0bcdeef6a06ea4dee374"
+   },
+   "espeak-ng-data/lang/grk/el": {
+    "bytes": 23,
+    "sha256": "0b529c998af07c72bf516b5750709464f6258c56c6916b8b8f0c843be9836fca"
+   },
+   "espeak-ng-data/lang/grk/grc": {
+    "bytes": 99,
+    "sha256": "319f950b1ad7b1f37efaa390540bf957bddac16d0557a6c3adaff27e0c64e12e"
+   },
+   "espeak-ng-data/lang/inc/as": {
+    "bytes": 42,
+    "sha256": "3f58f5628f792b00a5ae6e8fe3bf8696f64af2838e5723799ddbab6027a0b378"
+   },
+   "espeak-ng-data/lang/inc/bn": {
+    "bytes": 25,
+    "sha256": "bc3ce23384b9d0bb3bac06a09d90f690fae32a492dcbb030f0e56ba67b5d656c"
+   },
+   "espeak-ng-data/lang/inc/bpy": {
+    "bytes": 39,
+    "sha256": "e528d1189b995b94966cef4cc182469cc54f7da8efc5860375c4ecf186ce6146"
+   },
+   "espeak-ng-data/lang/inc/gu": {
+    "bytes": 42,
+    "sha256": "f938a755d270745188c2cf2aacba06642a96bb73ba2a0325384121b9d5ec5407"
+   },
+   "espeak-ng-data/lang/inc/hi": {
+    "bytes": 23,
+    "sha256": "3c1c3f916f57f2d6d6cbf7923c0f39a36ac2140e2a69ddffce917d7b8bf3ccab"
+   },
+   "espeak-ng-data/lang/inc/kok": {
+    "bytes": 26,
+    "sha256": "810ee23fbbe9c186a036bc12f4e5c0de674a132e2e099c9b3dece2a1c9cdb28a"
+   },
+   "espeak-ng-data/lang/inc/mr": {
+    "bytes": 41,
+    "sha256": "29063ff3a5257d0d3d7c215dfd4c14deed39e1d48f15894202e6712459720efd"
+   },
+   "espeak-ng-data/lang/inc/ne": {
+    "bytes": 37,
+    "sha256": "d53fda082ec174ef33ed3c3468fc973c43b4ef71aca8c1a28cb344668f4838dc"
+   },
+   "espeak-ng-data/lang/inc/or": {
+    "bytes": 39,
+    "sha256": "9b52ede7d19659f884854de3dff12597a96f4d6ec7cb4146d2f8dad1453c742f"
+   },
+   "espeak-ng-data/lang/inc/pa": {
+    "bytes": 25,
+    "sha256": "eed3cf477f81d13559dbb367256f9532b20dad1432c15b206c777217b8f570ca"
+   },
+   "espeak-ng-data/lang/inc/sd": {
+    "bytes": 66,
+    "sha256": "65bfe0e37799029d42a370eb627cca5aa4108b967fba6c8141878d693c903619"
+   },
+   "espeak-ng-data/lang/inc/si": {
+    "bytes": 55,
+    "sha256": "8f0993b35ba5b075c38ae76640971256e560abfbd721b608d16a48588932596d"
+   },
+   "espeak-ng-data/lang/inc/ur": {
+    "bytes": 94,
+    "sha256": "5b7af7474fac265c7bd7d269111994a09610f954690698f55a8613f3fa973318"
+   },
+   "espeak-ng-data/lang/ine/hy": {
+    "bytes": 61,
+    "sha256": "b6ad6129079c49ca915c3005ecb74a02bf5d69cbbc8ec3f8e0f6b949cb3a768f"
+   },
+   "espeak-ng-data/lang/ine/hyw": {
+    "bytes": 365,
+    "sha256": "26f8a863c74b3d19c9c42fcf16ae5151c12ac52ef8fab36cae1e5f0d4ad30e6a"
+   },
+   "espeak-ng-data/lang/ine/sq": {
+    "bytes": 103,
+    "sha256": "865fde9017b5af82acb844e5f9793998fed422a208ad8aaf9dedacad3bf27af1"
+   },
+   "espeak-ng-data/lang/ira/fa": {
+    "bytes": 90,
+    "sha256": "0dc7e93be4d1fbdf7ff52de2fe8bcdc23304e6d86e012b4ab8276d626b5d980c"
+   },
+   "espeak-ng-data/lang/ira/fa-Latn": {
+    "bytes": 269,
+    "sha256": "a04cf8efed8db1ac33b306f1f8c6f42733dace87c9fc9f34a2d227b3bb291e28"
+   },
+   "espeak-ng-data/lang/ira/ku": {
+    "bytes": 40,
+    "sha256": "57db3a210d73412a49e961dbed9b27077f5c7b967a19a0eb9f9363ea4b16cea5"
+   },
+   "espeak-ng-data/lang/iro/chr": {
+    "bytes": 569,
+    "sha256": "f0e2fb8549306c07f571d3e77c89b1d3e9022d448d58e5d424441e01ccce88be"
+   },
+   "espeak-ng-data/lang/itc/la": {
+    "bytes": 297,
+    "sha256": "b70d13a264352eba2d22a5d0ef21730849509d18f7277320b008a56decc6efc2"
+   },
+   "espeak-ng-data/lang/jpx/ja": {
+    "bytes": 52,
+    "sha256": "6fd980445bc52e0f593062929f5b62831448abaae2a92739beba49df27a79743"
+   },
+   "espeak-ng-data/lang/ko": {
+    "bytes": 51,
+    "sha256": "c2dfbf88d9aa2ac9bf2f30e92e260120e4f2c21123a02265014ae98d59d5774e"
+   },
+   "espeak-ng-data/lang/map/haw": {
+    "bytes": 42,
+    "sha256": "b19f22efb6714354d8d1360f449e05f0f84d50d6fa3c98fcfd619ea1b4ba8996"
+   },
+   "espeak-ng-data/lang/miz/mto": {
+    "bytes": 183,
+    "sha256": "e33aba5e8159730f62004b22518d627c796f7d039431e5d9217b498f10341976"
+   },
+   "espeak-ng-data/lang/myn/quc": {
+    "bytes": 210,
+    "sha256": "76a75b77c672c432b56b84d517310d6aa75c4b3f9de580e290199804366174ea"
+   },
+   "espeak-ng-data/lang/poz/id": {
+    "bytes": 134,
+    "sha256": "ce1fcddab3e756a7cdba3dd009ad24cd57e1fde29ce395698355da24e32a6075"
+   },
+   "espeak-ng-data/lang/poz/mi": {
+    "bytes": 367,
+    "sha256": "2146cf3868c79b853bb5e41ddbf611d51b4b0a14087199f16194313562b98987"
+   },
+   "espeak-ng-data/lang/poz/ms": {
+    "bytes": 430,
+    "sha256": "8a965182ee0c5a41357197c05cf047d21b96744775a57a344d831a961e30351b"
+   },
+   "espeak-ng-data/lang/qu": {
+    "bytes": 88,
+    "sha256": "3069e443ecf3421bcb3b35b864e1a89fa9465af072f86eedd46a415990aba6e6"
+   },
+   "espeak-ng-data/lang/roa/an": {
+    "bytes": 27,
+    "sha256": "ff8aa97c55286cc90531cad5df3cd36165abba11502a84d53b0fcd923f965f23"
+   },
+   "espeak-ng-data/lang/roa/ca": {
+    "bytes": 25,
+    "sha256": "787df034320467236292bb46f1f8781a2998a185f117d350c018b6cfcf360854"
+   },
+   "espeak-ng-data/lang/roa/es": {
+    "bytes": 63,
+    "sha256": "966aa015ea5646d79f0ca4807cf5da7339aabd3782b55cfa5eb0d8c3fc8fc588"
+   },
+   "espeak-ng-data/lang/roa/es-419": {
+    "bytes": 167,
+    "sha256": "ff0f84457ac40e3bcf61d6de58028312be74e0e6cbc3b742f31b3ce729c2aa0c"
+   },
+   "espeak-ng-data/lang/roa/fr": {
+    "bytes": 79,
+    "sha256": "95f44834b48c075dad13eace54d2c98ff79b81aa0074dd67eebaf66c2909eef8"
+   },
+   "espeak-ng-data/lang/roa/fr-BE": {
+    "bytes": 84,
+    "sha256": "72496a316e47b997f893500b8953dc01a10b86a2d4238e13c1260f50b47d792a"
+   },
+   "espeak-ng-data/lang/roa/fr-CH": {
+    "bytes": 86,
+    "sha256": "b449b0fd99d9cd93261fe1c6b816448b99b4a10420bee3f301e669568ad0de55"
+   },
+   "espeak-ng-data/lang/roa/ht": {
+    "bytes": 140,
+    "sha256": "389bdf3e984a2f93b7060baad82452dac65b83bf4482d3884525a176ae0e0524"
+   },
+   "espeak-ng-data/lang/roa/it": {
+    "bytes": 109,
+    "sha256": "0d9069eb9a96db1c55c131b2bb7d1f5255c68fbddc2199ffd3295b52519a3256"
+   },
+   "espeak-ng-data/lang/roa/pap": {
+    "bytes": 62,
+    "sha256": "41a5b5e91482a5498a66711c05873a634bbd418786b0ba037032df846344cfc1"
+   },
+   "espeak-ng-data/lang/roa/pt": {
+    "bytes": 95,
+    "sha256": "a44060072f790e41912c57b7d52f7b6438c4383e0dabdb052f6fdb7aacc23493"
+   },
+   "espeak-ng-data/lang/roa/pt-BR": {
+    "bytes": 109,
+    "sha256": "84dd4e34c970fadbe32211eadecfdfaab52432479c0911e43300da88a33398ba"
+   },
+   "espeak-ng-data/lang/roa/ro": {
+    "bytes": 26,
+    "sha256": "b12af10ffc3f89cb87767ca701c6fea0def8a712de63426a9c3d0bf2432467f8"
+   },
+   "espeak-ng-data/lang/sai/gn": {
+    "bytes": 47,
+    "sha256": "ff82d2d163d3e06adb580254d89012e689b2615c46579883562838ab401fb5d5"
+   },
+   "espeak-ng-data/lang/sem/am": {
+    "bytes": 41,
+    "sha256": "5970b16bf865528ee96a78c08498244bc8f54218fc2add499716b0e0c09969fb"
+   },
+   "espeak-ng-data/lang/sem/ar": {
+    "bytes": 50,
+    "sha256": "43f418f8140e5a7bd7096963da20ccba9247f6be1fcdb08cb53dd7967dd72eee"
+   },
+   "espeak-ng-data/lang/sem/he": {
+    "bytes": 40,
+    "sha256": "de9195e743b91fb7fbef7493bd5ddccad14c380a58d5aeb7c1d11d3419ef3b86"
+   },
+   "espeak-ng-data/lang/sem/mt": {
+    "bytes": 41,
+    "sha256": "d23f38fae3253b6fb42e3336760ab482e676893692455465448bc9fbc0ac3e83"
+   },
+   "espeak-ng-data/lang/sit/cmn": {
+    "bytes": 686,
+    "sha256": "a130a38e3b622735c2401cb37f6719f46995e84a133729185cef9a543ec0b072"
+   },
+   "espeak-ng-data/lang/sit/cmn-Latn-pinyin": {
+    "bytes": 161,
+    "sha256": "14c2fc097db280416b688c2bf97de2e5da532c279754020fde7bf6cd624cdd10"
+   },
+   "espeak-ng-data/lang/sit/hak": {
+    "bytes": 128,
+    "sha256": "c03c30b43e0b0abdfa689445baf9f442664a0373154a5d0ca75a33d30f46aeed"
+   },
+   "espeak-ng-data/lang/sit/my": {
+    "bytes": 56,
+    "sha256": "4b5ae2566cbf30aa59207020469e09832e66a7883818788f253996c534303dca"
+   },
+   "espeak-ng-data/lang/sit/yue": {
+    "bytes": 194,
+    "sha256": "83f3dac92af5b4aaecc119515698a6979524be236b28ea8f1024ec707d99ea5b"
+   },
+   "espeak-ng-data/lang/sit/yue-Latn-jyutping": {
+    "bytes": 213,
+    "sha256": "c56d45bb9a9cd97efb38edabe31c7dd3feb0518cc900aac6a891dcb6bd8eb428"
+   },
+   "espeak-ng-data/lang/tai/shn": {
+    "bytes": 92,
+    "sha256": "f16bf2de219d3ae9a6aec263ce9c684d9cd3e61258d04c7948db0757c67e2c96"
+   },
+   "espeak-ng-data/lang/tai/th": {
+    "bytes": 37,
+    "sha256": "6c8ac809868de659e06673f1fc2b56dbf4637ff9980da7a4726b846478b4cfe6"
+   },
+   "espeak-ng-data/lang/trk/az": {
+    "bytes": 45,
+    "sha256": "52b424332de4c443f3e9c5ce4de5aed6fbfd421269fc825756dfc6bcbd7e1ad8"
+   },
+   "espeak-ng-data/lang/trk/ba": {
+    "bytes": 25,
+    "sha256": "a0cc3a06293962093c66533f9c1cffbccf083a2eb666751f2778a02a5316d98c"
+   },
+   "espeak-ng-data/lang/trk/cv": {
+    "bytes": 40,
+    "sha256": "94baf6bacf581cc20337471c599f85ecbbe211f0b8476351ff19450c6541ea92"
+   },
+   "espeak-ng-data/lang/trk/kk": {
+    "bytes": 40,
+    "sha256": "2219f4d6de0fbb1dc9982157c6f3cc5f4c8abe5fcb605908a9d1054b9880cd51"
+   },
+   "espeak-ng-data/lang/trk/ky": {
+    "bytes": 43,
+    "sha256": "8239dfe8bdc6d4725880f5192b4eaf645f839e40cadfd145a4409c8387ac2d59"
+   },
+   "espeak-ng-data/lang/trk/nog": {
+    "bytes": 39,
+    "sha256": "e0e27fe61d406b6f4a4879fb8f81a14bc65997106666933991b818c7d79fabc1"
+   },
+   "espeak-ng-data/lang/trk/tk": {
+    "bytes": 25,
+    "sha256": "d78263398c135119909ad63a3ecb6ffe3aff08383212934dd03695222a9786d0"
+   },
+   "espeak-ng-data/lang/trk/tr": {
+    "bytes": 25,
+    "sha256": "490eb5a2f777a2f3396f3a824ed8021bd77a94be801214411461bde6689738c9"
+   },
+   "espeak-ng-data/lang/trk/tt": {
+    "bytes": 23,
+    "sha256": "8b9617a9b6c56f4a2fe2f59d9ce55426837196567962716f9330f70948f8f9b0"
+   },
+   "espeak-ng-data/lang/trk/ug": {
+    "bytes": 24,
+    "sha256": "65d0cdbc96efab4d9e3cd0095440752a31dc7f425edd3ba0a53c4dd33eac5d63"
+   },
+   "espeak-ng-data/lang/trk/uz": {
+    "bytes": 39,
+    "sha256": "04fd711dfda1e00d17dc8b1b250c24d70cc3c498b27e35d31065ac47441a6759"
+   },
+   "espeak-ng-data/lang/urj/et": {
+    "bytes": 237,
+    "sha256": "59c77747c4774e54a63ab74d2c6a95bc3c5b5b0a50d3781f187bd1fc3a613de5"
+   },
+   "espeak-ng-data/lang/urj/fi": {
+    "bytes": 237,
+    "sha256": "61f58ec3bba5b55a392aff7ecf8a84d024200aeaa404b5553fcfb47770936928"
+   },
+   "espeak-ng-data/lang/urj/hu": {
+    "bytes": 73,
+    "sha256": "c575421d2ae397065d35af0eb4f79dff4e85f3435ccf45da874f46b3fee1338b"
+   },
+   "espeak-ng-data/lang/urj/smj": {
+    "bytes": 45,
+    "sha256": "3d709dec77bb633af0d57b89668dbaaa72d9be8688118d6909f7d457bec12a50"
+   },
+   "espeak-ng-data/lang/zle/be": {
+    "bytes": 52,
+    "sha256": "5beb002d15a36bf3d0d764ed0d483c75a1df6909eaa3b10fe5f6546700c9bfec"
+   },
+   "espeak-ng-data/lang/zle/ru": {
+    "bytes": 57,
+    "sha256": "9f52d00a279aaeaa45a786b4fd3a98b34e95fedbf823f8cdb9fecc1339751d3a"
+   },
+   "espeak-ng-data/lang/zle/ru-LV": {
+    "bytes": 280,
+    "sha256": "980e379667ccb94abe33b9c9c660c08800e3f31e36fe4a939551398ab98457ae"
+   },
+   "espeak-ng-data/lang/zle/ru-cl": {
+    "bytes": 91,
+    "sha256": "200ea345b505ec9e7b8838490aeaf1822af41033429aeae4ea68159047f59f90"
+   },
+   "espeak-ng-data/lang/zle/uk": {
+    "bytes": 97,
+    "sha256": "df3d1a9f77bac0531e72f87be398d9eb1e903bd6f839d4f04ffec5abb4e34634"
+   },
+   "espeak-ng-data/lang/zls/bg": {
+    "bytes": 111,
+    "sha256": "9b91accccb0d53bb2a7bf21922846ba58c74bc082ba71ae32bf12cb0d092f853"
+   },
+   "espeak-ng-data/lang/zls/bs": {
+    "bytes": 230,
+    "sha256": "0820e7c78b68fbdaf86d83c782cdde1901b642d1cdbeae4181c6f5f5e21e5e89"
+   },
+   "espeak-ng-data/lang/zls/hr": {
+    "bytes": 262,
+    "sha256": "cef3ef0411c66f154e6c82f7decd95beffa8cbfbe953335658df9f125bdd6096"
+   },
+   "espeak-ng-data/lang/zls/mk": {
+    "bytes": 28,
+    "sha256": "6dbc2cfb8999141bd0782cd463d4880468161088190c6b4c9412f43552dc39e2"
+   },
+   "espeak-ng-data/lang/zls/sl": {
+    "bytes": 43,
+    "sha256": "e1c2bd1f75c0eeb86f64182472d5f597ce23e64ad7478c248c2f75b694655942"
+   },
+   "espeak-ng-data/lang/zls/sr": {
+    "bytes": 250,
+    "sha256": "0e076528d3566f6e59b807e16e274dee505e88a6d477da188ab8ec442eae44f4"
+   },
+   "espeak-ng-data/lang/zlw/cs": {
+    "bytes": 23,
+    "sha256": "1477cdba5ba3bce85db559accbbd8a24b86b3f6d9d9988bc587e89357c1c4431"
+   },
+   "espeak-ng-data/lang/zlw/pl": {
+    "bytes": 38,
+    "sha256": "83c586a2b724b24b9f98d21ade5022112c465ac446ca09930286980ceae1c781"
+   },
+   "espeak-ng-data/lang/zlw/sk": {
+    "bytes": 24,
+    "sha256": "f46ff673c7d58c1646096c174d58da34047d893d0d2993dbca260ce54abe77ef"
+   },
+   "espeak-ng-data/phondata": {
+    "bytes": 550424,
+    "sha256": "4e0288957874029a8c3c9f41a8f517ad4bf18127046decbdd4b9d1d6807ce3a3"
+   },
+   "espeak-ng-data/phondata-manifest": {
+    "bytes": 21821,
+    "sha256": "7b387af0702c7cf0b61f0bead68feded0bd8e1620729b0b252e76acbc30d3813"
+   },
+   "espeak-ng-data/phonindex": {
+    "bytes": 39074,
+    "sha256": "3ca7b8fa3b42624e4b0f152707e7a39245fce569aa99ea47c055d9e622fcf0c4"
+   },
+   "espeak-ng-data/phontab": {
+    "bytes": 55796,
+    "sha256": "886f3fa402cb0ba73d483aa8ad000af47a6b7cc06293c75a97913fba68a530f6"
+   },
+   "espeak-ng-data/voices/!v/Alex": {
+    "bytes": 128,
+    "sha256": "1cf9874567f4fa8109329f084e9ad9ed788fb2362298921d0a04a57b24f1141f"
+   },
+   "espeak-ng-data/voices/!v/Alicia": {
+    "bytes": 474,
+    "sha256": "6d3f60ec866706e9d4ab7da2a79eedb8c11b50f63620f87e58317f316ea3d58e"
+   },
+   "espeak-ng-data/voices/!v/Andrea": {
+    "bytes": 357,
+    "sha256": "6ca52734ec2cf7c419d2d3ad7c3449cd1a1776342c4d152ea12c5b1e72801e89"
+   },
+   "espeak-ng-data/voices/!v/Andy": {
+    "bytes": 320,
+    "sha256": "0e13ba1a940cd9df7e65358c36445c9740f3d75f1360c7f7c71ab9f74b45edca"
+   },
+   "espeak-ng-data/voices/!v/Annie": {
+    "bytes": 315,
+    "sha256": "40f0f829c5c6e7abf4a02a21f128a572756d6f6693014c26d09a5c29ede5ec33"
+   },
+   "espeak-ng-data/voices/!v/AnxiousAndy": {
+    "bytes": 361,
+    "sha256": "7dfe126f517b76cc78269618dbee2c30d324bea9460b400938756ec93995eaf8"
+   },
+   "espeak-ng-data/voices/!v/Demonic": {
+    "bytes": 3858,
+    "sha256": "241b0e78362bd3208bb586b65bdf52330e1e8322f8f226c4790c4abeb47cfb09"
+   },
+   "espeak-ng-data/voices/!v/Denis": {
+    "bytes": 305,
+    "sha256": "a09fe9f7a4e478d2ba1e139c2995633e2b99de9abdaaa82307954599b0e3d6fd"
+   },
+   "espeak-ng-data/voices/!v/Diogo": {
+    "bytes": 379,
+    "sha256": "a4a17c453d13242b48783c247816bff8d2cf7bc8931c3f8237887d88a2881b18"
+   },
+   "espeak-ng-data/voices/!v/Gene": {
+    "bytes": 281,
+    "sha256": "06258dae680cde2122a4939dbd4f23ed4ea145b7475068bf7dd4d466090afd2a"
+   },
+   "espeak-ng-data/voices/!v/Gene2": {
+    "bytes": 283,
+    "sha256": "bcdb3039296eea37398e4423dc9bb6849cda9c5c812b83702ebc49682c649f57"
+   },
+   "espeak-ng-data/voices/!v/Henrique": {
+    "bytes": 381,
+    "sha256": "5c6bf1cf5b6bc7c7d48f2a8368ae348c6ff64232c047f40f9d9a6e6824b4ce6a"
+   },
+   "espeak-ng-data/voices/!v/Hugo": {
+    "bytes": 378,
+    "sha256": "906acbef890dc4da67cb54b5b0ddc2cab7ee308a95d350c899f0b0cb6a83dd5f"
+   },
+   "espeak-ng-data/voices/!v/Jacky": {
+    "bytes": 267,
+    "sha256": "41884ed9b66160aeb5a0dc418370a59fe39ead0013d93e023e6d607ef01c1a6e"
+   },
+   "espeak-ng-data/voices/!v/Lee": {
+    "bytes": 338,
+    "sha256": "a1584887cddb40c10e04992fb770025b52e66b70504656094f80975f1d6bbf6b"
+   },
+   "espeak-ng-data/voices/!v/Marco": {
+    "bytes": 467,
+    "sha256": "04025677360c0270f094bbb6716b83c8284902f6da9b496bedbbf590963835fb"
+   },
+   "espeak-ng-data/voices/!v/Mario": {
+    "bytes": 270,
+    "sha256": "a94ac65d132030df496e8aa364d5cde5f2eafa4b6b3ae361a2901d512c6029d8"
+   },
+   "espeak-ng-data/voices/!v/Michael": {
+    "bytes": 270,
+    "sha256": "4409be23ef5fedf4c8bffbfaa8a802a342824d7e97f1d92938336a25f92f0ebe"
+   },
+   "espeak-ng-data/voices/!v/Mike": {
+    "bytes": 112,
+    "sha256": "8999b264606c0af23d346a877e10ca05aa757f7ea433e6cfcb3bef50a56ba2cf"
+   },
+   "espeak-ng-data/voices/!v/Mr serious": {
+    "bytes": 3193,
+    "sha256": "794abd78deb07ce9b03419d20f7744df4c0151d5abff7981217e9d0926a2f240"
+   },
+   "espeak-ng-data/voices/!v/Nguyen": {
+    "bytes": 280,
+    "sha256": "4f3d557d9c045080f56022a96e5b3659c4d1caa5fa1d702e12d3ef6bec2e3a45"
+   },
+   "espeak-ng-data/voices/!v/Reed": {
+    "bytes": 202,
+    "sha256": "727dbc3f6bff0be4dd7d0438f66d3bb82cff68ed148cf52cb58e73314aaec1e4"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax": {
+    "bytes": 233,
+    "sha256": "7ddc7a57711ccd7a736540f14271adadf1e2e0422941ecaa7cc43ab87f8e2017"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax2": {
+    "bytes": 435,
+    "sha256": "3de5e414d4b2ef082a7b974bb7ede94937e93b5b873d2b2f7928b19d30745180"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax3": {
+    "bytes": 435,
+    "sha256": "36d20550b68a8c229d34d956657b7d642929962f7e5d4fddd6396af9e5378b56"
+   },
+   "espeak-ng-data/voices/!v/Storm": {
+    "bytes": 420,
+    "sha256": "e817c7d1ce10de527ebc19c0835f580cb584c3ae7d36d30a4f414482602e7b89"
+   },
+   "espeak-ng-data/voices/!v/Tweaky": {
+    "bytes": 3189,
+    "sha256": "c34d1c1d8b7922ceb886b95ad6ab534ca048f9c47e19698ec2aae5cf0c32cdbc"
+   },
+   "espeak-ng-data/voices/!v/UniRobot": {
+    "bytes": 417,
+    "sha256": "23dba52c2d1cb332db6225304818d85488f110a668ddcdbfd7f0438afe37794b"
+   },
+   "espeak-ng-data/voices/!v/adam": {
+    "bytes": 75,
+    "sha256": "b21efbf56fd7d58470e7ce4759c6ef9f23949706b269f2d777832204658ee0dd"
+   },
+   "espeak-ng-data/voices/!v/anika": {
+    "bytes": 493,
+    "sha256": "228771ce84cad16a089e0b23efe2e69edf25f1ab7c0cb3a50d366ac70e82fbbd"
+   },
+   "espeak-ng-data/voices/!v/anikaRobot": {
+    "bytes": 512,
+    "sha256": "3ba724be6aab2fc1a084b25cdb16f469250eb9de4c6c0924a18788d0246fc32f"
+   },
+   "espeak-ng-data/voices/!v/announcer": {
+    "bytes": 300,
+    "sha256": "4af6a6748c720cbbaac1e3dcac17bb3bc7a4c553499ec7ee69e054db51a50de3"
+   },
+   "espeak-ng-data/voices/!v/antonio": {
+    "bytes": 381,
+    "sha256": "c90477080cd9aa9c384770c0ec18901d01e9851f1bc7d15526a2565a3b0c4da5"
+   },
+   "espeak-ng-data/voices/!v/aunty": {
+    "bytes": 358,
+    "sha256": "0aede4d1ca614f32c348f3d728eab58322ccd016e8531234fdc3dfcf00e32bf1"
+   },
+   "espeak-ng-data/voices/!v/belinda": {
+    "bytes": 340,
+    "sha256": "9bd791b7115820e25ada82b4911134d5116e8238b4fd4d214dfccf162576141c"
+   },
+   "espeak-ng-data/voices/!v/benjamin": {
+    "bytes": 201,
+    "sha256": "3fa10b0d865fc751fd9c8ed1dabac4bb9b011ea2b95064d4d25a8c719f7785d8"
+   },
+   "espeak-ng-data/voices/!v/boris": {
+    "bytes": 224,
+    "sha256": "f23d0a6ee2eeb7e3340506d61d422b691fb04f4e98977ea15c1e0ee5715846d5"
+   },
+   "espeak-ng-data/voices/!v/caleb": {
+    "bytes": 57,
+    "sha256": "bcde145ec713eae6d3451a6f25dbbdc0b6756fd44e9e092b7aef89f2cff25be8"
+   },
+   "espeak-ng-data/voices/!v/croak": {
+    "bytes": 93,
+    "sha256": "2906a2c6f7b7687db2f1c862164a9b80435d5afc3ba16d74619728bf8c3a8ca7"
+   },
+   "espeak-ng-data/voices/!v/david": {
+    "bytes": 112,
+    "sha256": "50b5cb5f61a50f5ff5299dd22e5d645446746dbc36909595f6ae47bac0bda9c3"
+   },
+   "espeak-ng-data/voices/!v/ed": {
+    "bytes": 287,
+    "sha256": "12ddb6355b40a2e39a3b6cef66a2bf4db15a25045769b330a9a3b344a608026d"
+   },
+   "espeak-ng-data/voices/!v/edward": {
+    "bytes": 151,
+    "sha256": "b7a12bcb2af280c40e4be4280b675001024619ed529262dbf3e819db53b5b310"
+   },
+   "espeak-ng-data/voices/!v/edward2": {
+    "bytes": 152,
+    "sha256": "59d166f7adfee4515a492993405e95432889050aaa47b6cd7eaeeb457fbca227"
+   },
+   "espeak-ng-data/voices/!v/f1": {
+    "bytes": 324,
+    "sha256": "7cdef453c6b0391d50a02b8f35392e6f41249cea65df1021affd68a64917b85f"
+   },
+   "espeak-ng-data/voices/!v/f2": {
+    "bytes": 357,
+    "sha256": "62b17f6c8f94add0310db032f5e463c13510c5ff83ef1f21e8894ccbf00b00e3"
+   },
+   "espeak-ng-data/voices/!v/f3": {
+    "bytes": 375,
+    "sha256": "d0342ee8ceebe3047831774634d234e90281ec73ce2aed8dd0bdd915ccf500fc"
+   },
+   "espeak-ng-data/voices/!v/f4": {
+    "bytes": 350,
+    "sha256": "ff9e2907a818920e3b976232c90eabaf270fff0de0b8a479af9a3633e9b7921f"
+   },
+   "espeak-ng-data/voices/!v/f5": {
+    "bytes": 432,
+    "sha256": "6c76406d94540d59dee16de11520c37124a1f6dfc236981e483877075f0271b3"
+   },
+   "espeak-ng-data/voices/!v/fast": {
+    "bytes": 149,
+    "sha256": "fa2f9c2918f351499037f6bffb25294d9b781b2785d9772a8ae3293c0c0037fe"
+   },
+   "espeak-ng-data/voices/!v/grandma": {
+    "bytes": 263,
+    "sha256": "e033d57ba9b098971fdb995c13830f9c709206add081c586daaec323ff69a392"
+   },
+   "espeak-ng-data/voices/!v/grandpa": {
+    "bytes": 256,
+    "sha256": "f25627887b95e8bccac5e6ce99cb97c6e34290ff0bf919febe64a9987138796d"
+   },
+   "espeak-ng-data/voices/!v/gustave": {
+    "bytes": 253,
+    "sha256": "5fa89cf8625cd460b9309748eca019ab5b325a04dccbd29f1a9b2a00caa2e848"
+   },
+   "espeak-ng-data/voices/!v/ian": {
+    "bytes": 3168,
+    "sha256": "c0722c7954d3e6582e3f5b3f584140675ab060ac3c6cac5dd11a74592db5550a"
+   },
+   "espeak-ng-data/voices/!v/iven": {
+    "bytes": 261,
+    "sha256": "10ab9de8365ff7bf5a20621d08f1a2019d4bf5521f3c6f65447c9256057406c8"
+   },
+   "espeak-ng-data/voices/!v/iven2": {
+    "bytes": 279,
+    "sha256": "f94830e5abe118dc4c0909630d66637ba2a7c94957279c31fd78e313374054cd"
+   },
+   "espeak-ng-data/voices/!v/iven3": {
+    "bytes": 262,
+    "sha256": "27ccf2d2f7bb8f1ff28c705c39cf6ff575eb2458c39a518ed33741ad9c1af252"
+   },
+   "espeak-ng-data/voices/!v/iven4": {
+    "bytes": 261,
+    "sha256": "11b3d46c01d4307eedcb60bd8dbcc73a40f3eb86c289176d6fd5bb418223b92f"
+   },
+   "espeak-ng-data/voices/!v/john": {
+    "bytes": 3186,
+    "sha256": "bfbcc1cec33ef0581fdeb4955fbcd0d824a5d4be5493d731e4a2ef7f8f3ba670"
+   },
+   "espeak-ng-data/voices/!v/kaukovalta": {
+    "bytes": 361,
+    "sha256": "b9f6016145835c3999bcd5872b8a53442729bd903591781ea3340746b3b4956b"
+   },
+   "espeak-ng-data/voices/!v/klatt": {
+    "bytes": 38,
+    "sha256": "9abb6d05d0ca354831c570e14323dd4e821459b53166d96395875a48bacdbde2"
+   },
+   "espeak-ng-data/voices/!v/klatt2": {
+    "bytes": 38,
+    "sha256": "afab662a55953532ff8d6f9c615b824ecec87f7aef6790a58c4ccbc4505a742a"
+   },
+   "espeak-ng-data/voices/!v/klatt3": {
+    "bytes": 39,
+    "sha256": "f1c0cd147bd656f6c4830b3341c9694483438c43aea15c982dcc1945dbb334b9"
+   },
+   "espeak-ng-data/voices/!v/klatt4": {
+    "bytes": 39,
+    "sha256": "3459c15aa8fa7d7218ac34388dfc0833c850ffc923013949308c2f643f3daad2"
+   },
+   "espeak-ng-data/voices/!v/klatt5": {
+    "bytes": 39,
+    "sha256": "44397d8282454a2974078d25509caa470bceb093e484e727843a5147b4193e60"
+   },
+   "espeak-ng-data/voices/!v/klatt6": {
+    "bytes": 39,
+    "sha256": "7d3930cd97ef7a0732f2e19f53f84e480f2d441d263390647b92bb0b4c645d05"
+   },
+   "espeak-ng-data/voices/!v/linda": {
+    "bytes": 350,
+    "sha256": "df06b4c29f5953034e7815ea7062e356917266f8fab576f76c036045525c8e28"
+   },
+   "espeak-ng-data/voices/!v/m1": {
+    "bytes": 335,
+    "sha256": "7f2de023bdfe18651d2d0453d2e7ff5e8ade9f094912a79247336ddc90fd7783"
+   },
+   "espeak-ng-data/voices/!v/m2": {
+    "bytes": 264,
+    "sha256": "6eb925eb6691621a6de66c87596c6ed879c80a04215a9a8437dffc28fcfa14dd"
+   },
+   "espeak-ng-data/voices/!v/m3": {
+    "bytes": 300,
+    "sha256": "7a4ac872387439814ddd65f5e1ff73017122975911df6b5dc62c5709e6fdb611"
+   },
+   "espeak-ng-data/voices/!v/m4": {
+    "bytes": 290,
+    "sha256": "6bef82cea3538da1246b7a2c203206e90155cbb4af86faa8ef03366c3119ceee"
+   },
+   "espeak-ng-data/voices/!v/m5": {
+    "bytes": 262,
+    "sha256": "08590ef7ce37630a6875d9cbe200dc473a9054b4184287808a4fd1c8e27dd02a"
+   },
+   "espeak-ng-data/voices/!v/m6": {
+    "bytes": 188,
+    "sha256": "fc0e01af458a96d43f55878010d3abcbbda85e846922b25361a78d27c3a9ca00"
+   },
+   "espeak-ng-data/voices/!v/m7": {
+    "bytes": 254,
+    "sha256": "bdfc54a3558ca98f9ca082479c5211034a824d8721db91804f9d77867db6fab3"
+   },
+   "espeak-ng-data/voices/!v/m8": {
+    "bytes": 284,
+    "sha256": "060130540e2fae5f8acfb19bcd4ef3dc5dc8f8d2134c502bb57af277fd4cc491"
+   },
+   "espeak-ng-data/voices/!v/marcelo": {
+    "bytes": 251,
+    "sha256": "3238a933a17c40c61cdd385c0e742bf54c42c008f4110d4b0353a6ae72a5d1a0"
+   },
+   "espeak-ng-data/voices/!v/max": {
+    "bytes": 225,
+    "sha256": "c88f70a60a19e76a6774dfbd7664be639b9aa8aa587c680834c305ffa434aaaf"
+   },
+   "espeak-ng-data/voices/!v/michel": {
+    "bytes": 404,
+    "sha256": "c0068ad9cb792dfb78aedbdff9c3cec68e5083736bae0c33bf19088186101087"
+   },
+   "espeak-ng-data/voices/!v/miguel": {
+    "bytes": 382,
+    "sha256": "9c8c2bbe9fba6d1f06eb63ee67d98d7ebb8846b2bf13847a9b359c90ba9fa8fe"
+   },
+   "espeak-ng-data/voices/!v/mike2": {
+    "bytes": 188,
+    "sha256": "274ebc5df252b3258e8996f1276137b2cf9d6e5006e1145a5172997284f1dba0"
+   },
+   "espeak-ng-data/voices/!v/norbert": {
+    "bytes": 3189,
+    "sha256": "35b9923e15caf36280542270282bd2392c6d86ef5db9a8be7be92ce2241a46cb"
+   },
+   "espeak-ng-data/voices/!v/pablo": {
+    "bytes": 3142,
+    "sha256": "053a85c8a6d7e7a0f6432a3158fe73fa9accf06202e5d69c273d4e5bae8bafc8"
+   },
+   "espeak-ng-data/voices/!v/paul": {
+    "bytes": 284,
+    "sha256": "75fb8098bea28859513de6ce033092307382d6f20455e71b051193dfc0793d5e"
+   },
+   "espeak-ng-data/voices/!v/pedro": {
+    "bytes": 352,
+    "sha256": "7429792ba833fa2446bec6db790068f5862b9ed099392002cd0e724ec6ab2a66"
+   },
+   "espeak-ng-data/voices/!v/quincy": {
+    "bytes": 354,
+    "sha256": "e9945bee7b4f3240221866f497bf2511a886ed7702d8389688a03c2ea120caf0"
+   },
+   "espeak-ng-data/voices/!v/rob": {
+    "bytes": 265,
+    "sha256": "fbfffcdb0afb2e3b70f886c02282feae22509d77fe6e7103daf907f7a356595d"
+   },
+   "espeak-ng-data/voices/!v/robert": {
+    "bytes": 274,
+    "sha256": "72604f85afe5bb52a5ce7e3427b196e1e3e426a14a64e2d93b6617e248a46417"
+   },
+   "espeak-ng-data/voices/!v/robosoft": {
+    "bytes": 451,
+    "sha256": "ce2820edd349f3fbc734bfe94095518f10ecbefdb304560109f37106f9f4d2fa"
+   },
+   "espeak-ng-data/voices/!v/robosoft2": {
+    "bytes": 454,
+    "sha256": "249a44f4069b323640e6b532ff6a9bc30dca35f5f9a5f666b647937cbc58c685"
+   },
+   "espeak-ng-data/voices/!v/robosoft3": {
+    "bytes": 455,
+    "sha256": "f8543efe18019c735ebad99d1cab4e06e0efd565ac269a895415dfebf342c383"
+   },
+   "espeak-ng-data/voices/!v/robosoft4": {
+    "bytes": 447,
+    "sha256": "d5f728e0d0a9d27f604f34e835e059590fd01411fd467c91328b573c7597bb2d"
+   },
+   "espeak-ng-data/voices/!v/robosoft5": {
+    "bytes": 445,
+    "sha256": "39da0efe1768e14eefe05a7019fab416795bbffb222fce23ad7f963991447f7b"
+   },
+   "espeak-ng-data/voices/!v/robosoft6": {
+    "bytes": 287,
+    "sha256": "46426971d76c34266580133fad2c26ab829395a71c1713e6205d9d46b0871672"
+   },
+   "espeak-ng-data/voices/!v/robosoft7": {
+    "bytes": 410,
+    "sha256": "e19c1045259d9cfb078c229d5d1372f7c5af971d0e2536a41b89c40ca3e23ede"
+   },
+   "espeak-ng-data/voices/!v/robosoft8": {
+    "bytes": 243,
+    "sha256": "389230461647836c1b66c51939c0a493e3fbc81e2b7afc01c6f88b8f9da21e2b"
+   },
+   "espeak-ng-data/voices/!v/sandro": {
+    "bytes": 530,
+    "sha256": "1b8c36a3ce35a27cbbabf4679df0264cd37f4c79b66aa1f4c310eb31b9c80490"
+   },
+   "espeak-ng-data/voices/!v/shelby": {
+    "bytes": 280,
+    "sha256": "5e96565045bcdd5b42e7ad0eab2bbd670c67cf5c9e3f2ac6b50b30580fb92be4"
+   },
+   "espeak-ng-data/voices/!v/steph": {
+    "bytes": 364,
+    "sha256": "78186aeddce4c449348f368046b2665375b1a492e948d739249b0c964f082861"
+   },
+   "espeak-ng-data/voices/!v/steph2": {
+    "bytes": 367,
+    "sha256": "ca88414b48553fed1fd409389548a94ea90cf282d6340e3cb968c8538a2ac2ec"
+   },
+   "espeak-ng-data/voices/!v/steph3": {
+    "bytes": 377,
+    "sha256": "a7d796211b6969ba92213f89de54b053890306af774424ee38fb02ace45e852d"
+   },
+   "espeak-ng-data/voices/!v/travis": {
+    "bytes": 383,
+    "sha256": "7d5a34be05778ee850d97b0491a62db7683c058d660ff2afc71c08c87360f30d"
+   },
+   "espeak-ng-data/voices/!v/victor": {
+    "bytes": 253,
+    "sha256": "a880a8083ac5eaadf94f71c63b51f34c1426d4bfe0a26f6761ddec5c6e9a5c76"
+   },
+   "espeak-ng-data/voices/!v/whisper": {
+    "bytes": 186,
+    "sha256": "1e3534c843768898cea47a3f83b2fd91720c0775b438ea5c0134676940a66e96"
+   },
+   "espeak-ng-data/voices/!v/whisperf": {
+    "bytes": 392,
+    "sha256": "7fea42b10114f1bfd2004181e6b0eb626997cca987893e23d24b5c616aac89d7"
+   },
+   "espeak-ng-data/voices/!v/zac": {
+    "bytes": 275,
+    "sha256": "edaf508b2cfbfd6088a163dcc78d5f6a26850a7d39a5a0e5128b09526f56b6db"
+   },
+   "tokens.txt": {
+    "bytes": 921,
+    "sha256": "87c8ef66eae5473ed0cc0366b3964c736ca6c5f676c979522ea31234e47430b9"
+   }
+  }
+ },
+ "piper-mx-claude": {
+  "repo": "csukuangfj/vits-piper-es_MX-claude-high",
+  "revision": "802b53b82c60d3de4f8b965314ac99bbec2499b0",
+  "licence": "Apache-2.0 voice",
+  "files": {
+   "MODEL_CARD": {
+    "bytes": 247,
+    "sha256": "f03da57c1e945f6d709b01e7699d26018e145570139de52ac7569aaa8962a174"
+   },
+   "es_MX-claude-high.onnx": {
+    "bytes": 63122441,
+    "sha256": "f5eceb904655a60141037d957f21e6257efa93b8c8b7b818c0c57396217bcb1c"
+   },
+   "es_MX-claude-high.onnx.json": {
+    "bytes": 4963,
+    "sha256": "1afc81f703c0e4cb3b4d7c0dca096b8b54a98806807f0170cf5eb5557723c12d"
+   },
+   "espeak-ng-data/en_dict": {
+    "bytes": 166944,
+    "sha256": "71bd330ba8a2e3e8076e631508208ef49449d6147c17b7bd2b4b1e1468292e35"
+   },
+   "espeak-ng-data/es_dict": {
+    "bytes": 49252,
+    "sha256": "3fa93e251eab80838a2d6207ee58c9c847270a65fe3fae98850e0185b5a2186c"
+   },
+   "espeak-ng-data/intonations": {
+    "bytes": 2040,
+    "sha256": "3f8af65fd3eda9759a10f021d61361c120871f463515229c925995c7f90918cc"
+   },
+   "espeak-ng-data/lang/aav/vi": {
+    "bytes": 111,
+    "sha256": "3199c980f9e23a88a2aa693cd631bf4fcb0f3408c4272bc01b7ac0ff8e79d778"
+   },
+   "espeak-ng-data/lang/aav/vi-VN-x-central": {
+    "bytes": 143,
+    "sha256": "b351f13c6ed0da37561df25f45579872ff9863920ad66b94e27327a2c611755b"
+   },
+   "espeak-ng-data/lang/aav/vi-VN-x-south": {
+    "bytes": 142,
+    "sha256": "c0a0a2c894cd57b0bbacf9ef4efb8d89bfaf9feb164830e1539f599e7cc4e021"
+   },
+   "espeak-ng-data/lang/art/eo": {
+    "bytes": 41,
+    "sha256": "0254b93c8af79d9666a7667ca8b33b21a5453012da4ea0acd79660a9695f89d4"
+   },
+   "espeak-ng-data/lang/art/ia": {
+    "bytes": 29,
+    "sha256": "8fb11718030f8b29146f773ca462b838a6c660f166933eb6f1498c361f2e958b"
+   },
+   "espeak-ng-data/lang/art/io": {
+    "bytes": 50,
+    "sha256": "8e8391c7f40b7f9d2307faff8018a40dd2b448df4bd581a2950ee8393a00cebf"
+   },
+   "espeak-ng-data/lang/art/jbo": {
+    "bytes": 69,
+    "sha256": "d9529de82dccbd95f83c1de401f4ea661609bde644546e9ef421241b7043c00e"
+   },
+   "espeak-ng-data/lang/art/lfn": {
+    "bytes": 135,
+    "sha256": "394874fd9022e37cdc307c3386e81f1c0c133a8e9c5fdff74888b519f2c6d648"
+   },
+   "espeak-ng-data/lang/art/piqd": {
+    "bytes": 56,
+    "sha256": "d1a559b714cd8dd0ea9e46c4574e06c4f451957fb17bf39b945a89b9586f8b97"
+   },
+   "espeak-ng-data/lang/art/py": {
+    "bytes": 140,
+    "sha256": "59e54b95e8571417f43db37a7fd7e351af4e22a8c250cfb66af394f8ed6c4e9c"
+   },
+   "espeak-ng-data/lang/art/qdb": {
+    "bytes": 57,
+    "sha256": "52b83fc4f294580ebabd71df641ab5beec6b308758a3458b497124737589a7d8"
+   },
+   "espeak-ng-data/lang/art/qya": {
+    "bytes": 173,
+    "sha256": "78ae3f4d70208a9f69e2c26a6a3b5db28d7e6a58740fae937f51dd7fc9faeb1b"
+   },
+   "espeak-ng-data/lang/art/sjn": {
+    "bytes": 175,
+    "sha256": "61d85974b6841dfbfcc8cb92ad0742696cb87a6a85d5a28fe99895e46ef9de6f"
+   },
+   "espeak-ng-data/lang/azc/nci": {
+    "bytes": 114,
+    "sha256": "7bf70cb18e969398f74428b91c694a4483eaebd6733ecc437eb8714bbf7fff76"
+   },
+   "espeak-ng-data/lang/bat/lt": {
+    "bytes": 28,
+    "sha256": "7691c7ca1e79fc9728c70a0d22830eb113a0124bf96807e2a1ace3c6bf0c2f89"
+   },
+   "espeak-ng-data/lang/bat/ltg": {
+    "bytes": 312,
+    "sha256": "be716cbbdcb5fe319eed88abd4a44c3329a06e1dc468c8363d3f43cca2683a11"
+   },
+   "espeak-ng-data/lang/bat/lv": {
+    "bytes": 229,
+    "sha256": "f08a801dacccace62f5b90166428e90e088818d92dd5f9333ebbe834b0f21c16"
+   },
+   "espeak-ng-data/lang/bnt/sw": {
+    "bytes": 41,
+    "sha256": "271dd28b3ec41adeea53f1146249ba6cab61572963ab2743041114d95784e368"
+   },
+   "espeak-ng-data/lang/bnt/tn": {
+    "bytes": 42,
+    "sha256": "2243a1fc208dfdc37e154e837c0e782afc325d4acfbacc22718b7f05583ace92"
+   },
+   "espeak-ng-data/lang/ccs/ka": {
+    "bytes": 124,
+    "sha256": "68788b99dba7b82cdf8fc9dd05134bd72cf21f0b4c07b13b67b6f036e6294cba"
+   },
+   "espeak-ng-data/lang/cel/cy": {
+    "bytes": 37,
+    "sha256": "67bc33b4a66041e6343dfb98e1950d1089eecb68731f346fcc4f47cd07e79970"
+   },
+   "espeak-ng-data/lang/cel/ga": {
+    "bytes": 66,
+    "sha256": "29c2cc5736ceb2bd9ef745694d4abf7ed363a33569dfbe745811d4703b7b6cce"
+   },
+   "espeak-ng-data/lang/cel/gd": {
+    "bytes": 51,
+    "sha256": "7da0ba464579c367089109826ec15c2584a17417cca4a2c66dae0318d33e3128"
+   },
+   "espeak-ng-data/lang/cus/om": {
+    "bytes": 39,
+    "sha256": "b7c563f1effd83c08f3d229fb5a13d074513b85165ce4359a674ef30ca71786b"
+   },
+   "espeak-ng-data/lang/dra/kn": {
+    "bytes": 55,
+    "sha256": "c988a5226fa27ee6768b45566ce999ced9a4b68f8e79232b323d5903f4bb2258"
+   },
+   "espeak-ng-data/lang/dra/ml": {
+    "bytes": 57,
+    "sha256": "aa7e1f1f239ba55a8a79ed1f3544e9a51b94efe53925de60d4ff737273660b5c"
+   },
+   "espeak-ng-data/lang/dra/ta": {
+    "bytes": 51,
+    "sha256": "5bc213eb163bbf069cbfe4f2e9f7e7db71a719d8c0a96e95401d94c992960ed7"
+   },
+   "espeak-ng-data/lang/dra/te": {
+    "bytes": 70,
+    "sha256": "176ca4a81feb2181393edff3e2d5c0253cb52239392c4b809c61501d60c69811"
+   },
+   "espeak-ng-data/lang/esx/kl": {
+    "bytes": 30,
+    "sha256": "d08cf6ff60b99e6c2ceda549bcbb1a57580915d6a4d50c7f0f5d75289d9fb45a"
+   },
+   "espeak-ng-data/lang/eu": {
+    "bytes": 54,
+    "sha256": "a16e4e4d9b910a6e25a2a55913c812badc4fc3cbece0b8d49a64af112782d5a5"
+   },
+   "espeak-ng-data/lang/gmq/da": {
+    "bytes": 43,
+    "sha256": "e8dd5e0d30ff0694a7ee839faa8ed35c015eb927a737aba1f120c00005692eaf"
+   },
+   "espeak-ng-data/lang/gmq/is": {
+    "bytes": 27,
+    "sha256": "16c077e6222acfc7702046fa3579bb5d6b57ece98646229e13be2233f9fdcbd7"
+   },
+   "espeak-ng-data/lang/gmq/nb": {
+    "bytes": 87,
+    "sha256": "d47966621312fb95570539f446982f6deb98fd46d9b71fec4a0005a6bace8f46"
+   },
+   "espeak-ng-data/lang/gmq/sv": {
+    "bytes": 25,
+    "sha256": "02727d3b25fc82409bd2cd1ebb444fdb2d5d3f3de7f76b95fc9ed9164c3e59c3"
+   },
+   "espeak-ng-data/lang/gmw/af": {
+    "bytes": 123,
+    "sha256": "fb8ccc05f5eae1754b5aa7e92cb919defdd0810b70eec19f7c77cf836e51db09"
+   },
+   "espeak-ng-data/lang/gmw/de": {
+    "bytes": 42,
+    "sha256": "f3cca92f94b70f8c25a29ee0a4c9ce4c7f1022241532e0647fa2b7f698bf104e"
+   },
+   "espeak-ng-data/lang/gmw/en": {
+    "bytes": 140,
+    "sha256": "4605d5330801de3641c6e366d15f129ea1f5ffbce8722642aba01ace07ab9c83"
+   },
+   "espeak-ng-data/lang/gmw/en-029": {
+    "bytes": 335,
+    "sha256": "faeb8cb201056775f733acbd908c66555fe57bf01cb063920f178f389cbf85d3"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-scotland": {
+    "bytes": 295,
+    "sha256": "1ce4282c1f4385dbaf0035e799b2ab1ee9e9a3ab4829100594a3047727b52353"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-gbclan": {
+    "bytes": 238,
+    "sha256": "2040e176f1f7f27bdce81c32d7e2b1662449d54d264afd3c0ed871b8e42b6e46"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-gbcwmd": {
+    "bytes": 188,
+    "sha256": "927a5ab891c65b30b4426b151d1623a01024f6b773a38497ba1c90cd77a95747"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-rp": {
+    "bytes": 249,
+    "sha256": "d0625af7f58561b1b8cf96fd7f93eee6553bcb3eadb9020ae0757bf96e5115e5"
+   },
+   "espeak-ng-data/lang/gmw/en-US": {
+    "bytes": 257,
+    "sha256": "41534c2a22df5dd4f1052ff9e1a33a3ea7bff5a26b5c02bdad5ba8ddb7524704"
+   },
+   "espeak-ng-data/lang/gmw/en-US-nyc": {
+    "bytes": 271,
+    "sha256": "e8ee9168376d1f7d9e7dcda7c4644c36c529a8bea816e6380895364db46ea2e3"
+   },
+   "espeak-ng-data/lang/gmw/lb": {
+    "bytes": 31,
+    "sha256": "071beb0e769afeba32177796fc0f1386bdc89a3234bed2bf720e76cbf73f5b99"
+   },
+   "espeak-ng-data/lang/gmw/nl": {
+    "bytes": 23,
+    "sha256": "56ae04fae28ae9371ed6db28193189e4ee962ba8236f0bcdeef6a06ea4dee374"
+   },
+   "espeak-ng-data/lang/grk/el": {
+    "bytes": 23,
+    "sha256": "0b529c998af07c72bf516b5750709464f6258c56c6916b8b8f0c843be9836fca"
+   },
+   "espeak-ng-data/lang/grk/grc": {
+    "bytes": 99,
+    "sha256": "319f950b1ad7b1f37efaa390540bf957bddac16d0557a6c3adaff27e0c64e12e"
+   },
+   "espeak-ng-data/lang/inc/as": {
+    "bytes": 42,
+    "sha256": "3f58f5628f792b00a5ae6e8fe3bf8696f64af2838e5723799ddbab6027a0b378"
+   },
+   "espeak-ng-data/lang/inc/bn": {
+    "bytes": 25,
+    "sha256": "bc3ce23384b9d0bb3bac06a09d90f690fae32a492dcbb030f0e56ba67b5d656c"
+   },
+   "espeak-ng-data/lang/inc/bpy": {
+    "bytes": 39,
+    "sha256": "e528d1189b995b94966cef4cc182469cc54f7da8efc5860375c4ecf186ce6146"
+   },
+   "espeak-ng-data/lang/inc/gu": {
+    "bytes": 42,
+    "sha256": "f938a755d270745188c2cf2aacba06642a96bb73ba2a0325384121b9d5ec5407"
+   },
+   "espeak-ng-data/lang/inc/hi": {
+    "bytes": 23,
+    "sha256": "3c1c3f916f57f2d6d6cbf7923c0f39a36ac2140e2a69ddffce917d7b8bf3ccab"
+   },
+   "espeak-ng-data/lang/inc/kok": {
+    "bytes": 26,
+    "sha256": "810ee23fbbe9c186a036bc12f4e5c0de674a132e2e099c9b3dece2a1c9cdb28a"
+   },
+   "espeak-ng-data/lang/inc/mr": {
+    "bytes": 41,
+    "sha256": "29063ff3a5257d0d3d7c215dfd4c14deed39e1d48f15894202e6712459720efd"
+   },
+   "espeak-ng-data/lang/inc/ne": {
+    "bytes": 37,
+    "sha256": "d53fda082ec174ef33ed3c3468fc973c43b4ef71aca8c1a28cb344668f4838dc"
+   },
+   "espeak-ng-data/lang/inc/or": {
+    "bytes": 39,
+    "sha256": "9b52ede7d19659f884854de3dff12597a96f4d6ec7cb4146d2f8dad1453c742f"
+   },
+   "espeak-ng-data/lang/inc/pa": {
+    "bytes": 25,
+    "sha256": "eed3cf477f81d13559dbb367256f9532b20dad1432c15b206c777217b8f570ca"
+   },
+   "espeak-ng-data/lang/inc/sd": {
+    "bytes": 66,
+    "sha256": "65bfe0e37799029d42a370eb627cca5aa4108b967fba6c8141878d693c903619"
+   },
+   "espeak-ng-data/lang/inc/si": {
+    "bytes": 55,
+    "sha256": "8f0993b35ba5b075c38ae76640971256e560abfbd721b608d16a48588932596d"
+   },
+   "espeak-ng-data/lang/inc/ur": {
+    "bytes": 94,
+    "sha256": "5b7af7474fac265c7bd7d269111994a09610f954690698f55a8613f3fa973318"
+   },
+   "espeak-ng-data/lang/ine/hy": {
+    "bytes": 61,
+    "sha256": "b6ad6129079c49ca915c3005ecb74a02bf5d69cbbc8ec3f8e0f6b949cb3a768f"
+   },
+   "espeak-ng-data/lang/ine/hyw": {
+    "bytes": 365,
+    "sha256": "26f8a863c74b3d19c9c42fcf16ae5151c12ac52ef8fab36cae1e5f0d4ad30e6a"
+   },
+   "espeak-ng-data/lang/ine/sq": {
+    "bytes": 103,
+    "sha256": "865fde9017b5af82acb844e5f9793998fed422a208ad8aaf9dedacad3bf27af1"
+   },
+   "espeak-ng-data/lang/ira/fa": {
+    "bytes": 90,
+    "sha256": "0dc7e93be4d1fbdf7ff52de2fe8bcdc23304e6d86e012b4ab8276d626b5d980c"
+   },
+   "espeak-ng-data/lang/ira/fa-Latn": {
+    "bytes": 269,
+    "sha256": "a04cf8efed8db1ac33b306f1f8c6f42733dace87c9fc9f34a2d227b3bb291e28"
+   },
+   "espeak-ng-data/lang/ira/ku": {
+    "bytes": 40,
+    "sha256": "57db3a210d73412a49e961dbed9b27077f5c7b967a19a0eb9f9363ea4b16cea5"
+   },
+   "espeak-ng-data/lang/iro/chr": {
+    "bytes": 569,
+    "sha256": "f0e2fb8549306c07f571d3e77c89b1d3e9022d448d58e5d424441e01ccce88be"
+   },
+   "espeak-ng-data/lang/itc/la": {
+    "bytes": 297,
+    "sha256": "b70d13a264352eba2d22a5d0ef21730849509d18f7277320b008a56decc6efc2"
+   },
+   "espeak-ng-data/lang/jpx/ja": {
+    "bytes": 52,
+    "sha256": "6fd980445bc52e0f593062929f5b62831448abaae2a92739beba49df27a79743"
+   },
+   "espeak-ng-data/lang/ko": {
+    "bytes": 51,
+    "sha256": "c2dfbf88d9aa2ac9bf2f30e92e260120e4f2c21123a02265014ae98d59d5774e"
+   },
+   "espeak-ng-data/lang/map/haw": {
+    "bytes": 42,
+    "sha256": "b19f22efb6714354d8d1360f449e05f0f84d50d6fa3c98fcfd619ea1b4ba8996"
+   },
+   "espeak-ng-data/lang/miz/mto": {
+    "bytes": 183,
+    "sha256": "e33aba5e8159730f62004b22518d627c796f7d039431e5d9217b498f10341976"
+   },
+   "espeak-ng-data/lang/myn/quc": {
+    "bytes": 210,
+    "sha256": "76a75b77c672c432b56b84d517310d6aa75c4b3f9de580e290199804366174ea"
+   },
+   "espeak-ng-data/lang/poz/id": {
+    "bytes": 134,
+    "sha256": "ce1fcddab3e756a7cdba3dd009ad24cd57e1fde29ce395698355da24e32a6075"
+   },
+   "espeak-ng-data/lang/poz/mi": {
+    "bytes": 367,
+    "sha256": "2146cf3868c79b853bb5e41ddbf611d51b4b0a14087199f16194313562b98987"
+   },
+   "espeak-ng-data/lang/poz/ms": {
+    "bytes": 430,
+    "sha256": "8a965182ee0c5a41357197c05cf047d21b96744775a57a344d831a961e30351b"
+   },
+   "espeak-ng-data/lang/qu": {
+    "bytes": 88,
+    "sha256": "3069e443ecf3421bcb3b35b864e1a89fa9465af072f86eedd46a415990aba6e6"
+   },
+   "espeak-ng-data/lang/roa/an": {
+    "bytes": 27,
+    "sha256": "ff8aa97c55286cc90531cad5df3cd36165abba11502a84d53b0fcd923f965f23"
+   },
+   "espeak-ng-data/lang/roa/ca": {
+    "bytes": 25,
+    "sha256": "787df034320467236292bb46f1f8781a2998a185f117d350c018b6cfcf360854"
+   },
+   "espeak-ng-data/lang/roa/es": {
+    "bytes": 63,
+    "sha256": "966aa015ea5646d79f0ca4807cf5da7339aabd3782b55cfa5eb0d8c3fc8fc588"
+   },
+   "espeak-ng-data/lang/roa/es-419": {
+    "bytes": 167,
+    "sha256": "ff0f84457ac40e3bcf61d6de58028312be74e0e6cbc3b742f31b3ce729c2aa0c"
+   },
+   "espeak-ng-data/lang/roa/fr": {
+    "bytes": 79,
+    "sha256": "95f44834b48c075dad13eace54d2c98ff79b81aa0074dd67eebaf66c2909eef8"
+   },
+   "espeak-ng-data/lang/roa/fr-BE": {
+    "bytes": 84,
+    "sha256": "72496a316e47b997f893500b8953dc01a10b86a2d4238e13c1260f50b47d792a"
+   },
+   "espeak-ng-data/lang/roa/fr-CH": {
+    "bytes": 86,
+    "sha256": "b449b0fd99d9cd93261fe1c6b816448b99b4a10420bee3f301e669568ad0de55"
+   },
+   "espeak-ng-data/lang/roa/ht": {
+    "bytes": 140,
+    "sha256": "389bdf3e984a2f93b7060baad82452dac65b83bf4482d3884525a176ae0e0524"
+   },
+   "espeak-ng-data/lang/roa/it": {
+    "bytes": 109,
+    "sha256": "0d9069eb9a96db1c55c131b2bb7d1f5255c68fbddc2199ffd3295b52519a3256"
+   },
+   "espeak-ng-data/lang/roa/pap": {
+    "bytes": 62,
+    "sha256": "41a5b5e91482a5498a66711c05873a634bbd418786b0ba037032df846344cfc1"
+   },
+   "espeak-ng-data/lang/roa/pt": {
+    "bytes": 95,
+    "sha256": "a44060072f790e41912c57b7d52f7b6438c4383e0dabdb052f6fdb7aacc23493"
+   },
+   "espeak-ng-data/lang/roa/pt-BR": {
+    "bytes": 109,
+    "sha256": "84dd4e34c970fadbe32211eadecfdfaab52432479c0911e43300da88a33398ba"
+   },
+   "espeak-ng-data/lang/roa/ro": {
+    "bytes": 26,
+    "sha256": "b12af10ffc3f89cb87767ca701c6fea0def8a712de63426a9c3d0bf2432467f8"
+   },
+   "espeak-ng-data/lang/sai/gn": {
+    "bytes": 47,
+    "sha256": "ff82d2d163d3e06adb580254d89012e689b2615c46579883562838ab401fb5d5"
+   },
+   "espeak-ng-data/lang/sem/am": {
+    "bytes": 41,
+    "sha256": "5970b16bf865528ee96a78c08498244bc8f54218fc2add499716b0e0c09969fb"
+   },
+   "espeak-ng-data/lang/sem/ar": {
+    "bytes": 50,
+    "sha256": "43f418f8140e5a7bd7096963da20ccba9247f6be1fcdb08cb53dd7967dd72eee"
+   },
+   "espeak-ng-data/lang/sem/he": {
+    "bytes": 40,
+    "sha256": "de9195e743b91fb7fbef7493bd5ddccad14c380a58d5aeb7c1d11d3419ef3b86"
+   },
+   "espeak-ng-data/lang/sem/mt": {
+    "bytes": 41,
+    "sha256": "d23f38fae3253b6fb42e3336760ab482e676893692455465448bc9fbc0ac3e83"
+   },
+   "espeak-ng-data/lang/sit/cmn": {
+    "bytes": 686,
+    "sha256": "a130a38e3b622735c2401cb37f6719f46995e84a133729185cef9a543ec0b072"
+   },
+   "espeak-ng-data/lang/sit/cmn-Latn-pinyin": {
+    "bytes": 161,
+    "sha256": "14c2fc097db280416b688c2bf97de2e5da532c279754020fde7bf6cd624cdd10"
+   },
+   "espeak-ng-data/lang/sit/hak": {
+    "bytes": 128,
+    "sha256": "c03c30b43e0b0abdfa689445baf9f442664a0373154a5d0ca75a33d30f46aeed"
+   },
+   "espeak-ng-data/lang/sit/my": {
+    "bytes": 56,
+    "sha256": "4b5ae2566cbf30aa59207020469e09832e66a7883818788f253996c534303dca"
+   },
+   "espeak-ng-data/lang/sit/yue": {
+    "bytes": 194,
+    "sha256": "83f3dac92af5b4aaecc119515698a6979524be236b28ea8f1024ec707d99ea5b"
+   },
+   "espeak-ng-data/lang/sit/yue-Latn-jyutping": {
+    "bytes": 213,
+    "sha256": "c56d45bb9a9cd97efb38edabe31c7dd3feb0518cc900aac6a891dcb6bd8eb428"
+   },
+   "espeak-ng-data/lang/tai/shn": {
+    "bytes": 92,
+    "sha256": "f16bf2de219d3ae9a6aec263ce9c684d9cd3e61258d04c7948db0757c67e2c96"
+   },
+   "espeak-ng-data/lang/tai/th": {
+    "bytes": 37,
+    "sha256": "6c8ac809868de659e06673f1fc2b56dbf4637ff9980da7a4726b846478b4cfe6"
+   },
+   "espeak-ng-data/lang/trk/az": {
+    "bytes": 45,
+    "sha256": "52b424332de4c443f3e9c5ce4de5aed6fbfd421269fc825756dfc6bcbd7e1ad8"
+   },
+   "espeak-ng-data/lang/trk/ba": {
+    "bytes": 25,
+    "sha256": "a0cc3a06293962093c66533f9c1cffbccf083a2eb666751f2778a02a5316d98c"
+   },
+   "espeak-ng-data/lang/trk/cv": {
+    "bytes": 40,
+    "sha256": "94baf6bacf581cc20337471c599f85ecbbe211f0b8476351ff19450c6541ea92"
+   },
+   "espeak-ng-data/lang/trk/kk": {
+    "bytes": 40,
+    "sha256": "2219f4d6de0fbb1dc9982157c6f3cc5f4c8abe5fcb605908a9d1054b9880cd51"
+   },
+   "espeak-ng-data/lang/trk/ky": {
+    "bytes": 43,
+    "sha256": "8239dfe8bdc6d4725880f5192b4eaf645f839e40cadfd145a4409c8387ac2d59"
+   },
+   "espeak-ng-data/lang/trk/nog": {
+    "bytes": 39,
+    "sha256": "e0e27fe61d406b6f4a4879fb8f81a14bc65997106666933991b818c7d79fabc1"
+   },
+   "espeak-ng-data/lang/trk/tk": {
+    "bytes": 25,
+    "sha256": "d78263398c135119909ad63a3ecb6ffe3aff08383212934dd03695222a9786d0"
+   },
+   "espeak-ng-data/lang/trk/tr": {
+    "bytes": 25,
+    "sha256": "490eb5a2f777a2f3396f3a824ed8021bd77a94be801214411461bde6689738c9"
+   },
+   "espeak-ng-data/lang/trk/tt": {
+    "bytes": 23,
+    "sha256": "8b9617a9b6c56f4a2fe2f59d9ce55426837196567962716f9330f70948f8f9b0"
+   },
+   "espeak-ng-data/lang/trk/ug": {
+    "bytes": 24,
+    "sha256": "65d0cdbc96efab4d9e3cd0095440752a31dc7f425edd3ba0a53c4dd33eac5d63"
+   },
+   "espeak-ng-data/lang/trk/uz": {
+    "bytes": 39,
+    "sha256": "04fd711dfda1e00d17dc8b1b250c24d70cc3c498b27e35d31065ac47441a6759"
+   },
+   "espeak-ng-data/lang/urj/et": {
+    "bytes": 237,
+    "sha256": "59c77747c4774e54a63ab74d2c6a95bc3c5b5b0a50d3781f187bd1fc3a613de5"
+   },
+   "espeak-ng-data/lang/urj/fi": {
+    "bytes": 237,
+    "sha256": "61f58ec3bba5b55a392aff7ecf8a84d024200aeaa404b5553fcfb47770936928"
+   },
+   "espeak-ng-data/lang/urj/hu": {
+    "bytes": 73,
+    "sha256": "c575421d2ae397065d35af0eb4f79dff4e85f3435ccf45da874f46b3fee1338b"
+   },
+   "espeak-ng-data/lang/urj/smj": {
+    "bytes": 45,
+    "sha256": "3d709dec77bb633af0d57b89668dbaaa72d9be8688118d6909f7d457bec12a50"
+   },
+   "espeak-ng-data/lang/zle/be": {
+    "bytes": 52,
+    "sha256": "5beb002d15a36bf3d0d764ed0d483c75a1df6909eaa3b10fe5f6546700c9bfec"
+   },
+   "espeak-ng-data/lang/zle/ru": {
+    "bytes": 57,
+    "sha256": "9f52d00a279aaeaa45a786b4fd3a98b34e95fedbf823f8cdb9fecc1339751d3a"
+   },
+   "espeak-ng-data/lang/zle/ru-LV": {
+    "bytes": 280,
+    "sha256": "980e379667ccb94abe33b9c9c660c08800e3f31e36fe4a939551398ab98457ae"
+   },
+   "espeak-ng-data/lang/zle/ru-cl": {
+    "bytes": 91,
+    "sha256": "200ea345b505ec9e7b8838490aeaf1822af41033429aeae4ea68159047f59f90"
+   },
+   "espeak-ng-data/lang/zle/uk": {
+    "bytes": 97,
+    "sha256": "df3d1a9f77bac0531e72f87be398d9eb1e903bd6f839d4f04ffec5abb4e34634"
+   },
+   "espeak-ng-data/lang/zls/bg": {
+    "bytes": 111,
+    "sha256": "9b91accccb0d53bb2a7bf21922846ba58c74bc082ba71ae32bf12cb0d092f853"
+   },
+   "espeak-ng-data/lang/zls/bs": {
+    "bytes": 230,
+    "sha256": "0820e7c78b68fbdaf86d83c782cdde1901b642d1cdbeae4181c6f5f5e21e5e89"
+   },
+   "espeak-ng-data/lang/zls/hr": {
+    "bytes": 262,
+    "sha256": "cef3ef0411c66f154e6c82f7decd95beffa8cbfbe953335658df9f125bdd6096"
+   },
+   "espeak-ng-data/lang/zls/mk": {
+    "bytes": 28,
+    "sha256": "6dbc2cfb8999141bd0782cd463d4880468161088190c6b4c9412f43552dc39e2"
+   },
+   "espeak-ng-data/lang/zls/sl": {
+    "bytes": 43,
+    "sha256": "e1c2bd1f75c0eeb86f64182472d5f597ce23e64ad7478c248c2f75b694655942"
+   },
+   "espeak-ng-data/lang/zls/sr": {
+    "bytes": 250,
+    "sha256": "0e076528d3566f6e59b807e16e274dee505e88a6d477da188ab8ec442eae44f4"
+   },
+   "espeak-ng-data/lang/zlw/cs": {
+    "bytes": 23,
+    "sha256": "1477cdba5ba3bce85db559accbbd8a24b86b3f6d9d9988bc587e89357c1c4431"
+   },
+   "espeak-ng-data/lang/zlw/pl": {
+    "bytes": 38,
+    "sha256": "83c586a2b724b24b9f98d21ade5022112c465ac446ca09930286980ceae1c781"
+   },
+   "espeak-ng-data/lang/zlw/sk": {
+    "bytes": 24,
+    "sha256": "f46ff673c7d58c1646096c174d58da34047d893d0d2993dbca260ce54abe77ef"
+   },
+   "espeak-ng-data/phondata": {
+    "bytes": 550424,
+    "sha256": "4e0288957874029a8c3c9f41a8f517ad4bf18127046decbdd4b9d1d6807ce3a3"
+   },
+   "espeak-ng-data/phondata-manifest": {
+    "bytes": 21821,
+    "sha256": "7b387af0702c7cf0b61f0bead68feded0bd8e1620729b0b252e76acbc30d3813"
+   },
+   "espeak-ng-data/phonindex": {
+    "bytes": 39074,
+    "sha256": "3ca7b8fa3b42624e4b0f152707e7a39245fce569aa99ea47c055d9e622fcf0c4"
+   },
+   "espeak-ng-data/phontab": {
+    "bytes": 55796,
+    "sha256": "886f3fa402cb0ba73d483aa8ad000af47a6b7cc06293c75a97913fba68a530f6"
+   },
+   "espeak-ng-data/voices/!v/Alex": {
+    "bytes": 128,
+    "sha256": "1cf9874567f4fa8109329f084e9ad9ed788fb2362298921d0a04a57b24f1141f"
+   },
+   "espeak-ng-data/voices/!v/Alicia": {
+    "bytes": 474,
+    "sha256": "6d3f60ec866706e9d4ab7da2a79eedb8c11b50f63620f87e58317f316ea3d58e"
+   },
+   "espeak-ng-data/voices/!v/Andrea": {
+    "bytes": 357,
+    "sha256": "6ca52734ec2cf7c419d2d3ad7c3449cd1a1776342c4d152ea12c5b1e72801e89"
+   },
+   "espeak-ng-data/voices/!v/Andy": {
+    "bytes": 320,
+    "sha256": "0e13ba1a940cd9df7e65358c36445c9740f3d75f1360c7f7c71ab9f74b45edca"
+   },
+   "espeak-ng-data/voices/!v/Annie": {
+    "bytes": 315,
+    "sha256": "40f0f829c5c6e7abf4a02a21f128a572756d6f6693014c26d09a5c29ede5ec33"
+   },
+   "espeak-ng-data/voices/!v/AnxiousAndy": {
+    "bytes": 361,
+    "sha256": "7dfe126f517b76cc78269618dbee2c30d324bea9460b400938756ec93995eaf8"
+   },
+   "espeak-ng-data/voices/!v/Demonic": {
+    "bytes": 3858,
+    "sha256": "241b0e78362bd3208bb586b65bdf52330e1e8322f8f226c4790c4abeb47cfb09"
+   },
+   "espeak-ng-data/voices/!v/Denis": {
+    "bytes": 305,
+    "sha256": "a09fe9f7a4e478d2ba1e139c2995633e2b99de9abdaaa82307954599b0e3d6fd"
+   },
+   "espeak-ng-data/voices/!v/Diogo": {
+    "bytes": 379,
+    "sha256": "a4a17c453d13242b48783c247816bff8d2cf7bc8931c3f8237887d88a2881b18"
+   },
+   "espeak-ng-data/voices/!v/Gene": {
+    "bytes": 281,
+    "sha256": "06258dae680cde2122a4939dbd4f23ed4ea145b7475068bf7dd4d466090afd2a"
+   },
+   "espeak-ng-data/voices/!v/Gene2": {
+    "bytes": 283,
+    "sha256": "bcdb3039296eea37398e4423dc9bb6849cda9c5c812b83702ebc49682c649f57"
+   },
+   "espeak-ng-data/voices/!v/Henrique": {
+    "bytes": 381,
+    "sha256": "5c6bf1cf5b6bc7c7d48f2a8368ae348c6ff64232c047f40f9d9a6e6824b4ce6a"
+   },
+   "espeak-ng-data/voices/!v/Hugo": {
+    "bytes": 378,
+    "sha256": "906acbef890dc4da67cb54b5b0ddc2cab7ee308a95d350c899f0b0cb6a83dd5f"
+   },
+   "espeak-ng-data/voices/!v/Jacky": {
+    "bytes": 267,
+    "sha256": "41884ed9b66160aeb5a0dc418370a59fe39ead0013d93e023e6d607ef01c1a6e"
+   },
+   "espeak-ng-data/voices/!v/Lee": {
+    "bytes": 338,
+    "sha256": "a1584887cddb40c10e04992fb770025b52e66b70504656094f80975f1d6bbf6b"
+   },
+   "espeak-ng-data/voices/!v/Marco": {
+    "bytes": 467,
+    "sha256": "04025677360c0270f094bbb6716b83c8284902f6da9b496bedbbf590963835fb"
+   },
+   "espeak-ng-data/voices/!v/Mario": {
+    "bytes": 270,
+    "sha256": "a94ac65d132030df496e8aa364d5cde5f2eafa4b6b3ae361a2901d512c6029d8"
+   },
+   "espeak-ng-data/voices/!v/Michael": {
+    "bytes": 270,
+    "sha256": "4409be23ef5fedf4c8bffbfaa8a802a342824d7e97f1d92938336a25f92f0ebe"
+   },
+   "espeak-ng-data/voices/!v/Mike": {
+    "bytes": 112,
+    "sha256": "8999b264606c0af23d346a877e10ca05aa757f7ea433e6cfcb3bef50a56ba2cf"
+   },
+   "espeak-ng-data/voices/!v/Mr serious": {
+    "bytes": 3193,
+    "sha256": "794abd78deb07ce9b03419d20f7744df4c0151d5abff7981217e9d0926a2f240"
+   },
+   "espeak-ng-data/voices/!v/Nguyen": {
+    "bytes": 280,
+    "sha256": "4f3d557d9c045080f56022a96e5b3659c4d1caa5fa1d702e12d3ef6bec2e3a45"
+   },
+   "espeak-ng-data/voices/!v/Reed": {
+    "bytes": 202,
+    "sha256": "727dbc3f6bff0be4dd7d0438f66d3bb82cff68ed148cf52cb58e73314aaec1e4"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax": {
+    "bytes": 233,
+    "sha256": "7ddc7a57711ccd7a736540f14271adadf1e2e0422941ecaa7cc43ab87f8e2017"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax2": {
+    "bytes": 435,
+    "sha256": "3de5e414d4b2ef082a7b974bb7ede94937e93b5b873d2b2f7928b19d30745180"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax3": {
+    "bytes": 435,
+    "sha256": "36d20550b68a8c229d34d956657b7d642929962f7e5d4fddd6396af9e5378b56"
+   },
+   "espeak-ng-data/voices/!v/Storm": {
+    "bytes": 420,
+    "sha256": "e817c7d1ce10de527ebc19c0835f580cb584c3ae7d36d30a4f414482602e7b89"
+   },
+   "espeak-ng-data/voices/!v/Tweaky": {
+    "bytes": 3189,
+    "sha256": "c34d1c1d8b7922ceb886b95ad6ab534ca048f9c47e19698ec2aae5cf0c32cdbc"
+   },
+   "espeak-ng-data/voices/!v/UniRobot": {
+    "bytes": 417,
+    "sha256": "23dba52c2d1cb332db6225304818d85488f110a668ddcdbfd7f0438afe37794b"
+   },
+   "espeak-ng-data/voices/!v/adam": {
+    "bytes": 75,
+    "sha256": "b21efbf56fd7d58470e7ce4759c6ef9f23949706b269f2d777832204658ee0dd"
+   },
+   "espeak-ng-data/voices/!v/anika": {
+    "bytes": 493,
+    "sha256": "228771ce84cad16a089e0b23efe2e69edf25f1ab7c0cb3a50d366ac70e82fbbd"
+   },
+   "espeak-ng-data/voices/!v/anikaRobot": {
+    "bytes": 512,
+    "sha256": "3ba724be6aab2fc1a084b25cdb16f469250eb9de4c6c0924a18788d0246fc32f"
+   },
+   "espeak-ng-data/voices/!v/announcer": {
+    "bytes": 300,
+    "sha256": "4af6a6748c720cbbaac1e3dcac17bb3bc7a4c553499ec7ee69e054db51a50de3"
+   },
+   "espeak-ng-data/voices/!v/antonio": {
+    "bytes": 381,
+    "sha256": "c90477080cd9aa9c384770c0ec18901d01e9851f1bc7d15526a2565a3b0c4da5"
+   },
+   "espeak-ng-data/voices/!v/aunty": {
+    "bytes": 358,
+    "sha256": "0aede4d1ca614f32c348f3d728eab58322ccd016e8531234fdc3dfcf00e32bf1"
+   },
+   "espeak-ng-data/voices/!v/belinda": {
+    "bytes": 340,
+    "sha256": "9bd791b7115820e25ada82b4911134d5116e8238b4fd4d214dfccf162576141c"
+   },
+   "espeak-ng-data/voices/!v/benjamin": {
+    "bytes": 201,
+    "sha256": "3fa10b0d865fc751fd9c8ed1dabac4bb9b011ea2b95064d4d25a8c719f7785d8"
+   },
+   "espeak-ng-data/voices/!v/boris": {
+    "bytes": 224,
+    "sha256": "f23d0a6ee2eeb7e3340506d61d422b691fb04f4e98977ea15c1e0ee5715846d5"
+   },
+   "espeak-ng-data/voices/!v/caleb": {
+    "bytes": 57,
+    "sha256": "bcde145ec713eae6d3451a6f25dbbdc0b6756fd44e9e092b7aef89f2cff25be8"
+   },
+   "espeak-ng-data/voices/!v/croak": {
+    "bytes": 93,
+    "sha256": "2906a2c6f7b7687db2f1c862164a9b80435d5afc3ba16d74619728bf8c3a8ca7"
+   },
+   "espeak-ng-data/voices/!v/david": {
+    "bytes": 112,
+    "sha256": "50b5cb5f61a50f5ff5299dd22e5d645446746dbc36909595f6ae47bac0bda9c3"
+   },
+   "espeak-ng-data/voices/!v/ed": {
+    "bytes": 287,
+    "sha256": "12ddb6355b40a2e39a3b6cef66a2bf4db15a25045769b330a9a3b344a608026d"
+   },
+   "espeak-ng-data/voices/!v/edward": {
+    "bytes": 151,
+    "sha256": "b7a12bcb2af280c40e4be4280b675001024619ed529262dbf3e819db53b5b310"
+   },
+   "espeak-ng-data/voices/!v/edward2": {
+    "bytes": 152,
+    "sha256": "59d166f7adfee4515a492993405e95432889050aaa47b6cd7eaeeb457fbca227"
+   },
+   "espeak-ng-data/voices/!v/f1": {
+    "bytes": 324,
+    "sha256": "7cdef453c6b0391d50a02b8f35392e6f41249cea65df1021affd68a64917b85f"
+   },
+   "espeak-ng-data/voices/!v/f2": {
+    "bytes": 357,
+    "sha256": "62b17f6c8f94add0310db032f5e463c13510c5ff83ef1f21e8894ccbf00b00e3"
+   },
+   "espeak-ng-data/voices/!v/f3": {
+    "bytes": 375,
+    "sha256": "d0342ee8ceebe3047831774634d234e90281ec73ce2aed8dd0bdd915ccf500fc"
+   },
+   "espeak-ng-data/voices/!v/f4": {
+    "bytes": 350,
+    "sha256": "ff9e2907a818920e3b976232c90eabaf270fff0de0b8a479af9a3633e9b7921f"
+   },
+   "espeak-ng-data/voices/!v/f5": {
+    "bytes": 432,
+    "sha256": "6c76406d94540d59dee16de11520c37124a1f6dfc236981e483877075f0271b3"
+   },
+   "espeak-ng-data/voices/!v/fast": {
+    "bytes": 149,
+    "sha256": "fa2f9c2918f351499037f6bffb25294d9b781b2785d9772a8ae3293c0c0037fe"
+   },
+   "espeak-ng-data/voices/!v/grandma": {
+    "bytes": 263,
+    "sha256": "e033d57ba9b098971fdb995c13830f9c709206add081c586daaec323ff69a392"
+   },
+   "espeak-ng-data/voices/!v/grandpa": {
+    "bytes": 256,
+    "sha256": "f25627887b95e8bccac5e6ce99cb97c6e34290ff0bf919febe64a9987138796d"
+   },
+   "espeak-ng-data/voices/!v/gustave": {
+    "bytes": 253,
+    "sha256": "5fa89cf8625cd460b9309748eca019ab5b325a04dccbd29f1a9b2a00caa2e848"
+   },
+   "espeak-ng-data/voices/!v/ian": {
+    "bytes": 3168,
+    "sha256": "c0722c7954d3e6582e3f5b3f584140675ab060ac3c6cac5dd11a74592db5550a"
+   },
+   "espeak-ng-data/voices/!v/iven": {
+    "bytes": 261,
+    "sha256": "10ab9de8365ff7bf5a20621d08f1a2019d4bf5521f3c6f65447c9256057406c8"
+   },
+   "espeak-ng-data/voices/!v/iven2": {
+    "bytes": 279,
+    "sha256": "f94830e5abe118dc4c0909630d66637ba2a7c94957279c31fd78e313374054cd"
+   },
+   "espeak-ng-data/voices/!v/iven3": {
+    "bytes": 262,
+    "sha256": "27ccf2d2f7bb8f1ff28c705c39cf6ff575eb2458c39a518ed33741ad9c1af252"
+   },
+   "espeak-ng-data/voices/!v/iven4": {
+    "bytes": 261,
+    "sha256": "11b3d46c01d4307eedcb60bd8dbcc73a40f3eb86c289176d6fd5bb418223b92f"
+   },
+   "espeak-ng-data/voices/!v/john": {
+    "bytes": 3186,
+    "sha256": "bfbcc1cec33ef0581fdeb4955fbcd0d824a5d4be5493d731e4a2ef7f8f3ba670"
+   },
+   "espeak-ng-data/voices/!v/kaukovalta": {
+    "bytes": 361,
+    "sha256": "b9f6016145835c3999bcd5872b8a53442729bd903591781ea3340746b3b4956b"
+   },
+   "espeak-ng-data/voices/!v/klatt": {
+    "bytes": 38,
+    "sha256": "9abb6d05d0ca354831c570e14323dd4e821459b53166d96395875a48bacdbde2"
+   },
+   "espeak-ng-data/voices/!v/klatt2": {
+    "bytes": 38,
+    "sha256": "afab662a55953532ff8d6f9c615b824ecec87f7aef6790a58c4ccbc4505a742a"
+   },
+   "espeak-ng-data/voices/!v/klatt3": {
+    "bytes": 39,
+    "sha256": "f1c0cd147bd656f6c4830b3341c9694483438c43aea15c982dcc1945dbb334b9"
+   },
+   "espeak-ng-data/voices/!v/klatt4": {
+    "bytes": 39,
+    "sha256": "3459c15aa8fa7d7218ac34388dfc0833c850ffc923013949308c2f643f3daad2"
+   },
+   "espeak-ng-data/voices/!v/klatt5": {
+    "bytes": 39,
+    "sha256": "44397d8282454a2974078d25509caa470bceb093e484e727843a5147b4193e60"
+   },
+   "espeak-ng-data/voices/!v/klatt6": {
+    "bytes": 39,
+    "sha256": "7d3930cd97ef7a0732f2e19f53f84e480f2d441d263390647b92bb0b4c645d05"
+   },
+   "espeak-ng-data/voices/!v/linda": {
+    "bytes": 350,
+    "sha256": "df06b4c29f5953034e7815ea7062e356917266f8fab576f76c036045525c8e28"
+   },
+   "espeak-ng-data/voices/!v/m1": {
+    "bytes": 335,
+    "sha256": "7f2de023bdfe18651d2d0453d2e7ff5e8ade9f094912a79247336ddc90fd7783"
+   },
+   "espeak-ng-data/voices/!v/m2": {
+    "bytes": 264,
+    "sha256": "6eb925eb6691621a6de66c87596c6ed879c80a04215a9a8437dffc28fcfa14dd"
+   },
+   "espeak-ng-data/voices/!v/m3": {
+    "bytes": 300,
+    "sha256": "7a4ac872387439814ddd65f5e1ff73017122975911df6b5dc62c5709e6fdb611"
+   },
+   "espeak-ng-data/voices/!v/m4": {
+    "bytes": 290,
+    "sha256": "6bef82cea3538da1246b7a2c203206e90155cbb4af86faa8ef03366c3119ceee"
+   },
+   "espeak-ng-data/voices/!v/m5": {
+    "bytes": 262,
+    "sha256": "08590ef7ce37630a6875d9cbe200dc473a9054b4184287808a4fd1c8e27dd02a"
+   },
+   "espeak-ng-data/voices/!v/m6": {
+    "bytes": 188,
+    "sha256": "fc0e01af458a96d43f55878010d3abcbbda85e846922b25361a78d27c3a9ca00"
+   },
+   "espeak-ng-data/voices/!v/m7": {
+    "bytes": 254,
+    "sha256": "bdfc54a3558ca98f9ca082479c5211034a824d8721db91804f9d77867db6fab3"
+   },
+   "espeak-ng-data/voices/!v/m8": {
+    "bytes": 284,
+    "sha256": "060130540e2fae5f8acfb19bcd4ef3dc5dc8f8d2134c502bb57af277fd4cc491"
+   },
+   "espeak-ng-data/voices/!v/marcelo": {
+    "bytes": 251,
+    "sha256": "3238a933a17c40c61cdd385c0e742bf54c42c008f4110d4b0353a6ae72a5d1a0"
+   },
+   "espeak-ng-data/voices/!v/max": {
+    "bytes": 225,
+    "sha256": "c88f70a60a19e76a6774dfbd7664be639b9aa8aa587c680834c305ffa434aaaf"
+   },
+   "espeak-ng-data/voices/!v/michel": {
+    "bytes": 404,
+    "sha256": "c0068ad9cb792dfb78aedbdff9c3cec68e5083736bae0c33bf19088186101087"
+   },
+   "espeak-ng-data/voices/!v/miguel": {
+    "bytes": 382,
+    "sha256": "9c8c2bbe9fba6d1f06eb63ee67d98d7ebb8846b2bf13847a9b359c90ba9fa8fe"
+   },
+   "espeak-ng-data/voices/!v/mike2": {
+    "bytes": 188,
+    "sha256": "274ebc5df252b3258e8996f1276137b2cf9d6e5006e1145a5172997284f1dba0"
+   },
+   "espeak-ng-data/voices/!v/norbert": {
+    "bytes": 3189,
+    "sha256": "35b9923e15caf36280542270282bd2392c6d86ef5db9a8be7be92ce2241a46cb"
+   },
+   "espeak-ng-data/voices/!v/pablo": {
+    "bytes": 3142,
+    "sha256": "053a85c8a6d7e7a0f6432a3158fe73fa9accf06202e5d69c273d4e5bae8bafc8"
+   },
+   "espeak-ng-data/voices/!v/paul": {
+    "bytes": 284,
+    "sha256": "75fb8098bea28859513de6ce033092307382d6f20455e71b051193dfc0793d5e"
+   },
+   "espeak-ng-data/voices/!v/pedro": {
+    "bytes": 352,
+    "sha256": "7429792ba833fa2446bec6db790068f5862b9ed099392002cd0e724ec6ab2a66"
+   },
+   "espeak-ng-data/voices/!v/quincy": {
+    "bytes": 354,
+    "sha256": "e9945bee7b4f3240221866f497bf2511a886ed7702d8389688a03c2ea120caf0"
+   },
+   "espeak-ng-data/voices/!v/rob": {
+    "bytes": 265,
+    "sha256": "fbfffcdb0afb2e3b70f886c02282feae22509d77fe6e7103daf907f7a356595d"
+   },
+   "espeak-ng-data/voices/!v/robert": {
+    "bytes": 274,
+    "sha256": "72604f85afe5bb52a5ce7e3427b196e1e3e426a14a64e2d93b6617e248a46417"
+   },
+   "espeak-ng-data/voices/!v/robosoft": {
+    "bytes": 451,
+    "sha256": "ce2820edd349f3fbc734bfe94095518f10ecbefdb304560109f37106f9f4d2fa"
+   },
+   "espeak-ng-data/voices/!v/robosoft2": {
+    "bytes": 454,
+    "sha256": "249a44f4069b323640e6b532ff6a9bc30dca35f5f9a5f666b647937cbc58c685"
+   },
+   "espeak-ng-data/voices/!v/robosoft3": {
+    "bytes": 455,
+    "sha256": "f8543efe18019c735ebad99d1cab4e06e0efd565ac269a895415dfebf342c383"
+   },
+   "espeak-ng-data/voices/!v/robosoft4": {
+    "bytes": 447,
+    "sha256": "d5f728e0d0a9d27f604f34e835e059590fd01411fd467c91328b573c7597bb2d"
+   },
+   "espeak-ng-data/voices/!v/robosoft5": {
+    "bytes": 445,
+    "sha256": "39da0efe1768e14eefe05a7019fab416795bbffb222fce23ad7f963991447f7b"
+   },
+   "espeak-ng-data/voices/!v/robosoft6": {
+    "bytes": 287,
+    "sha256": "46426971d76c34266580133fad2c26ab829395a71c1713e6205d9d46b0871672"
+   },
+   "espeak-ng-data/voices/!v/robosoft7": {
+    "bytes": 410,
+    "sha256": "e19c1045259d9cfb078c229d5d1372f7c5af971d0e2536a41b89c40ca3e23ede"
+   },
+   "espeak-ng-data/voices/!v/robosoft8": {
+    "bytes": 243,
+    "sha256": "389230461647836c1b66c51939c0a493e3fbc81e2b7afc01c6f88b8f9da21e2b"
+   },
+   "espeak-ng-data/voices/!v/sandro": {
+    "bytes": 530,
+    "sha256": "1b8c36a3ce35a27cbbabf4679df0264cd37f4c79b66aa1f4c310eb31b9c80490"
+   },
+   "espeak-ng-data/voices/!v/shelby": {
+    "bytes": 280,
+    "sha256": "5e96565045bcdd5b42e7ad0eab2bbd670c67cf5c9e3f2ac6b50b30580fb92be4"
+   },
+   "espeak-ng-data/voices/!v/steph": {
+    "bytes": 364,
+    "sha256": "78186aeddce4c449348f368046b2665375b1a492e948d739249b0c964f082861"
+   },
+   "espeak-ng-data/voices/!v/steph2": {
+    "bytes": 367,
+    "sha256": "ca88414b48553fed1fd409389548a94ea90cf282d6340e3cb968c8538a2ac2ec"
+   },
+   "espeak-ng-data/voices/!v/steph3": {
+    "bytes": 377,
+    "sha256": "a7d796211b6969ba92213f89de54b053890306af774424ee38fb02ace45e852d"
+   },
+   "espeak-ng-data/voices/!v/travis": {
+    "bytes": 383,
+    "sha256": "7d5a34be05778ee850d97b0491a62db7683c058d660ff2afc71c08c87360f30d"
+   },
+   "espeak-ng-data/voices/!v/victor": {
+    "bytes": 253,
+    "sha256": "a880a8083ac5eaadf94f71c63b51f34c1426d4bfe0a26f6761ddec5c6e9a5c76"
+   },
+   "espeak-ng-data/voices/!v/whisper": {
+    "bytes": 186,
+    "sha256": "1e3534c843768898cea47a3f83b2fd91720c0775b438ea5c0134676940a66e96"
+   },
+   "espeak-ng-data/voices/!v/whisperf": {
+    "bytes": 392,
+    "sha256": "7fea42b10114f1bfd2004181e6b0eb626997cca987893e23d24b5c616aac89d7"
+   },
+   "espeak-ng-data/voices/!v/zac": {
+    "bytes": 275,
+    "sha256": "edaf508b2cfbfd6088a163dcc78d5f6a26850a7d39a5a0e5128b09526f56b6db"
+   },
+   "tokens.txt": {
+    "bytes": 940,
+    "sha256": "ef3a7e4a8d1af0c9d4dc45aaae1a6242ebe24a7ed6f3d025a49eb29682784c6d"
+   }
+  }
+ },
+ "piper-daniela": {
+  "repo": "csukuangfj/vits-piper-es_AR-daniela-high",
+  "revision": "b95fc6d7ff65e5da79796531cb4e760931b89888",
+  "licence": "CC-BY-SA-4.0 voice",
+  "files": {
+   "MODEL_CARD": {
+    "bytes": 353,
+    "sha256": "e43e3cb376f4460ad039b534be588eaa8be76f7266ea89ba52403233d9f918ab"
+   },
+   "es_AR-daniela-high.onnx": {
+    "bytes": 113851893,
+    "sha256": "a9606e518795605fedc1d424154ddde1550eeee9df97786cb3efba3dabe971e7"
+   },
+   "es_AR-daniela-high.onnx.json": {
+    "bytes": 7248,
+    "sha256": "aedbf69647e1d754c62ecf8e0366ca5f16af3e768e3c6b5329af6eb6bde3852b"
+   },
+   "espeak-ng-data/en_dict": {
+    "bytes": 166944,
+    "sha256": "71bd330ba8a2e3e8076e631508208ef49449d6147c17b7bd2b4b1e1468292e35"
+   },
+   "espeak-ng-data/es_dict": {
+    "bytes": 49252,
+    "sha256": "3fa93e251eab80838a2d6207ee58c9c847270a65fe3fae98850e0185b5a2186c"
+   },
+   "espeak-ng-data/intonations": {
+    "bytes": 2040,
+    "sha256": "3f8af65fd3eda9759a10f021d61361c120871f463515229c925995c7f90918cc"
+   },
+   "espeak-ng-data/lang/aav/vi": {
+    "bytes": 111,
+    "sha256": "3199c980f9e23a88a2aa693cd631bf4fcb0f3408c4272bc01b7ac0ff8e79d778"
+   },
+   "espeak-ng-data/lang/aav/vi-VN-x-central": {
+    "bytes": 143,
+    "sha256": "b351f13c6ed0da37561df25f45579872ff9863920ad66b94e27327a2c611755b"
+   },
+   "espeak-ng-data/lang/aav/vi-VN-x-south": {
+    "bytes": 142,
+    "sha256": "c0a0a2c894cd57b0bbacf9ef4efb8d89bfaf9feb164830e1539f599e7cc4e021"
+   },
+   "espeak-ng-data/lang/art/eo": {
+    "bytes": 41,
+    "sha256": "0254b93c8af79d9666a7667ca8b33b21a5453012da4ea0acd79660a9695f89d4"
+   },
+   "espeak-ng-data/lang/art/ia": {
+    "bytes": 29,
+    "sha256": "8fb11718030f8b29146f773ca462b838a6c660f166933eb6f1498c361f2e958b"
+   },
+   "espeak-ng-data/lang/art/io": {
+    "bytes": 50,
+    "sha256": "8e8391c7f40b7f9d2307faff8018a40dd2b448df4bd581a2950ee8393a00cebf"
+   },
+   "espeak-ng-data/lang/art/jbo": {
+    "bytes": 69,
+    "sha256": "d9529de82dccbd95f83c1de401f4ea661609bde644546e9ef421241b7043c00e"
+   },
+   "espeak-ng-data/lang/art/lfn": {
+    "bytes": 135,
+    "sha256": "394874fd9022e37cdc307c3386e81f1c0c133a8e9c5fdff74888b519f2c6d648"
+   },
+   "espeak-ng-data/lang/art/piqd": {
+    "bytes": 56,
+    "sha256": "d1a559b714cd8dd0ea9e46c4574e06c4f451957fb17bf39b945a89b9586f8b97"
+   },
+   "espeak-ng-data/lang/art/py": {
+    "bytes": 140,
+    "sha256": "59e54b95e8571417f43db37a7fd7e351af4e22a8c250cfb66af394f8ed6c4e9c"
+   },
+   "espeak-ng-data/lang/art/qdb": {
+    "bytes": 57,
+    "sha256": "52b83fc4f294580ebabd71df641ab5beec6b308758a3458b497124737589a7d8"
+   },
+   "espeak-ng-data/lang/art/qya": {
+    "bytes": 173,
+    "sha256": "78ae3f4d70208a9f69e2c26a6a3b5db28d7e6a58740fae937f51dd7fc9faeb1b"
+   },
+   "espeak-ng-data/lang/art/sjn": {
+    "bytes": 175,
+    "sha256": "61d85974b6841dfbfcc8cb92ad0742696cb87a6a85d5a28fe99895e46ef9de6f"
+   },
+   "espeak-ng-data/lang/azc/nci": {
+    "bytes": 114,
+    "sha256": "7bf70cb18e969398f74428b91c694a4483eaebd6733ecc437eb8714bbf7fff76"
+   },
+   "espeak-ng-data/lang/bat/lt": {
+    "bytes": 28,
+    "sha256": "7691c7ca1e79fc9728c70a0d22830eb113a0124bf96807e2a1ace3c6bf0c2f89"
+   },
+   "espeak-ng-data/lang/bat/ltg": {
+    "bytes": 312,
+    "sha256": "be716cbbdcb5fe319eed88abd4a44c3329a06e1dc468c8363d3f43cca2683a11"
+   },
+   "espeak-ng-data/lang/bat/lv": {
+    "bytes": 229,
+    "sha256": "f08a801dacccace62f5b90166428e90e088818d92dd5f9333ebbe834b0f21c16"
+   },
+   "espeak-ng-data/lang/bnt/sw": {
+    "bytes": 41,
+    "sha256": "271dd28b3ec41adeea53f1146249ba6cab61572963ab2743041114d95784e368"
+   },
+   "espeak-ng-data/lang/bnt/tn": {
+    "bytes": 42,
+    "sha256": "2243a1fc208dfdc37e154e837c0e782afc325d4acfbacc22718b7f05583ace92"
+   },
+   "espeak-ng-data/lang/ccs/ka": {
+    "bytes": 124,
+    "sha256": "68788b99dba7b82cdf8fc9dd05134bd72cf21f0b4c07b13b67b6f036e6294cba"
+   },
+   "espeak-ng-data/lang/cel/cy": {
+    "bytes": 37,
+    "sha256": "67bc33b4a66041e6343dfb98e1950d1089eecb68731f346fcc4f47cd07e79970"
+   },
+   "espeak-ng-data/lang/cel/ga": {
+    "bytes": 66,
+    "sha256": "29c2cc5736ceb2bd9ef745694d4abf7ed363a33569dfbe745811d4703b7b6cce"
+   },
+   "espeak-ng-data/lang/cel/gd": {
+    "bytes": 51,
+    "sha256": "7da0ba464579c367089109826ec15c2584a17417cca4a2c66dae0318d33e3128"
+   },
+   "espeak-ng-data/lang/cus/om": {
+    "bytes": 39,
+    "sha256": "b7c563f1effd83c08f3d229fb5a13d074513b85165ce4359a674ef30ca71786b"
+   },
+   "espeak-ng-data/lang/dra/kn": {
+    "bytes": 55,
+    "sha256": "c988a5226fa27ee6768b45566ce999ced9a4b68f8e79232b323d5903f4bb2258"
+   },
+   "espeak-ng-data/lang/dra/ml": {
+    "bytes": 57,
+    "sha256": "aa7e1f1f239ba55a8a79ed1f3544e9a51b94efe53925de60d4ff737273660b5c"
+   },
+   "espeak-ng-data/lang/dra/ta": {
+    "bytes": 51,
+    "sha256": "5bc213eb163bbf069cbfe4f2e9f7e7db71a719d8c0a96e95401d94c992960ed7"
+   },
+   "espeak-ng-data/lang/dra/te": {
+    "bytes": 70,
+    "sha256": "176ca4a81feb2181393edff3e2d5c0253cb52239392c4b809c61501d60c69811"
+   },
+   "espeak-ng-data/lang/esx/kl": {
+    "bytes": 30,
+    "sha256": "d08cf6ff60b99e6c2ceda549bcbb1a57580915d6a4d50c7f0f5d75289d9fb45a"
+   },
+   "espeak-ng-data/lang/eu": {
+    "bytes": 54,
+    "sha256": "a16e4e4d9b910a6e25a2a55913c812badc4fc3cbece0b8d49a64af112782d5a5"
+   },
+   "espeak-ng-data/lang/gmq/da": {
+    "bytes": 43,
+    "sha256": "e8dd5e0d30ff0694a7ee839faa8ed35c015eb927a737aba1f120c00005692eaf"
+   },
+   "espeak-ng-data/lang/gmq/is": {
+    "bytes": 27,
+    "sha256": "16c077e6222acfc7702046fa3579bb5d6b57ece98646229e13be2233f9fdcbd7"
+   },
+   "espeak-ng-data/lang/gmq/nb": {
+    "bytes": 87,
+    "sha256": "d47966621312fb95570539f446982f6deb98fd46d9b71fec4a0005a6bace8f46"
+   },
+   "espeak-ng-data/lang/gmq/sv": {
+    "bytes": 25,
+    "sha256": "02727d3b25fc82409bd2cd1ebb444fdb2d5d3f3de7f76b95fc9ed9164c3e59c3"
+   },
+   "espeak-ng-data/lang/gmw/af": {
+    "bytes": 123,
+    "sha256": "fb8ccc05f5eae1754b5aa7e92cb919defdd0810b70eec19f7c77cf836e51db09"
+   },
+   "espeak-ng-data/lang/gmw/de": {
+    "bytes": 42,
+    "sha256": "f3cca92f94b70f8c25a29ee0a4c9ce4c7f1022241532e0647fa2b7f698bf104e"
+   },
+   "espeak-ng-data/lang/gmw/en": {
+    "bytes": 140,
+    "sha256": "4605d5330801de3641c6e366d15f129ea1f5ffbce8722642aba01ace07ab9c83"
+   },
+   "espeak-ng-data/lang/gmw/en-029": {
+    "bytes": 335,
+    "sha256": "faeb8cb201056775f733acbd908c66555fe57bf01cb063920f178f389cbf85d3"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-scotland": {
+    "bytes": 295,
+    "sha256": "1ce4282c1f4385dbaf0035e799b2ab1ee9e9a3ab4829100594a3047727b52353"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-gbclan": {
+    "bytes": 238,
+    "sha256": "2040e176f1f7f27bdce81c32d7e2b1662449d54d264afd3c0ed871b8e42b6e46"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-gbcwmd": {
+    "bytes": 188,
+    "sha256": "927a5ab891c65b30b4426b151d1623a01024f6b773a38497ba1c90cd77a95747"
+   },
+   "espeak-ng-data/lang/gmw/en-GB-x-rp": {
+    "bytes": 249,
+    "sha256": "d0625af7f58561b1b8cf96fd7f93eee6553bcb3eadb9020ae0757bf96e5115e5"
+   },
+   "espeak-ng-data/lang/gmw/en-US": {
+    "bytes": 257,
+    "sha256": "41534c2a22df5dd4f1052ff9e1a33a3ea7bff5a26b5c02bdad5ba8ddb7524704"
+   },
+   "espeak-ng-data/lang/gmw/en-US-nyc": {
+    "bytes": 271,
+    "sha256": "e8ee9168376d1f7d9e7dcda7c4644c36c529a8bea816e6380895364db46ea2e3"
+   },
+   "espeak-ng-data/lang/gmw/lb": {
+    "bytes": 31,
+    "sha256": "071beb0e769afeba32177796fc0f1386bdc89a3234bed2bf720e76cbf73f5b99"
+   },
+   "espeak-ng-data/lang/gmw/nl": {
+    "bytes": 23,
+    "sha256": "56ae04fae28ae9371ed6db28193189e4ee962ba8236f0bcdeef6a06ea4dee374"
+   },
+   "espeak-ng-data/lang/grk/el": {
+    "bytes": 23,
+    "sha256": "0b529c998af07c72bf516b5750709464f6258c56c6916b8b8f0c843be9836fca"
+   },
+   "espeak-ng-data/lang/grk/grc": {
+    "bytes": 99,
+    "sha256": "319f950b1ad7b1f37efaa390540bf957bddac16d0557a6c3adaff27e0c64e12e"
+   },
+   "espeak-ng-data/lang/inc/as": {
+    "bytes": 42,
+    "sha256": "3f58f5628f792b00a5ae6e8fe3bf8696f64af2838e5723799ddbab6027a0b378"
+   },
+   "espeak-ng-data/lang/inc/bn": {
+    "bytes": 25,
+    "sha256": "bc3ce23384b9d0bb3bac06a09d90f690fae32a492dcbb030f0e56ba67b5d656c"
+   },
+   "espeak-ng-data/lang/inc/bpy": {
+    "bytes": 39,
+    "sha256": "e528d1189b995b94966cef4cc182469cc54f7da8efc5860375c4ecf186ce6146"
+   },
+   "espeak-ng-data/lang/inc/gu": {
+    "bytes": 42,
+    "sha256": "f938a755d270745188c2cf2aacba06642a96bb73ba2a0325384121b9d5ec5407"
+   },
+   "espeak-ng-data/lang/inc/hi": {
+    "bytes": 23,
+    "sha256": "3c1c3f916f57f2d6d6cbf7923c0f39a36ac2140e2a69ddffce917d7b8bf3ccab"
+   },
+   "espeak-ng-data/lang/inc/kok": {
+    "bytes": 26,
+    "sha256": "810ee23fbbe9c186a036bc12f4e5c0de674a132e2e099c9b3dece2a1c9cdb28a"
+   },
+   "espeak-ng-data/lang/inc/mr": {
+    "bytes": 41,
+    "sha256": "29063ff3a5257d0d3d7c215dfd4c14deed39e1d48f15894202e6712459720efd"
+   },
+   "espeak-ng-data/lang/inc/ne": {
+    "bytes": 37,
+    "sha256": "d53fda082ec174ef33ed3c3468fc973c43b4ef71aca8c1a28cb344668f4838dc"
+   },
+   "espeak-ng-data/lang/inc/or": {
+    "bytes": 39,
+    "sha256": "9b52ede7d19659f884854de3dff12597a96f4d6ec7cb4146d2f8dad1453c742f"
+   },
+   "espeak-ng-data/lang/inc/pa": {
+    "bytes": 25,
+    "sha256": "eed3cf477f81d13559dbb367256f9532b20dad1432c15b206c777217b8f570ca"
+   },
+   "espeak-ng-data/lang/inc/sd": {
+    "bytes": 66,
+    "sha256": "65bfe0e37799029d42a370eb627cca5aa4108b967fba6c8141878d693c903619"
+   },
+   "espeak-ng-data/lang/inc/si": {
+    "bytes": 55,
+    "sha256": "8f0993b35ba5b075c38ae76640971256e560abfbd721b608d16a48588932596d"
+   },
+   "espeak-ng-data/lang/inc/ur": {
+    "bytes": 94,
+    "sha256": "5b7af7474fac265c7bd7d269111994a09610f954690698f55a8613f3fa973318"
+   },
+   "espeak-ng-data/lang/ine/hy": {
+    "bytes": 61,
+    "sha256": "b6ad6129079c49ca915c3005ecb74a02bf5d69cbbc8ec3f8e0f6b949cb3a768f"
+   },
+   "espeak-ng-data/lang/ine/hyw": {
+    "bytes": 365,
+    "sha256": "26f8a863c74b3d19c9c42fcf16ae5151c12ac52ef8fab36cae1e5f0d4ad30e6a"
+   },
+   "espeak-ng-data/lang/ine/sq": {
+    "bytes": 103,
+    "sha256": "865fde9017b5af82acb844e5f9793998fed422a208ad8aaf9dedacad3bf27af1"
+   },
+   "espeak-ng-data/lang/ira/fa": {
+    "bytes": 90,
+    "sha256": "0dc7e93be4d1fbdf7ff52de2fe8bcdc23304e6d86e012b4ab8276d626b5d980c"
+   },
+   "espeak-ng-data/lang/ira/fa-Latn": {
+    "bytes": 269,
+    "sha256": "a04cf8efed8db1ac33b306f1f8c6f42733dace87c9fc9f34a2d227b3bb291e28"
+   },
+   "espeak-ng-data/lang/ira/ku": {
+    "bytes": 40,
+    "sha256": "57db3a210d73412a49e961dbed9b27077f5c7b967a19a0eb9f9363ea4b16cea5"
+   },
+   "espeak-ng-data/lang/iro/chr": {
+    "bytes": 569,
+    "sha256": "f0e2fb8549306c07f571d3e77c89b1d3e9022d448d58e5d424441e01ccce88be"
+   },
+   "espeak-ng-data/lang/itc/la": {
+    "bytes": 297,
+    "sha256": "b70d13a264352eba2d22a5d0ef21730849509d18f7277320b008a56decc6efc2"
+   },
+   "espeak-ng-data/lang/jpx/ja": {
+    "bytes": 52,
+    "sha256": "6fd980445bc52e0f593062929f5b62831448abaae2a92739beba49df27a79743"
+   },
+   "espeak-ng-data/lang/ko": {
+    "bytes": 51,
+    "sha256": "c2dfbf88d9aa2ac9bf2f30e92e260120e4f2c21123a02265014ae98d59d5774e"
+   },
+   "espeak-ng-data/lang/map/haw": {
+    "bytes": 42,
+    "sha256": "b19f22efb6714354d8d1360f449e05f0f84d50d6fa3c98fcfd619ea1b4ba8996"
+   },
+   "espeak-ng-data/lang/miz/mto": {
+    "bytes": 183,
+    "sha256": "e33aba5e8159730f62004b22518d627c796f7d039431e5d9217b498f10341976"
+   },
+   "espeak-ng-data/lang/myn/quc": {
+    "bytes": 210,
+    "sha256": "76a75b77c672c432b56b84d517310d6aa75c4b3f9de580e290199804366174ea"
+   },
+   "espeak-ng-data/lang/poz/id": {
+    "bytes": 134,
+    "sha256": "ce1fcddab3e756a7cdba3dd009ad24cd57e1fde29ce395698355da24e32a6075"
+   },
+   "espeak-ng-data/lang/poz/mi": {
+    "bytes": 367,
+    "sha256": "2146cf3868c79b853bb5e41ddbf611d51b4b0a14087199f16194313562b98987"
+   },
+   "espeak-ng-data/lang/poz/ms": {
+    "bytes": 430,
+    "sha256": "8a965182ee0c5a41357197c05cf047d21b96744775a57a344d831a961e30351b"
+   },
+   "espeak-ng-data/lang/qu": {
+    "bytes": 88,
+    "sha256": "3069e443ecf3421bcb3b35b864e1a89fa9465af072f86eedd46a415990aba6e6"
+   },
+   "espeak-ng-data/lang/roa/an": {
+    "bytes": 27,
+    "sha256": "ff8aa97c55286cc90531cad5df3cd36165abba11502a84d53b0fcd923f965f23"
+   },
+   "espeak-ng-data/lang/roa/ca": {
+    "bytes": 25,
+    "sha256": "787df034320467236292bb46f1f8781a2998a185f117d350c018b6cfcf360854"
+   },
+   "espeak-ng-data/lang/roa/es": {
+    "bytes": 63,
+    "sha256": "966aa015ea5646d79f0ca4807cf5da7339aabd3782b55cfa5eb0d8c3fc8fc588"
+   },
+   "espeak-ng-data/lang/roa/es-419": {
+    "bytes": 167,
+    "sha256": "ff0f84457ac40e3bcf61d6de58028312be74e0e6cbc3b742f31b3ce729c2aa0c"
+   },
+   "espeak-ng-data/lang/roa/fr": {
+    "bytes": 79,
+    "sha256": "95f44834b48c075dad13eace54d2c98ff79b81aa0074dd67eebaf66c2909eef8"
+   },
+   "espeak-ng-data/lang/roa/fr-BE": {
+    "bytes": 84,
+    "sha256": "72496a316e47b997f893500b8953dc01a10b86a2d4238e13c1260f50b47d792a"
+   },
+   "espeak-ng-data/lang/roa/fr-CH": {
+    "bytes": 86,
+    "sha256": "b449b0fd99d9cd93261fe1c6b816448b99b4a10420bee3f301e669568ad0de55"
+   },
+   "espeak-ng-data/lang/roa/ht": {
+    "bytes": 140,
+    "sha256": "389bdf3e984a2f93b7060baad82452dac65b83bf4482d3884525a176ae0e0524"
+   },
+   "espeak-ng-data/lang/roa/it": {
+    "bytes": 109,
+    "sha256": "0d9069eb9a96db1c55c131b2bb7d1f5255c68fbddc2199ffd3295b52519a3256"
+   },
+   "espeak-ng-data/lang/roa/pap": {
+    "bytes": 62,
+    "sha256": "41a5b5e91482a5498a66711c05873a634bbd418786b0ba037032df846344cfc1"
+   },
+   "espeak-ng-data/lang/roa/pt": {
+    "bytes": 95,
+    "sha256": "a44060072f790e41912c57b7d52f7b6438c4383e0dabdb052f6fdb7aacc23493"
+   },
+   "espeak-ng-data/lang/roa/pt-BR": {
+    "bytes": 109,
+    "sha256": "84dd4e34c970fadbe32211eadecfdfaab52432479c0911e43300da88a33398ba"
+   },
+   "espeak-ng-data/lang/roa/ro": {
+    "bytes": 26,
+    "sha256": "b12af10ffc3f89cb87767ca701c6fea0def8a712de63426a9c3d0bf2432467f8"
+   },
+   "espeak-ng-data/lang/sai/gn": {
+    "bytes": 47,
+    "sha256": "ff82d2d163d3e06adb580254d89012e689b2615c46579883562838ab401fb5d5"
+   },
+   "espeak-ng-data/lang/sem/am": {
+    "bytes": 41,
+    "sha256": "5970b16bf865528ee96a78c08498244bc8f54218fc2add499716b0e0c09969fb"
+   },
+   "espeak-ng-data/lang/sem/ar": {
+    "bytes": 50,
+    "sha256": "43f418f8140e5a7bd7096963da20ccba9247f6be1fcdb08cb53dd7967dd72eee"
+   },
+   "espeak-ng-data/lang/sem/he": {
+    "bytes": 40,
+    "sha256": "de9195e743b91fb7fbef7493bd5ddccad14c380a58d5aeb7c1d11d3419ef3b86"
+   },
+   "espeak-ng-data/lang/sem/mt": {
+    "bytes": 41,
+    "sha256": "d23f38fae3253b6fb42e3336760ab482e676893692455465448bc9fbc0ac3e83"
+   },
+   "espeak-ng-data/lang/sit/cmn": {
+    "bytes": 686,
+    "sha256": "a130a38e3b622735c2401cb37f6719f46995e84a133729185cef9a543ec0b072"
+   },
+   "espeak-ng-data/lang/sit/cmn-Latn-pinyin": {
+    "bytes": 161,
+    "sha256": "14c2fc097db280416b688c2bf97de2e5da532c279754020fde7bf6cd624cdd10"
+   },
+   "espeak-ng-data/lang/sit/hak": {
+    "bytes": 128,
+    "sha256": "c03c30b43e0b0abdfa689445baf9f442664a0373154a5d0ca75a33d30f46aeed"
+   },
+   "espeak-ng-data/lang/sit/my": {
+    "bytes": 56,
+    "sha256": "4b5ae2566cbf30aa59207020469e09832e66a7883818788f253996c534303dca"
+   },
+   "espeak-ng-data/lang/sit/yue": {
+    "bytes": 194,
+    "sha256": "83f3dac92af5b4aaecc119515698a6979524be236b28ea8f1024ec707d99ea5b"
+   },
+   "espeak-ng-data/lang/sit/yue-Latn-jyutping": {
+    "bytes": 213,
+    "sha256": "c56d45bb9a9cd97efb38edabe31c7dd3feb0518cc900aac6a891dcb6bd8eb428"
+   },
+   "espeak-ng-data/lang/tai/shn": {
+    "bytes": 92,
+    "sha256": "f16bf2de219d3ae9a6aec263ce9c684d9cd3e61258d04c7948db0757c67e2c96"
+   },
+   "espeak-ng-data/lang/tai/th": {
+    "bytes": 37,
+    "sha256": "6c8ac809868de659e06673f1fc2b56dbf4637ff9980da7a4726b846478b4cfe6"
+   },
+   "espeak-ng-data/lang/trk/az": {
+    "bytes": 45,
+    "sha256": "52b424332de4c443f3e9c5ce4de5aed6fbfd421269fc825756dfc6bcbd7e1ad8"
+   },
+   "espeak-ng-data/lang/trk/ba": {
+    "bytes": 25,
+    "sha256": "a0cc3a06293962093c66533f9c1cffbccf083a2eb666751f2778a02a5316d98c"
+   },
+   "espeak-ng-data/lang/trk/cv": {
+    "bytes": 40,
+    "sha256": "94baf6bacf581cc20337471c599f85ecbbe211f0b8476351ff19450c6541ea92"
+   },
+   "espeak-ng-data/lang/trk/kk": {
+    "bytes": 40,
+    "sha256": "2219f4d6de0fbb1dc9982157c6f3cc5f4c8abe5fcb605908a9d1054b9880cd51"
+   },
+   "espeak-ng-data/lang/trk/ky": {
+    "bytes": 43,
+    "sha256": "8239dfe8bdc6d4725880f5192b4eaf645f839e40cadfd145a4409c8387ac2d59"
+   },
+   "espeak-ng-data/lang/trk/nog": {
+    "bytes": 39,
+    "sha256": "e0e27fe61d406b6f4a4879fb8f81a14bc65997106666933991b818c7d79fabc1"
+   },
+   "espeak-ng-data/lang/trk/tk": {
+    "bytes": 25,
+    "sha256": "d78263398c135119909ad63a3ecb6ffe3aff08383212934dd03695222a9786d0"
+   },
+   "espeak-ng-data/lang/trk/tr": {
+    "bytes": 25,
+    "sha256": "490eb5a2f777a2f3396f3a824ed8021bd77a94be801214411461bde6689738c9"
+   },
+   "espeak-ng-data/lang/trk/tt": {
+    "bytes": 23,
+    "sha256": "8b9617a9b6c56f4a2fe2f59d9ce55426837196567962716f9330f70948f8f9b0"
+   },
+   "espeak-ng-data/lang/trk/ug": {
+    "bytes": 24,
+    "sha256": "65d0cdbc96efab4d9e3cd0095440752a31dc7f425edd3ba0a53c4dd33eac5d63"
+   },
+   "espeak-ng-data/lang/trk/uz": {
+    "bytes": 39,
+    "sha256": "04fd711dfda1e00d17dc8b1b250c24d70cc3c498b27e35d31065ac47441a6759"
+   },
+   "espeak-ng-data/lang/urj/et": {
+    "bytes": 237,
+    "sha256": "59c77747c4774e54a63ab74d2c6a95bc3c5b5b0a50d3781f187bd1fc3a613de5"
+   },
+   "espeak-ng-data/lang/urj/fi": {
+    "bytes": 237,
+    "sha256": "61f58ec3bba5b55a392aff7ecf8a84d024200aeaa404b5553fcfb47770936928"
+   },
+   "espeak-ng-data/lang/urj/hu": {
+    "bytes": 73,
+    "sha256": "c575421d2ae397065d35af0eb4f79dff4e85f3435ccf45da874f46b3fee1338b"
+   },
+   "espeak-ng-data/lang/urj/smj": {
+    "bytes": 45,
+    "sha256": "3d709dec77bb633af0d57b89668dbaaa72d9be8688118d6909f7d457bec12a50"
+   },
+   "espeak-ng-data/lang/zle/be": {
+    "bytes": 52,
+    "sha256": "5beb002d15a36bf3d0d764ed0d483c75a1df6909eaa3b10fe5f6546700c9bfec"
+   },
+   "espeak-ng-data/lang/zle/ru": {
+    "bytes": 57,
+    "sha256": "9f52d00a279aaeaa45a786b4fd3a98b34e95fedbf823f8cdb9fecc1339751d3a"
+   },
+   "espeak-ng-data/lang/zle/ru-LV": {
+    "bytes": 280,
+    "sha256": "980e379667ccb94abe33b9c9c660c08800e3f31e36fe4a939551398ab98457ae"
+   },
+   "espeak-ng-data/lang/zle/ru-cl": {
+    "bytes": 91,
+    "sha256": "200ea345b505ec9e7b8838490aeaf1822af41033429aeae4ea68159047f59f90"
+   },
+   "espeak-ng-data/lang/zle/uk": {
+    "bytes": 97,
+    "sha256": "df3d1a9f77bac0531e72f87be398d9eb1e903bd6f839d4f04ffec5abb4e34634"
+   },
+   "espeak-ng-data/lang/zls/bg": {
+    "bytes": 111,
+    "sha256": "9b91accccb0d53bb2a7bf21922846ba58c74bc082ba71ae32bf12cb0d092f853"
+   },
+   "espeak-ng-data/lang/zls/bs": {
+    "bytes": 230,
+    "sha256": "0820e7c78b68fbdaf86d83c782cdde1901b642d1cdbeae4181c6f5f5e21e5e89"
+   },
+   "espeak-ng-data/lang/zls/hr": {
+    "bytes": 262,
+    "sha256": "cef3ef0411c66f154e6c82f7decd95beffa8cbfbe953335658df9f125bdd6096"
+   },
+   "espeak-ng-data/lang/zls/mk": {
+    "bytes": 28,
+    "sha256": "6dbc2cfb8999141bd0782cd463d4880468161088190c6b4c9412f43552dc39e2"
+   },
+   "espeak-ng-data/lang/zls/sl": {
+    "bytes": 43,
+    "sha256": "e1c2bd1f75c0eeb86f64182472d5f597ce23e64ad7478c248c2f75b694655942"
+   },
+   "espeak-ng-data/lang/zls/sr": {
+    "bytes": 250,
+    "sha256": "0e076528d3566f6e59b807e16e274dee505e88a6d477da188ab8ec442eae44f4"
+   },
+   "espeak-ng-data/lang/zlw/cs": {
+    "bytes": 23,
+    "sha256": "1477cdba5ba3bce85db559accbbd8a24b86b3f6d9d9988bc587e89357c1c4431"
+   },
+   "espeak-ng-data/lang/zlw/pl": {
+    "bytes": 38,
+    "sha256": "83c586a2b724b24b9f98d21ade5022112c465ac446ca09930286980ceae1c781"
+   },
+   "espeak-ng-data/lang/zlw/sk": {
+    "bytes": 24,
+    "sha256": "f46ff673c7d58c1646096c174d58da34047d893d0d2993dbca260ce54abe77ef"
+   },
+   "espeak-ng-data/phondata": {
+    "bytes": 550424,
+    "sha256": "4e0288957874029a8c3c9f41a8f517ad4bf18127046decbdd4b9d1d6807ce3a3"
+   },
+   "espeak-ng-data/phondata-manifest": {
+    "bytes": 21821,
+    "sha256": "7b387af0702c7cf0b61f0bead68feded0bd8e1620729b0b252e76acbc30d3813"
+   },
+   "espeak-ng-data/phonindex": {
+    "bytes": 39074,
+    "sha256": "3ca7b8fa3b42624e4b0f152707e7a39245fce569aa99ea47c055d9e622fcf0c4"
+   },
+   "espeak-ng-data/phontab": {
+    "bytes": 55796,
+    "sha256": "886f3fa402cb0ba73d483aa8ad000af47a6b7cc06293c75a97913fba68a530f6"
+   },
+   "espeak-ng-data/voices/!v/Alex": {
+    "bytes": 128,
+    "sha256": "1cf9874567f4fa8109329f084e9ad9ed788fb2362298921d0a04a57b24f1141f"
+   },
+   "espeak-ng-data/voices/!v/Alicia": {
+    "bytes": 474,
+    "sha256": "6d3f60ec866706e9d4ab7da2a79eedb8c11b50f63620f87e58317f316ea3d58e"
+   },
+   "espeak-ng-data/voices/!v/Andrea": {
+    "bytes": 357,
+    "sha256": "6ca52734ec2cf7c419d2d3ad7c3449cd1a1776342c4d152ea12c5b1e72801e89"
+   },
+   "espeak-ng-data/voices/!v/Andy": {
+    "bytes": 320,
+    "sha256": "0e13ba1a940cd9df7e65358c36445c9740f3d75f1360c7f7c71ab9f74b45edca"
+   },
+   "espeak-ng-data/voices/!v/Annie": {
+    "bytes": 315,
+    "sha256": "40f0f829c5c6e7abf4a02a21f128a572756d6f6693014c26d09a5c29ede5ec33"
+   },
+   "espeak-ng-data/voices/!v/AnxiousAndy": {
+    "bytes": 361,
+    "sha256": "7dfe126f517b76cc78269618dbee2c30d324bea9460b400938756ec93995eaf8"
+   },
+   "espeak-ng-data/voices/!v/Demonic": {
+    "bytes": 3858,
+    "sha256": "241b0e78362bd3208bb586b65bdf52330e1e8322f8f226c4790c4abeb47cfb09"
+   },
+   "espeak-ng-data/voices/!v/Denis": {
+    "bytes": 305,
+    "sha256": "a09fe9f7a4e478d2ba1e139c2995633e2b99de9abdaaa82307954599b0e3d6fd"
+   },
+   "espeak-ng-data/voices/!v/Diogo": {
+    "bytes": 379,
+    "sha256": "a4a17c453d13242b48783c247816bff8d2cf7bc8931c3f8237887d88a2881b18"
+   },
+   "espeak-ng-data/voices/!v/Gene": {
+    "bytes": 281,
+    "sha256": "06258dae680cde2122a4939dbd4f23ed4ea145b7475068bf7dd4d466090afd2a"
+   },
+   "espeak-ng-data/voices/!v/Gene2": {
+    "bytes": 283,
+    "sha256": "bcdb3039296eea37398e4423dc9bb6849cda9c5c812b83702ebc49682c649f57"
+   },
+   "espeak-ng-data/voices/!v/Henrique": {
+    "bytes": 381,
+    "sha256": "5c6bf1cf5b6bc7c7d48f2a8368ae348c6ff64232c047f40f9d9a6e6824b4ce6a"
+   },
+   "espeak-ng-data/voices/!v/Hugo": {
+    "bytes": 378,
+    "sha256": "906acbef890dc4da67cb54b5b0ddc2cab7ee308a95d350c899f0b0cb6a83dd5f"
+   },
+   "espeak-ng-data/voices/!v/Jacky": {
+    "bytes": 267,
+    "sha256": "41884ed9b66160aeb5a0dc418370a59fe39ead0013d93e023e6d607ef01c1a6e"
+   },
+   "espeak-ng-data/voices/!v/Lee": {
+    "bytes": 338,
+    "sha256": "a1584887cddb40c10e04992fb770025b52e66b70504656094f80975f1d6bbf6b"
+   },
+   "espeak-ng-data/voices/!v/Marco": {
+    "bytes": 467,
+    "sha256": "04025677360c0270f094bbb6716b83c8284902f6da9b496bedbbf590963835fb"
+   },
+   "espeak-ng-data/voices/!v/Mario": {
+    "bytes": 270,
+    "sha256": "a94ac65d132030df496e8aa364d5cde5f2eafa4b6b3ae361a2901d512c6029d8"
+   },
+   "espeak-ng-data/voices/!v/Michael": {
+    "bytes": 270,
+    "sha256": "4409be23ef5fedf4c8bffbfaa8a802a342824d7e97f1d92938336a25f92f0ebe"
+   },
+   "espeak-ng-data/voices/!v/Mike": {
+    "bytes": 112,
+    "sha256": "8999b264606c0af23d346a877e10ca05aa757f7ea433e6cfcb3bef50a56ba2cf"
+   },
+   "espeak-ng-data/voices/!v/Mr serious": {
+    "bytes": 3193,
+    "sha256": "794abd78deb07ce9b03419d20f7744df4c0151d5abff7981217e9d0926a2f240"
+   },
+   "espeak-ng-data/voices/!v/Nguyen": {
+    "bytes": 280,
+    "sha256": "4f3d557d9c045080f56022a96e5b3659c4d1caa5fa1d702e12d3ef6bec2e3a45"
+   },
+   "espeak-ng-data/voices/!v/Reed": {
+    "bytes": 202,
+    "sha256": "727dbc3f6bff0be4dd7d0438f66d3bb82cff68ed148cf52cb58e73314aaec1e4"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax": {
+    "bytes": 233,
+    "sha256": "7ddc7a57711ccd7a736540f14271adadf1e2e0422941ecaa7cc43ab87f8e2017"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax2": {
+    "bytes": 435,
+    "sha256": "3de5e414d4b2ef082a7b974bb7ede94937e93b5b873d2b2f7928b19d30745180"
+   },
+   "espeak-ng-data/voices/!v/RicishayMax3": {
+    "bytes": 435,
+    "sha256": "36d20550b68a8c229d34d956657b7d642929962f7e5d4fddd6396af9e5378b56"
+   },
+   "espeak-ng-data/voices/!v/Storm": {
+    "bytes": 420,
+    "sha256": "e817c7d1ce10de527ebc19c0835f580cb584c3ae7d36d30a4f414482602e7b89"
+   },
+   "espeak-ng-data/voices/!v/Tweaky": {
+    "bytes": 3189,
+    "sha256": "c34d1c1d8b7922ceb886b95ad6ab534ca048f9c47e19698ec2aae5cf0c32cdbc"
+   },
+   "espeak-ng-data/voices/!v/UniRobot": {
+    "bytes": 417,
+    "sha256": "23dba52c2d1cb332db6225304818d85488f110a668ddcdbfd7f0438afe37794b"
+   },
+   "espeak-ng-data/voices/!v/adam": {
+    "bytes": 75,
+    "sha256": "b21efbf56fd7d58470e7ce4759c6ef9f23949706b269f2d777832204658ee0dd"
+   },
+   "espeak-ng-data/voices/!v/anika": {
+    "bytes": 493,
+    "sha256": "228771ce84cad16a089e0b23efe2e69edf25f1ab7c0cb3a50d366ac70e82fbbd"
+   },
+   "espeak-ng-data/voices/!v/anikaRobot": {
+    "bytes": 512,
+    "sha256": "3ba724be6aab2fc1a084b25cdb16f469250eb9de4c6c0924a18788d0246fc32f"
+   },
+   "espeak-ng-data/voices/!v/announcer": {
+    "bytes": 300,
+    "sha256": "4af6a6748c720cbbaac1e3dcac17bb3bc7a4c553499ec7ee69e054db51a50de3"
+   },
+   "espeak-ng-data/voices/!v/antonio": {
+    "bytes": 381,
+    "sha256": "c90477080cd9aa9c384770c0ec18901d01e9851f1bc7d15526a2565a3b0c4da5"
+   },
+   "espeak-ng-data/voices/!v/aunty": {
+    "bytes": 358,
+    "sha256": "0aede4d1ca614f32c348f3d728eab58322ccd016e8531234fdc3dfcf00e32bf1"
+   },
+   "espeak-ng-data/voices/!v/belinda": {
+    "bytes": 340,
+    "sha256": "9bd791b7115820e25ada82b4911134d5116e8238b4fd4d214dfccf162576141c"
+   },
+   "espeak-ng-data/voices/!v/benjamin": {
+    "bytes": 201,
+    "sha256": "3fa10b0d865fc751fd9c8ed1dabac4bb9b011ea2b95064d4d25a8c719f7785d8"
+   },
+   "espeak-ng-data/voices/!v/boris": {
+    "bytes": 224,
+    "sha256": "f23d0a6ee2eeb7e3340506d61d422b691fb04f4e98977ea15c1e0ee5715846d5"
+   },
+   "espeak-ng-data/voices/!v/caleb": {
+    "bytes": 57,
+    "sha256": "bcde145ec713eae6d3451a6f25dbbdc0b6756fd44e9e092b7aef89f2cff25be8"
+   },
+   "espeak-ng-data/voices/!v/croak": {
+    "bytes": 93,
+    "sha256": "2906a2c6f7b7687db2f1c862164a9b80435d5afc3ba16d74619728bf8c3a8ca7"
+   },
+   "espeak-ng-data/voices/!v/david": {
+    "bytes": 112,
+    "sha256": "50b5cb5f61a50f5ff5299dd22e5d645446746dbc36909595f6ae47bac0bda9c3"
+   },
+   "espeak-ng-data/voices/!v/ed": {
+    "bytes": 287,
+    "sha256": "12ddb6355b40a2e39a3b6cef66a2bf4db15a25045769b330a9a3b344a608026d"
+   },
+   "espeak-ng-data/voices/!v/edward": {
+    "bytes": 151,
+    "sha256": "b7a12bcb2af280c40e4be4280b675001024619ed529262dbf3e819db53b5b310"
+   },
+   "espeak-ng-data/voices/!v/edward2": {
+    "bytes": 152,
+    "sha256": "59d166f7adfee4515a492993405e95432889050aaa47b6cd7eaeeb457fbca227"
+   },
+   "espeak-ng-data/voices/!v/f1": {
+    "bytes": 324,
+    "sha256": "7cdef453c6b0391d50a02b8f35392e6f41249cea65df1021affd68a64917b85f"
+   },
+   "espeak-ng-data/voices/!v/f2": {
+    "bytes": 357,
+    "sha256": "62b17f6c8f94add0310db032f5e463c13510c5ff83ef1f21e8894ccbf00b00e3"
+   },
+   "espeak-ng-data/voices/!v/f3": {
+    "bytes": 375,
+    "sha256": "d0342ee8ceebe3047831774634d234e90281ec73ce2aed8dd0bdd915ccf500fc"
+   },
+   "espeak-ng-data/voices/!v/f4": {
+    "bytes": 350,
+    "sha256": "ff9e2907a818920e3b976232c90eabaf270fff0de0b8a479af9a3633e9b7921f"
+   },
+   "espeak-ng-data/voices/!v/f5": {
+    "bytes": 432,
+    "sha256": "6c76406d94540d59dee16de11520c37124a1f6dfc236981e483877075f0271b3"
+   },
+   "espeak-ng-data/voices/!v/fast": {
+    "bytes": 149,
+    "sha256": "fa2f9c2918f351499037f6bffb25294d9b781b2785d9772a8ae3293c0c0037fe"
+   },
+   "espeak-ng-data/voices/!v/grandma": {
+    "bytes": 263,
+    "sha256": "e033d57ba9b098971fdb995c13830f9c709206add081c586daaec323ff69a392"
+   },
+   "espeak-ng-data/voices/!v/grandpa": {
+    "bytes": 256,
+    "sha256": "f25627887b95e8bccac5e6ce99cb97c6e34290ff0bf919febe64a9987138796d"
+   },
+   "espeak-ng-data/voices/!v/gustave": {
+    "bytes": 253,
+    "sha256": "5fa89cf8625cd460b9309748eca019ab5b325a04dccbd29f1a9b2a00caa2e848"
+   },
+   "espeak-ng-data/voices/!v/ian": {
+    "bytes": 3168,
+    "sha256": "c0722c7954d3e6582e3f5b3f584140675ab060ac3c6cac5dd11a74592db5550a"
+   },
+   "espeak-ng-data/voices/!v/iven": {
+    "bytes": 261,
+    "sha256": "10ab9de8365ff7bf5a20621d08f1a2019d4bf5521f3c6f65447c9256057406c8"
+   },
+   "espeak-ng-data/voices/!v/iven2": {
+    "bytes": 279,
+    "sha256": "f94830e5abe118dc4c0909630d66637ba2a7c94957279c31fd78e313374054cd"
+   },
+   "espeak-ng-data/voices/!v/iven3": {
+    "bytes": 262,
+    "sha256": "27ccf2d2f7bb8f1ff28c705c39cf6ff575eb2458c39a518ed33741ad9c1af252"
+   },
+   "espeak-ng-data/voices/!v/iven4": {
+    "bytes": 261,
+    "sha256": "11b3d46c01d4307eedcb60bd8dbcc73a40f3eb86c289176d6fd5bb418223b92f"
+   },
+   "espeak-ng-data/voices/!v/john": {
+    "bytes": 3186,
+    "sha256": "bfbcc1cec33ef0581fdeb4955fbcd0d824a5d4be5493d731e4a2ef7f8f3ba670"
+   },
+   "espeak-ng-data/voices/!v/kaukovalta": {
+    "bytes": 361,
+    "sha256": "b9f6016145835c3999bcd5872b8a53442729bd903591781ea3340746b3b4956b"
+   },
+   "espeak-ng-data/voices/!v/klatt": {
+    "bytes": 38,
+    "sha256": "9abb6d05d0ca354831c570e14323dd4e821459b53166d96395875a48bacdbde2"
+   },
+   "espeak-ng-data/voices/!v/klatt2": {
+    "bytes": 38,
+    "sha256": "afab662a55953532ff8d6f9c615b824ecec87f7aef6790a58c4ccbc4505a742a"
+   },
+   "espeak-ng-data/voices/!v/klatt3": {
+    "bytes": 39,
+    "sha256": "f1c0cd147bd656f6c4830b3341c9694483438c43aea15c982dcc1945dbb334b9"
+   },
+   "espeak-ng-data/voices/!v/klatt4": {
+    "bytes": 39,
+    "sha256": "3459c15aa8fa7d7218ac34388dfc0833c850ffc923013949308c2f643f3daad2"
+   },
+   "espeak-ng-data/voices/!v/klatt5": {
+    "bytes": 39,
+    "sha256": "44397d8282454a2974078d25509caa470bceb093e484e727843a5147b4193e60"
+   },
+   "espeak-ng-data/voices/!v/klatt6": {
+    "bytes": 39,
+    "sha256": "7d3930cd97ef7a0732f2e19f53f84e480f2d441d263390647b92bb0b4c645d05"
+   },
+   "espeak-ng-data/voices/!v/linda": {
+    "bytes": 350,
+    "sha256": "df06b4c29f5953034e7815ea7062e356917266f8fab576f76c036045525c8e28"
+   },
+   "espeak-ng-data/voices/!v/m1": {
+    "bytes": 335,
+    "sha256": "7f2de023bdfe18651d2d0453d2e7ff5e8ade9f094912a79247336ddc90fd7783"
+   },
+   "espeak-ng-data/voices/!v/m2": {
+    "bytes": 264,
+    "sha256": "6eb925eb6691621a6de66c87596c6ed879c80a04215a9a8437dffc28fcfa14dd"
+   },
+   "espeak-ng-data/voices/!v/m3": {
+    "bytes": 300,
+    "sha256": "7a4ac872387439814ddd65f5e1ff73017122975911df6b5dc62c5709e6fdb611"
+   },
+   "espeak-ng-data/voices/!v/m4": {
+    "bytes": 290,
+    "sha256": "6bef82cea3538da1246b7a2c203206e90155cbb4af86faa8ef03366c3119ceee"
+   },
+   "espeak-ng-data/voices/!v/m5": {
+    "bytes": 262,
+    "sha256": "08590ef7ce37630a6875d9cbe200dc473a9054b4184287808a4fd1c8e27dd02a"
+   },
+   "espeak-ng-data/voices/!v/m6": {
+    "bytes": 188,
+    "sha256": "fc0e01af458a96d43f55878010d3abcbbda85e846922b25361a78d27c3a9ca00"
+   },
+   "espeak-ng-data/voices/!v/m7": {
+    "bytes": 254,
+    "sha256": "bdfc54a3558ca98f9ca082479c5211034a824d8721db91804f9d77867db6fab3"
+   },
+   "espeak-ng-data/voices/!v/m8": {
+    "bytes": 284,
+    "sha256": "060130540e2fae5f8acfb19bcd4ef3dc5dc8f8d2134c502bb57af277fd4cc491"
+   },
+   "espeak-ng-data/voices/!v/marcelo": {
+    "bytes": 251,
+    "sha256": "3238a933a17c40c61cdd385c0e742bf54c42c008f4110d4b0353a6ae72a5d1a0"
+   },
+   "espeak-ng-data/voices/!v/max": {
+    "bytes": 225,
+    "sha256": "c88f70a60a19e76a6774dfbd7664be639b9aa8aa587c680834c305ffa434aaaf"
+   },
+   "espeak-ng-data/voices/!v/michel": {
+    "bytes": 404,
+    "sha256": "c0068ad9cb792dfb78aedbdff9c3cec68e5083736bae0c33bf19088186101087"
+   },
+   "espeak-ng-data/voices/!v/miguel": {
+    "bytes": 382,
+    "sha256": "9c8c2bbe9fba6d1f06eb63ee67d98d7ebb8846b2bf13847a9b359c90ba9fa8fe"
+   },
+   "espeak-ng-data/voices/!v/mike2": {
+    "bytes": 188,
+    "sha256": "274ebc5df252b3258e8996f1276137b2cf9d6e5006e1145a5172997284f1dba0"
+   },
+   "espeak-ng-data/voices/!v/norbert": {
+    "bytes": 3189,
+    "sha256": "35b9923e15caf36280542270282bd2392c6d86ef5db9a8be7be92ce2241a46cb"
+   },
+   "espeak-ng-data/voices/!v/pablo": {
+    "bytes": 3142,
+    "sha256": "053a85c8a6d7e7a0f6432a3158fe73fa9accf06202e5d69c273d4e5bae8bafc8"
+   },
+   "espeak-ng-data/voices/!v/paul": {
+    "bytes": 284,
+    "sha256": "75fb8098bea28859513de6ce033092307382d6f20455e71b051193dfc0793d5e"
+   },
+   "espeak-ng-data/voices/!v/pedro": {
+    "bytes": 352,
+    "sha256": "7429792ba833fa2446bec6db790068f5862b9ed099392002cd0e724ec6ab2a66"
+   },
+   "espeak-ng-data/voices/!v/quincy": {
+    "bytes": 354,
+    "sha256": "e9945bee7b4f3240221866f497bf2511a886ed7702d8389688a03c2ea120caf0"
+   },
+   "espeak-ng-data/voices/!v/rob": {
+    "bytes": 265,
+    "sha256": "fbfffcdb0afb2e3b70f886c02282feae22509d77fe6e7103daf907f7a356595d"
+   },
+   "espeak-ng-data/voices/!v/robert": {
+    "bytes": 274,
+    "sha256": "72604f85afe5bb52a5ce7e3427b196e1e3e426a14a64e2d93b6617e248a46417"
+   },
+   "espeak-ng-data/voices/!v/robosoft": {
+    "bytes": 451,
+    "sha256": "ce2820edd349f3fbc734bfe94095518f10ecbefdb304560109f37106f9f4d2fa"
+   },
+   "espeak-ng-data/voices/!v/robosoft2": {
+    "bytes": 454,
+    "sha256": "249a44f4069b323640e6b532ff6a9bc30dca35f5f9a5f666b647937cbc58c685"
+   },
+   "espeak-ng-data/voices/!v/robosoft3": {
+    "bytes": 455,
+    "sha256": "f8543efe18019c735ebad99d1cab4e06e0efd565ac269a895415dfebf342c383"
+   },
+   "espeak-ng-data/voices/!v/robosoft4": {
+    "bytes": 447,
+    "sha256": "d5f728e0d0a9d27f604f34e835e059590fd01411fd467c91328b573c7597bb2d"
+   },
+   "espeak-ng-data/voices/!v/robosoft5": {
+    "bytes": 445,
+    "sha256": "39da0efe1768e14eefe05a7019fab416795bbffb222fce23ad7f963991447f7b"
+   },
+   "espeak-ng-data/voices/!v/robosoft6": {
+    "bytes": 287,
+    "sha256": "46426971d76c34266580133fad2c26ab829395a71c1713e6205d9d46b0871672"
+   },
+   "espeak-ng-data/voices/!v/robosoft7": {
+    "bytes": 410,
+    "sha256": "e19c1045259d9cfb078c229d5d1372f7c5af971d0e2536a41b89c40ca3e23ede"
+   },
+   "espeak-ng-data/voices/!v/robosoft8": {
+    "bytes": 243,
+    "sha256": "389230461647836c1b66c51939c0a493e3fbc81e2b7afc01c6f88b8f9da21e2b"
+   },
+   "espeak-ng-data/voices/!v/sandro": {
+    "bytes": 530,
+    "sha256": "1b8c36a3ce35a27cbbabf4679df0264cd37f4c79b66aa1f4c310eb31b9c80490"
+   },
+   "espeak-ng-data/voices/!v/shelby": {
+    "bytes": 280,
+    "sha256": "5e96565045bcdd5b42e7ad0eab2bbd670c67cf5c9e3f2ac6b50b30580fb92be4"
+   },
+   "espeak-ng-data/voices/!v/steph": {
+    "bytes": 364,
+    "sha256": "78186aeddce4c449348f368046b2665375b1a492e948d739249b0c964f082861"
+   },
+   "espeak-ng-data/voices/!v/steph2": {
+    "bytes": 367,
+    "sha256": "ca88414b48553fed1fd409389548a94ea90cf282d6340e3cb968c8538a2ac2ec"
+   },
+   "espeak-ng-data/voices/!v/steph3": {
+    "bytes": 377,
+    "sha256": "a7d796211b6969ba92213f89de54b053890306af774424ee38fb02ace45e852d"
+   },
+   "espeak-ng-data/voices/!v/travis": {
+    "bytes": 383,
+    "sha256": "7d5a34be05778ee850d97b0491a62db7683c058d660ff2afc71c08c87360f30d"
+   },
+   "espeak-ng-data/voices/!v/victor": {
+    "bytes": 253,
+    "sha256": "a880a8083ac5eaadf94f71c63b51f34c1426d4bfe0a26f6761ddec5c6e9a5c76"
+   },
+   "espeak-ng-data/voices/!v/whisper": {
+    "bytes": 186,
+    "sha256": "1e3534c843768898cea47a3f83b2fd91720c0775b438ea5c0134676940a66e96"
+   },
+   "espeak-ng-data/voices/!v/whisperf": {
+    "bytes": 392,
+    "sha256": "7fea42b10114f1bfd2004181e6b0eb626997cca987893e23d24b5c616aac89d7"
+   },
+   "espeak-ng-data/voices/!v/zac": {
+    "bytes": 275,
+    "sha256": "edaf508b2cfbfd6088a163dcc78d5f6a26850a7d39a5a0e5128b09526f56b6db"
+   },
+   "tokens.txt": {
+    "bytes": 940,
+    "sha256": "ef3a7e4a8d1af0c9d4dc45aaae1a6242ebe24a7ed6f3d025a49eb29682784c6d"
+   }
+  }
+ },
+ "fleurs-es": {
+  "repo": "google/fleurs",
+  "revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "licence": "CC-BY-4.0 (Google)",
+  "dataset": true,
+  "files": {
+   "data/es_419/audio/test.tar.gz": {
+    "bytes": 582112372,
+    "sha256": "981802f6c828fd214fcf8bfc1036d80c9184b6eeb5650b3f7882f8affec046c9"
+   },
+   "data/es_419/test.tsv": {
+    "bytes": 599882,
+    "sha256": "d107a93a4f54a18ac25cd470bb4cdadce14fb075b0c1d1542258e274d209ec09"
+   }
+  }
+ },
+ "minds14-es": {
+  "repo": "PolyAI/minds14",
+  "revision": "40ce77cb32a384e4d50a568e1ec39ac804019d33",
+  "licence": "CC-BY-4.0 (PolyAI)",
+  "dataset": true,
+  "files": {
+   "es-ES/train-00000-of-00001.parquet": {
+    "bytes": 39069577,
+    "sha256": "989bf2f90676a5eb5852fe785a03b1d9b97763e0febbd0fd0a3f489afd83badf"
+   }
+  }
+ }
+}
