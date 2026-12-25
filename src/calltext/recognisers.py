@@ -89,6 +89,47 @@ class Sherpa:
         return r.text.strip(), words
 
 
+def holes(x: np.ndarray, words: list[Word], reach: float = 0.35, shortest: float = 0.4, join: float = 0.8) -> list[tuple[float, float]]:
+    """Seconds where somebody speaks and no word was written. Parakeet skips whole answers inside a long piece."""
+    from faster_whisper.vad import VadOptions, get_speech_timestamps
+
+    speech = np.zeros(len(x), bool)
+    for p in get_speech_timestamps(x, VadOptions(min_silence_duration_ms=200, speech_pad_ms=60)):
+        speech[p["start"]:p["end"]] = True
+    for w in words:
+        speech[max(0, int((w.start - reach) * RATE)):int((w.end + reach) * RATE)] = False
+    edge = np.flatnonzero(np.diff(np.concatenate([[0], speech.astype(int), [0]]))) / RATE
+    out: list[tuple[float, float]] = []
+    for a, b in zip(edge[::2], edge[1::2]):
+        if out and a - out[-1][1] <= join and not any(out[-1][1] <= (w.start + w.end) / 2 <= a for w in words):
+            out[-1] = (out[-1][0], float(b))
+        else:
+            out.append((float(a), float(b)))
+    return [(a, b) for a, b in out if b - a >= shortest]
+
+
+def second_pass(rec, x: np.ndarray, t: Transcript, pad: float = 0.3) -> Transcript:
+    """Transcribe the skipped stretches on their own and put the words where they were said."""
+    t0, text, words = time.perf_counter(), t.text, list(t.words)
+    for a, b in holes(x, t.words):
+        start = max(0, int((a - pad) * RATE))
+        _, new = rec.piece(x[start:int((b + pad) * RATE)], True)
+        new = [Word(w.text, w.start + start / RATE, w.end + start / RATE) for w in new if w.text]
+        new = [w for w in new if a - 0.15 <= (w.start + w.end) / 2 <= b + 0.15]
+        if not new:
+            continue
+        k = next((i for i, w in enumerate(words) if w.start >= new[0].start), len(words))
+        at = 0                                          # where in the text the first word after the hole begins
+        for w in words[:k]:
+            i = text.find(w.text, at)
+            at = i + len(w.text) if 0 <= i <= at + 40 else at
+        near = (k > 0 and new[0].start - words[k - 1].end < 0.6, k < len(words) and words[k].start - new[-1].end < 0.6)
+        piece = " ".join(w.text for w in new)
+        text = text[:at].rstrip(" ") + (" " if near[0] else "\n") + piece + (" " if near[1] else "\n") + text[at:].lstrip(" ")
+        words[k:k] = new
+    return Transcript(text.strip(), words, t.seconds + time.perf_counter() - t0)
+
+
 def load(name: str, threads: int = 2):
     return Whisper(name, threads) if name.startswith("whisper") else Sherpa(name, threads)
 

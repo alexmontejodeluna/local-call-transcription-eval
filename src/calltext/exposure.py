@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import re
 
-from .numbers_es import fold, numbers, runs, tokens
+from .numbers_es import fold, numbers, runs, slips, tokens
 
 MASK = re.compile(r"\[[A-Z_]+\]")
 
@@ -40,9 +40,18 @@ def untangle(text: str) -> str:
     return re.sub(r"(\d*[1-9])0 y ([1-9])(?!\d)", r"\1\2", text)
 
 
-def leaks(value: dict, text: str) -> str:
-    """Like `readable`, giving the reader the benefit of every doubt: used to decide whether a value got out."""
-    return max(readable(value, text), readable(value, untangle(text)), key=("no", "part", "whole").index)
+def leaks(value: dict, text: str, loose: bool = False) -> str:
+    """Like `readable`, giving the reader the benefit of every doubt: used to decide whether a value got out.
+    `loose` also understands misspelled numbers ("nove"); the second round is scored with it, the first was not."""
+    texts = [text, untangle(text)] + ([spell_numbers(text)] if loose else [])
+    return max((readable(value, t) for t in texts), key=("no", "part", "whole").index)
+
+
+def spell_numbers(text: str) -> str:
+    """The text with misspelled number words put right."""
+    for t, fixed in reversed([(a, b) for a, b in zip(tokens(text), slips(tokens(text))) if a.text != b.text]):
+        text = text[:t.start] + fixed.text + text[t.end:]
+    return text
 
 
 def readable(value: dict, text: str) -> str:

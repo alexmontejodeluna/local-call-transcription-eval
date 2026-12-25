@@ -24,7 +24,7 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--host", default="127.0.0.1")
     s.add_argument("--port", type=int, default=8000)
     st = sub.add_parser("study", help="repeat the measurements")
-    st.add_argument("step", choices=["record", "calls", "people", "silence", "bench", "report", "plot", "demo"])
+    st.add_argument("step", choices=["record", "calls", "people", "silence", "bench", "report", "plot", "second-round", "demo"])
     a = p.parse_args(argv)
 
     if a.cmd == "fetch":
@@ -48,10 +48,10 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(result.public(), ensure_ascii=False, indent=1))
         return 0 if result.status == "released" else 2
     elif a.cmd == "redact":
-        from .redact import Redactor, doubts, mask
+        from .redact import CAUTIOUS, Redactor, doubts, mask
 
         text = sys.stdin.read()
-        spans = Redactor(("rules", "spoken") if a.no_model else ("rules", "model", "spoken")).spans(text)
+        spans = Redactor(tuple(x for x in CAUTIOUS if x != "model") if a.no_model else CAUTIOUS).spans(text)
         print(mask(text, spans), end="")
         for d in doubts(text, spans):
             print("review:", d, file=sys.stderr)
@@ -79,6 +79,11 @@ def main(argv: list[str] | None = None) -> int:
             from .report import build
 
             build()
+        elif a.step == "second-round":
+            from . import second_round
+
+            second_round.run()
+            second_round.build()
         elif a.step == "plot":
             from .plotting import draw
 

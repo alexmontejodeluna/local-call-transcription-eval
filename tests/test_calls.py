@@ -4,7 +4,7 @@ from calltext.calls import KEEP, KINDS, build, say_cardinal
 from calltext.exposure import leaks, readable, sound
 from calltext.numbers_es import numbers
 
-CALLS = build("dev", 4, 1) + build("test", 4, 1)
+CALLS = build("dev", 4, 1) + build("test", 4, 1) + build("fresh", 4, 1)
 
 
 @pytest.mark.parametrize("n", [1, 16, 21, 100, 101, 1984, 2000, 21000, 31001, 91230405, 90000001, 99999999, 121531700])
@@ -38,6 +38,9 @@ def test_splits_share_no_people_places_or_sentences():
         return {x for c in build(split, 20, 1) for v in c["values"] if v["kind"] in ("name", "address", "email")
                 for x in v["key"].get("words", [v["key"].get("street")])}
     assert not values("dev") & values("test")
+    assert not values("fresh") & (values("dev") | values("test"))
+    said = {split: {t["spoken"] for c in build(split, 1, 1) for t in c["turns"] if "{" not in t["spoken"]} for split in ("dev", "test", "fresh")}
+    assert not {x for x in said["fresh"] if len(x) > 25} & (said["dev"] | said["test"])
     assert not {t["spoken"] for c in CALLS if c["split"] == "dev" for t in c["turns"]} & {
         t["spoken"] for c in CALLS if c["split"] == "test" for t in c["turns"]} - {"Gracias, adiós."}
 

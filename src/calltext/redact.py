@@ -16,7 +16,7 @@ import numpy as np
 
 from .assets import fetch
 from .exposure import sound
-from .numbers_es import FILLERS, Run, after_letter, fold, runs, tokens
+from .numbers_es import FILLERS, WORDS, Run, Token, after_letter, fold, runs, tokens
 
 
 @dataclass(frozen=True)
@@ -298,7 +298,109 @@ def written_form(text: str) -> str:
     return text
 
 
+# ---------------------------------------------------------------- cautious layer (second round)
+
+SPOKEN_TLD = re.compile(r"(?:\bpunto\s+|\.\s?)(com|es|org|net|eu|cat|gal|info)\b(?!\s+(?:que|el|la|muy|un|una)\b)")
+ORDER_NEAR = re.compile(r"(pedido|referencia|expediente|incidencia|factura|contrato|localizador)\b")
+
+
+def _domain_spans(text: str, f: str) -> list[Span]:
+    """An e-mail whose "arroba" was lost still ends like one: "mirlo blanco 23 ejemplo punto com"."""
+    out, toks = [], tokens(text)
+    for m in SPOKEN_TLD.finditer(f):
+        start, n = m.start(), 0
+        for t in reversed([t for t in toks if t.end <= m.start()]):
+            if n >= 8 or re.search(r"[?!:;\n]", f[t.end:start]) or t.text in {"es", "correo", "apunte", "con", "si", "el", "vale", "email", "mail", "electronico"}:
+                break
+            start, n = t.start, n + 1
+        if n >= 2 or (n and re.search(r"[.@_-]", f[start:m.start()])):
+            out.append(Span(start, m.end(), "EMAIL", "cautious"))
+    return out
+
+
+def _loose_number_spans(text: str, f: str) -> list[Span]:
+    """Numbers with misspelled words, short ones that end in a control letter, and any other of five digits that is not an order or a price."""
+    out = []
+    for r in runs(text, loose=True):
+        n = len(r.digits)
+        if MONEY.match(f[r.end:]) and n < 7 or n < 7 and ORDER_NEAR.search(f[max(0, r.start - 60):r.start]):
+            continue
+        letter = after_letter(text, r.end) if 5 <= n <= 9 else None
+        if n >= 5 or letter:
+            out.append(Span(r.start, letter[1] if letter else r.end, "DNI" if letter else "PHONE" if n == 9 else "NUMBER", "cautious"))
+    return out
+
+
+def _whole_names(text: str, spans: list[Span]) -> list[Span]:
+    """The model sometimes marks one word of a name. The capitalised words that touch it belong to the same person."""
+    toks, out = tokens(text), []
+    for s in (s for s in spans if s.label == "NAME"):
+        a, b = s.start, s.end
+        for t in reversed([t for t in toks if t.end <= a]):
+            if text[t.end:a] != " " or not text[t.start].isupper() or t.text in NAME_STOP:
+                break
+            a = t.start
+        for t in (t for t in toks if t.start >= b):
+            if text[b:t.start] != " " or not text[t.start].isupper() or t.text in NAME_STOP:
+                break
+            b = t.end
+        out.append(Span(a, b, "NAME", "cautious"))
+    return out
+
+
+def _capital_pairs(text: str) -> list[Span]:
+    """Two or more capitalised words in a row are taken for a name, unless they are ordinary words of a call."""
+    out, row = [], []
+    for t in tokens(text) + [Token("", len(text) + 9, len(text) + 9)]:
+        cap = t.text and not t.text.isdigit() and text[t.start].isupper() and len(t.text) > 1 and t.text not in NAME_STOP and t.text not in WORDS
+        if cap and row and text[row[-1].end:t.start] == " ":
+            row.append(t)
+            continue
+        if len(row) > 1:
+            out.append(Span(row[0].start, row[-1].end, "NAME", "cautious"))
+        row = [t] if cap else []
+    return out
+
+
+def _nameless_streets(text: str, f: str) -> list[Span]:
+    """ "ahora estamos en Cayamarque, número ciento diez": the street word was lost, the number that follows was not."""
+    out, rs, toks = [], runs(text, loose=True), tokens(text)
+    for m in re.finditer(r"\bnumero\b", f):
+        r = next((r for r in rs if 0 <= r.start - m.end() <= 3), None)
+        if not r or ORDER_NEAR.search(f[max(0, m.start() - 40):m.start()]):
+            continue
+        start = m.start()
+        for t in reversed([t for t in toks if t.end <= m.start()][-4:]):
+            if re.search(r"[.?!:;\n]", f[t.end:start]) or t.text in {"en", "a", "la", "el", "es"}:
+                break
+            start = t.start
+        out.append(Span(start, r.end, "ADDRESS", "cautious"))
+    return out
+
+
+def unanswered(text: str, spans: list[Span], reach: int = 90) -> list[Span]:
+    """Something personal was asked for and nothing of that kind was masked in the answer: the answer itself goes, whatever it says."""
+    f, out = fold(text), []
+    for label, rx in ASKS.items():
+        for m in rx.finditer(f):
+            if any(s.start <= m.start() < s.end for s in spans):
+                continue
+            stop = re.search(r"[?\n]", f[m.end():m.end() + 45])
+            if not stop or stop.group() != "?":           # only after a question; a mention ("le mando un correo") is left to the reviewer
+                continue
+            a = m.end() + stop.end()
+            nxt = re.search(r"[?¿\n]", f[a + 3:a + reach])
+            b = a + 3 + nxt.start() if nxt else min(len(text), a + reach)
+            if any(a - 5 <= s.start <= b and s.label in ANSWERS[label] for s in spans):
+                continue
+            b = min([b] + [s.start for s in spans if a <= s.start < b])
+            words = tokens(text[a:b])
+            if words:
+                out.append(Span(a + words[0].start, a + words[-1].end, "ANSWER", "cautious"))
+    return out
+
 LAYERS = {"rules": ("rules",), "model": ("model",), "rules+model": ("rules", "model"), "rules+model+spoken": ("rules", "model", "spoken")}
+CAUTIOUS = ("rules", "model", "spoken", "cautious")
 
 
 class Redactor:
@@ -316,8 +418,12 @@ class Redactor:
         if "spoken" in self.layers:
             found = _drop_business_numbers(text, f, found)
             found += _number_spans(text, f) + _email_spans(text, f) + _address_spans(text, f) + _birth_spans(text, f) + _name_spans(text, f)
+            if "cautious" in self.layers:
+                found += _domain_spans(text, f) + _loose_number_spans(text, f) + _capital_pairs(text) + _nameless_streets(text, f)
+                found += _whole_names(text, found)
             found += _repeat_spans(text, found)
-        return merge(found, text)
+        found = merge(found, text)
+        return merge(found + unanswered(text, found), text) if "cautious" in self.layers else found
 
 
 def mask(text: str, spans: list[Span]) -> str:

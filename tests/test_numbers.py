@@ -46,3 +46,10 @@ def test_fold_keeps_offsets():
 def test_same_words_for_written_and_spoken_numbers():
     assert scoring_words("Son 1.250 €") == scoring_words("son mil doscientos cincuenta euros")
     assert "2 5" in digit_words("tengo veinticinco años")
+
+
+def test_misspelled_numbers_are_read_only_when_asked():
+    assert [r.digits for r in runs("siete nove nove dos ocho", loose=True)] == ["79928"]
+    assert [r.digits for r in runs("siete nove nove dos ocho")] == ["7", "28"]
+    assert [r.digits for r in runs("cinco dice siete", loose=True)] == ["5127"]          # between two numbers "dice" is taken for "doce"
+    assert runs("me dice que no", loose=True) == []

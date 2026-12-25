@@ -8,7 +8,7 @@ import numpy as np
 
 from . import mute, recognisers
 from .channel import RATE
-from .redact import Redactor, doubts, mask
+from .redact import CAUTIOUS, Redactor, doubts, mask
 
 DEFAULT = "parakeet-v3"        # why: README, "What I would deploy"
 AUDIO_NOTE = "Silencing misses what the recogniser skipped or wrote wrong. Have a person listen before this recording is shared."
@@ -34,19 +34,19 @@ class Pipeline:
 
     def __init__(self, recogniser=None, redactor: Redactor | None = None, pad: float = 0.3):
         self.recogniser = recogniser or recognisers.load(DEFAULT)
-        self.redactor, self.pad = redactor or Redactor(), pad
+        self.redactor, self.pad = redactor or Redactor(CAUTIOUS), pad
 
     def __call__(self, x: np.ndarray) -> Result:
         seconds = round(len(x) / RATE, 2)
         try:
-            t = recognisers.transcribe(self.recogniser, x, times=True)
+            t = recognisers.second_pass(self.recogniser, x, recognisers.transcribe(self.recogniser, x, times=True))
             if not t.text.strip():
                 return Result("review", reasons=["no speech was recognised"], audio_seconds=seconds, compute_seconds=round(t.seconds, 2))
             spans = self.redactor.spans(t.text)
             reasons = doubts(t.text, spans)
             if lost := mute.unplaced(t, spans):
                 reasons.append(f"{lost} masked stretch(es) could not be found in the audio")
-            where = mute.windows(t, spans, self.pad)
+            where = mute.union(mute.windows(t, spans, self.pad) + mute.unheard(x, t))
             counts: dict[str, int] = {}
             for s in spans:
                 counts[s.label] = counts.get(s.label, 0) + 1

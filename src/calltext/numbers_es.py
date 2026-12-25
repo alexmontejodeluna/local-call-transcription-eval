@@ -24,6 +24,9 @@ WORDS = UNITS | TEENS | TENS | HUNDREDS
 LETTERS = {"a": "A", "be": "B", "ce": "C", "de": "D", "e": "E", "efe": "F", "ge": "G", "hache": "H", "i": "I", "jota": "J",
            "ka": "K", "ele": "L", "eme": "M", "ene": "N", "pe": "P", "cu": "Q", "erre": "R", "ese": "S", "te": "T", "u": "U",
            "uve": "V", "equis": "X", "ye": "Y", "zeta": "Z"}
+# what the recognisers write for a number when they slip into another language or swallow a letter
+SLIPS = {"nove": "nueve", "sete": "siete", "oito": "ocho", "otto": "ocho", "zero": "cero", "cinque": "cinco", "quatro": "cuatro", "seite": "siete",
+         "sesientos": "seiscientos", "sietecientos": "setecientos", "nuevecientos": "novecientos", "novesientos": "novecientos"}
 FILLERS = {"eh", "em", "ehm", "mmm", "este", "a", "ver", "y", "guion", "espacio"}
 TOKEN = re.compile(r"\d+|[^\W\d_]+", re.UNICODE)
 
@@ -66,6 +69,28 @@ def tokens(text: str) -> list[Token]:
     return [Token(f[m.start():m.end()], m.start(), m.end()) for m in TOKEN.finditer(f)]
 
 
+def _close(a: str, b: str) -> bool:
+    """One letter added, dropped or changed."""
+    if abs(len(a) - len(b)) > 1:
+        return False
+    i = next((k for k, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+    return a[i + 1:] == b[i + 1:] or a[i + 1:] == b[i:] or a[i:] == b[i + 1:]
+
+
+def slips(toks: list[Token]) -> list[Token]:
+    """Number words with a spelling slip, put right. A word that is only similar counts if there is a number on both sides."""
+    out = [Token(SLIPS.get(t.text, t.text), t.start, t.end) for t in toks]
+    for i in range(1, len(out) - 1):
+        t = out[i]
+        if len(t.text) < 4 or t.text in WORDS or t.text in FILLERS or t.text.isdigit():
+            continue
+        if all(n.text in WORDS or n.text.isdigit() for n in (out[i - 1], out[i + 1])):
+            near = [w for w in WORDS if len(w) >= 4 and _close(t.text, w)]
+            if near:
+                out[i] = Token(near[0], t.start, t.end)
+    return out
+
+
 def _group(toks: list[Token], i: int) -> tuple[int, int] | None:
     """Value under 1000 that starts at i, and the index after it."""
     value, j, room = 0, i, 1000
@@ -90,9 +115,9 @@ def _group(toks: list[Token], i: int) -> tuple[int, int] | None:
     return (value, j) if j > i else None
 
 
-def numbers(text: str) -> list[Number]:
-    """Every number in the text, as digits. "doble cero" is 00; "tres mil doscientos" is 3200."""
-    toks, out, i = tokens(text), [], 0
+def numbers(text: str, loose: bool = False) -> list[Number]:
+    """Every number in the text, as digits. "doble cero" is 00; "tres mil doscientos" is 3200. `loose` also reads misspelled ones."""
+    toks, out, i = slips(tokens(text)) if loose else tokens(text), [], 0
     while i < len(toks):
         t = toks[i]
         if t.text.isdigit() and not (len(t.text) <= 3 and i + 1 < len(toks) and toks[i + 1].text in ("mil", "millon", "millones")):
@@ -125,8 +150,8 @@ def numbers(text: str) -> list[Number]:
     return out
 
 
-def runs(text: str) -> list[Run]:
-    found, out, cur = numbers(text), [], []
+def runs(text: str, loose: bool = False) -> list[Run]:
+    found, out, cur = numbers(text, loose), [], []
     f = fold(text)
     for n in found:
         if cur:

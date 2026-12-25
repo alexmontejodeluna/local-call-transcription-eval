@@ -1,6 +1,6 @@
 import pytest
 
-from calltext.redact import LAYERS, Redactor, Span, doubts, mask, merge, written_form, written_rules
+from calltext.redact import CAUTIOUS, LAYERS, Redactor, Span, doubts, mask, merge, written_form, written_rules
 
 SPOKEN = Redactor(("rules", "spoken"))
 
@@ -65,3 +65,26 @@ def test_written_form_of_spoken_values():
     assert written_form("Son ciento noventa y cuatro euros con cuarenta.") == "Son 194 euros con 40."
     assert written_form("Es el nueve uno, veintitrés, cero cuatro, cero cinco, zeta.") == "Es el 91230405Z."
     assert "luna.blanca42@ejemplo.com" in written_form("Es luna punto blanca cuarenta y dos, arroba ejemplo punto com.")
+
+
+CAREFUL = Redactor(tuple(x for x in CAUTIOUS if x != "model"))
+
+
+@pytest.mark.parametrize("text,gone", [
+    ("En el siete nove nove dos ocho tres tres siete uno.", "nove"),
+    ("Jueves es milog punto blanco ochenta ejemplo punto es", "milog"),
+    ("Le mando el aviso por correo electrónico. ¿Cuál es? Luna punto blanco cuarenta y cuatro. ¿Algo más?", "Luna"),
+    ("Y mi DNA cincuenta y dos setenta y cinco ochenta y uno, a.", "ochenta"),
+    ("Lo pongo de Manuel Sánchez López.", "Manuel"),
+    ("Ahora estamos en Cayamarque, número ciento diez.", "Cayamarque"),
+    ("¿Cómo se llama? A no a que si fuentes. ¿Cuándo nació?", "fuentes"),
+])
+def test_cautious_layer(text, gone):
+    first, second = (mask(text, r.spans(text)) for r in (SPOKEN, CAREFUL))
+    assert gone in first and gone not in second
+
+
+@pytest.mark.parametrize("text", ["El número de pedido es el 48213.", "Son ciento noventa y cuatro euros con cuarenta.", "Le espero el jueves a las cinco.",
+                                  "El punto es que no funciona.", "Le mando el recibo por correo mañana.", "¿Me avisan cuando esté hecho? Sí, le mandamos un mensaje."])
+def test_cautious_layer_leaves_the_rest_alone(text):
+    assert mask(text, CAREFUL.spans(text)) == text

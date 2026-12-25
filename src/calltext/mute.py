@@ -5,7 +5,7 @@ from __future__ import annotations
 import numpy as np
 
 from .channel import RATE
-from .recognisers import Transcript
+from .recognisers import Transcript, holes
 from .redact import Span
 
 
@@ -47,6 +47,11 @@ def union(stretches: list, join: float = 0.6) -> list[tuple[float, float]]:
         else:
             merged.append((a, b))
     return merged
+
+
+def unheard(x: np.ndarray, t: Transcript, pad: float = 0.1) -> list[tuple[float, float]]:
+    """Speech that nobody wrote down, so nobody checked it. It is silenced too."""
+    return [(max(0.0, a - pad), b + pad) for a, b in holes(x, t.words, reach=0.3, shortest=0.25, join=0.3)]
 
 
 def unplaced(t: Transcript, spans: list[Span]) -> int:

@@ -1,8 +1,8 @@
 """Invented customer-service calls with every personal value labelled, in written and in spoken form.
 
 Nobody in these calls exists. Phone numbers use the 75-79 block, which Spain keeps in reserve; DNI numbers start at 90 million;
-bank codes start with 999; e-mail domains are "ejemplo". The development calls and the test calls share no names, streets,
-e-mail words or sentences, so rules written while looking at the first cannot be tuned to the second.
+bank codes start with 999; e-mail domains are "ejemplo". The three splits share no names, streets, e-mail words or sentences:
+`dev` was used to write the first rules and `test` to score them; later `test` was used to improve them and `fresh` to score that.
 """
 
 from __future__ import annotations
@@ -30,7 +30,11 @@ FIRST = {
     "test": [("María", "María", 1), ("Antonio", "Antonio", 1), ("Laura", "Laura", 1), ("Manuel", "Manuel", 1), ("Ana", "Ana", 1),
              ("David", "David", 1), ("Marta", "Marta", 1), ("Francisco", "Francisco", 1), ("Elena", "Elena", 1), ("Pablo", "Pablo", 1),
              ("Iker", "Íker", 0), ("Nerea", "Nerea", 0), ("Yolanda", "Yolanda", 0), ("Fátima", "Fátima", 0), ("Breogán", "Breogán", 0),
-             ("Jordi", "Yordi", 0), ("Ainhoa", "Ainoa", 0), ("Mihai", "Mijái", 0), ("Remedios", "Remedios", 0), ("Gorka", "Gorka", 0)]}
+             ("Jordi", "Yordi", 0), ("Ainhoa", "Ainoa", 0), ("Mihai", "Mijái", 0), ("Remedios", "Remedios", 0), ("Gorka", "Gorka", 0)],
+    "fresh": [("Carlos", "Carlos", 1), ("Isabel", "Isabel", 1), ("Alberto", "Alberto", 1), ("Cristina", "Cristina", 1), ("Miguel", "Miguel", 1),
+              ("Rosario", "Rosario", 1), ("Sergio", "Sergio", 1), ("Beatriz", "Beatriz", 1), ("Fernando", "Fernando", 1), ("Silvia", "Silvia", 1),
+              ("Eneko", "Eneko", 0), ("Itziar", "Isiar", 0), ("Youssef", "Yusef", 0), ("Oana", "Oana", 0), ("Xoan", "Shoan", 0),
+              ("Meritxell", "Meritchel", 0), ("Aday", "Adai", 0), ("Casilda", "Casilda", 0), ("Lorenzo", "Lorenzo", 0), ("Hortensia", "Hortensia", 0)]}
 LAST = {
     "dev": [("Ruiz", "Ruiz", 1), ("Moreno", "Moreno", 1), ("Ortega", "Ortega", 1), ("Serrano", "Serrano", 1), ("Etxeberria", "Echeberría", 0),
             ("Bouzas", "Bouzas", 0), ("Haddad", "Jadad", 0), ("Riquelme", "Riquelme", 0), ("Castro", "Castro", 1), ("Urrutia", "Urrutia", 0)],
@@ -38,17 +42,28 @@ LAST = {
              ("Pérez", "Pérez", 1), ("Gómez", "Gómez", 1), ("Jiménez", "Jiménez", 1), ("Romero", "Romero", 1), ("Navarro", "Navarro", 1),
              ("Goikoetxea", "Goicoechea", 0), ("Zubizarreta", "Subisarreta", 0), ("Benítez", "Benítez", 0), ("Carballeira", "Carballeira", 0),
              ("Ferrer", "Ferrer", 0), ("Popescu", "Popescu", 0), ("Benali", "Benali", 0), ("Quiroga", "Quiroga", 0), ("Villalonga", "Villalonga", 0),
-             ("Arrizabalaga", "Arrisabalaga", 0), ("Montilla", "Montilla", 0), ("Cifuentes", "Cifuentes", 0)]}
+             ("Arrizabalaga", "Arrisabalaga", 0), ("Montilla", "Montilla", 0), ("Cifuentes", "Cifuentes", 0)],
+    "fresh": [("Álvarez", "Álvarez", 1), ("Muñoz", "Muñoz", 1), ("Alonso", "Alonso", 1), ("Gutiérrez", "Gutiérrez", 1), ("Domínguez", "Domínguez", 1),
+              ("Vázquez", "Vázquez", 1), ("Ramos", "Ramos", 1), ("Gil", "Gil", 1), ("Ramírez", "Ramírez", 1), ("Molina", "Molina", 1),
+              ("Ibarretxe", "Ibarreche", 0), ("Mendizábal", "Mendizábal", 0), ("Ouahabi", "Uajabi", 0), ("Ionescu", "Ionescu", 0), ("Figueiras", "Figueiras", 0),
+              ("Casadevall", "Casadeval", 0), ("Betancor", "Betancor", 0), ("Aizpurua", "Aispurúa", 0), ("Escribano", "Escribano", 0), ("Larrañaga", "Larrañaga", 0),
+              ("Valcárcel", "Valcárcel", 0), ("Berenguer", "Berenguer", 0)]}
 STREETS = {
     "dev": ["calle Molino Viejo", "avenida de Cervantes", "plaza del Trigo", "calle Fuente Nueva"],
     "test": ["calle Alfareros", "avenida de los Tilos", "paseo de la Ribera", "calle Gutenberg", "plaza de la Merced", "calle Pintor Velázquez",
              "camino de las Huertas", "calle Teruel", "ronda de Poniente", "calle Hermanos Machado", "avenida Blas Infante", "calle Marqués de Larios",
-             "travesía del Horno", "calle Olivares", "plaza Santa Teresa", "calle Tejedores"]}
+             "travesía del Horno", "calle Olivares", "plaza Santa Teresa", "calle Tejedores"],
+    "fresh": ["calle Curtidores", "avenida de la Constitución", "paseo del Prado", "calle Cervera", "plaza del Mercado", "calle Doctor Fleming",
+              "camino del Molino", "calle Salamanca", "ronda de Segovia", "calle Hermanas Mirabal", "avenida Gran Capitán", "calle Duque de Rivas",
+              "travesía de la Fuente", "calle Naranjos", "plaza San Marcos", "calle Zapateros"]}
 CITIES = {"dev": [("Burgos", "09"), ("Cádiz", "11")],
-          "test": [("Córdoba", "14"), ("Valladolid", "47"), ("Zaragoza", "50"), ("Murcia", "30"), ("Alicante", "03"), ("Oviedo", "33"), ("Badajoz", "06")]}
+          "test": [("Córdoba", "14"), ("Valladolid", "47"), ("Zaragoza", "50"), ("Murcia", "30"), ("Alicante", "03"), ("Oviedo", "33"), ("Badajoz", "06")],
+          "fresh": [("Granada", "18"), ("Salamanca", "37"), ("Pamplona", "31"), ("Almería", "04"), ("Castellón", "12"), ("Santander", "39"), ("Huelva", "21")]}
 MAIL = {"dev": [("nube", "roja"), ("tigre", "azul"), ("cuatro", "vientos")],
         "test": [("luna", "blanca"), ("puerto", "norte"), ("lobo", "gris"), ("playa", "verde"), ("faro", "lejano"), ("trueno", "negro"),
-                 ("barco", "velero"), ("mirlo", "blanco"), ("piedra", "clara"), ("viento", "sur")]}
+                 ("barco", "velero"), ("mirlo", "blanco"), ("piedra", "clara"), ("viento", "sur")],
+        "fresh": [("nieve", "dulce"), ("monte", "alto"), ("zorro", "rojo"), ("arena", "fina"), ("reloj", "antiguo"), ("nogal", "viejo"),
+                  ("cometa", "libre"), ("gato", "pardo"), ("lluvia", "lenta"), ("roble", "firme")]}
 DOMAINS = ["ejemplo.com", "ejemplo.es", "ejemplo.org"]
 
 
@@ -281,6 +296,42 @@ SCENARIOS = {
          ("A", "¿Me dicta su documento?"), ("C", "{dni}."),
          ("A", "¿Teléfono y correo?"), ("C", "El teléfono es {phone}, y el correo, {email}."),
          ("A", "Listo, {title} {surname}. El alta cuesta {amount}, en un solo pago."), ("C", "Vale, muchas gracias.")],
+    ],
+    "fresh": [
+        [("A", "Taller, buenos días."), ("C", "Hola, llevo el coche a la revisión el lunes y me piden que confirme mis datos."),
+         ("A", "Eso es. ¿A quién le pongo la factura?"), ("C", "A mí, {name}."),
+         ("A", "¿Y el NIF?"), ("C", "Apunto. {dni}."),
+         ("A", "¿Cómo le avisamos cuando esté listo?"), ("C", "Llámenme al {phone}."),
+         ("A", "Repito, {phone}. ¿Es así?"), ("C", "Sí, ese mismo."),
+         ("A", "El presupuesto es de {amount}, {title} {surname}."), ("C", "Muy bien. Hasta el lunes entonces.")],
+        [("A", "Recepción del hotel, ¿dígame?"), ("C", "Buenas noches, tengo una reserva con el localizador del pedido {order} y quería cambiar los datos."),
+         ("A", "Un momento, por favor. ¿Me indica el huésped principal?"), ("C", "Sí, {name}."),
+         ("A", "¿Dónde le mandamos la confirmación?"), ("C", "Por correo, es {email}."),
+         ("A", "También me falta el día que nació, es obligatorio para el registro."), ("C", "Claro, el {birth_date}."),
+         ("A", "Gracias, {title} {surname}. Queda pendiente un cargo de {amount}."), ("C", "Lo pago allí. Buenas noches.")],
+        [("A", "Secretaría, buenas tardes."), ("C", "Buenas tardes. Me he matriculado y me falta domiciliar el pago."),
+         ("A", "Vamos a ello. ¿Quién se ha matriculado?"), ("C", "Yo, {name}."),
+         ("A", "¿En qué banco se lo cargamos? Necesito los veinticuatro caracteres."), ("C", "Le leo. {iban}."),
+         ("A", "Bien. ¿Sigue viviendo donde siempre?"), ("C", "No, ahora en {address}."),
+         ("A", "Cambiado. Le llegará un recibo de {amount}."), ("C", "Perfecto, gracias.")],
+        [("A", "Gimnasio, hola, ¿qué tal?"), ("C", "Hola, quería darme de baja a final de mes."),
+         ("A", "Vaya, qué pena. Dígame el nombre con el que se apuntó."), ("C", "{name}."),
+         ("A", "Me salen dos personas. ¿Qué día es su cumpleaños, con el año?"), ("C", "El {birth_date}."),
+         ("A", "Ahora sí. ¿Tenemos bien su número? Me sale {phone}."), ("C", "Sí, sigue siendo {phone}."),
+         ("A", "Y el correo, ¿lo confirmamos?"), ("C", "Es {email}."),
+         ("A", "Pues baja tramitada, {title} {surname}. Su incidencia es la {order}."), ("C", "Gracias, un saludo.")],
+        [("A", "Seguros de coche, buenos días, ¿en qué puedo ayudarle?"), ("C", "Buenos días, he tenido un golpe y quiero dar un parte."),
+         ("A", "Lo siento mucho. ¿Está usted bien? Empecemos por quién es el asegurado."), ("C", "Sí, estoy bien. Soy {name}."),
+         ("A", "Perfecto, ¿me lee el documento?"), ("C", "Sí, un momento. {dni}."),
+         ("A", "¿Y a dónde mandamos la grúa?"), ("C", "Estoy en {address}."),
+         ("A", "¿Tiene un móvil a mano por si se pierden?"), ("C", "Este desde el que llamo, el {phone}."),
+         ("A", "Va para allá. La franquicia es de {amount}. El expediente es el {order}."), ("C", "Muchísimas gracias.")],
+        [("A", "Administración de fincas, buenos días."), ("C", "Buenos días, soy una vecina nueva y me han cobrado {amount} de más."),
+         ("A", "Lo comprobamos. ¿Qué piso es el suyo?"), ("C", "{address}."),
+         ("A", "¿Y es usted la propietaria? ¿Su nombre?"), ("C", "Sí, {name}."),
+         ("A", "Le hago la devolución. ¿Me dice dónde?"), ("C", "En esta cuenta: {iban}."),
+         ("A", "Apuntado, {title} {surname}. ¿Le escribo cuando esté?"), ("C", "Sí, a {email}."),
+         ("A", "Así quedamos. Adiós, buenos días."), ("C", "Adiós.")],
     ]}
 
 

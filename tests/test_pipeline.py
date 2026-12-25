@@ -31,6 +31,8 @@ def pipeline(text, **kw):
 @pytest.fixture(autouse=True)
 def one_piece(monkeypatch):
     monkeypatch.setattr("calltext.recognisers.chunks", lambda x: [(0, len(x))])
+    monkeypatch.setattr("calltext.recognisers.holes", lambda *a, **k: [])
+    monkeypatch.setattr("calltext.mute.holes", lambda *a, **k: [])
 
 
 NOISE = np.random.default_rng(0).normal(0, 0.1, 8 * RATE).astype(np.float32)
@@ -99,3 +101,23 @@ def test_phone_channel_removes_what_a_phone_removes():
     s = np.abs(np.fft.rfft(y))
     assert s[80 * 2] < 0.05 * s[1000 * 2]
     assert np.abs(alaw(mid) - mid).max() < 0.05
+
+
+def test_second_pass_puts_the_skipped_answer_where_it_was_said(monkeypatch):
+    from calltext import recognisers
+
+    class Skips:
+        def piece(self, x, times):
+            return "al 761234567", [Word("al", 0.4, 0.6), Word("761234567", 0.7, 1.5)]
+
+    monkeypatch.setattr("calltext.recognisers.holes", lambda *a, **k: [(2.0, 4.0)])
+    t = Transcript("¿A qué móvil? Enviado", [Word("¿A", 0, 0.3), Word("qué", 0.4, 0.8), Word("móvil?", 0.9, 1.5), Word("Enviado", 5, 5.5)])
+    out = recognisers.second_pass(Skips(), NOISE, t)
+    assert out.text.split() == ["¿A", "qué", "móvil?", "al", "761234567", "Enviado"]
+    assert [w.text for w in out.words] == out.text.split() and 2.0 <= out.words[3].start < out.words[4].end <= 4.2
+
+
+def test_speech_that_nobody_wrote_is_silenced(monkeypatch):
+    monkeypatch.setattr("calltext.mute.holes", lambda *a, **k: [(5.0, 6.0)])
+    r = pipeline("hola gracias")(NOISE)
+    assert np.abs(r.audio[5 * RATE:6 * RATE]).max() < 0.03 and np.array_equal(r.audio[: 4 * RATE], NOISE[: 4 * RATE])
