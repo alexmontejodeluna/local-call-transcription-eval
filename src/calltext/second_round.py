@@ -20,6 +20,8 @@ OUT = RESULTS / "round2"
 PER_SCENARIO = 10
 RECOGNISERS = ["parakeet-v3", "whisper-turbo"]
 SYSTEMS = {"first": LAYERS["rules+model+spoken"], "second": CAUTIOUS}
+# to read the difference between them: which transcript, which rules
+TEXTS = {"ordinary": ("first", LAYERS["rules+model"]), "first": ("first", LAYERS["rules+model+spoken"]), "second rules, one pass": ("first", CAUTIOUS), "second": ("second", CAUTIOUS)}
 
 
 def fresh_calls() -> list[dict]:
@@ -65,9 +67,10 @@ def listen() -> None:
 
 
 def found(row: dict, system: str) -> tuple[Transcript, list[Span]]:
-    side = row[system]
+    which, layers = TEXTS[system]
+    side = row[which]
     t = Transcript(side["text"], [Word(*w) for w in side["words"]], side["seconds"])
-    return t, Redactor(SYSTEMS[system], model=False).spans(t.text, [Span(a, b, label, "model") for a, b, label in side["model"]])
+    return t, Redactor(layers, model=False).spans(t.text, [Span(a, b, label, "model") for a, b, label in side["model"]])
 
 
 def silence_and_listen(recogniser: str = "parakeet-v3", listeners: tuple[str, ...] = ("whisper-turbo", "parakeet-v3")) -> None:
@@ -91,10 +94,25 @@ def silence_and_listen(recogniser: str = "parakeet-v3", listeners: tuple[str, ..
                               "silenced": [[round(a, 2), round(b, 2)] for a, b in where], "text": out.text})
 
 
+def bench(n_calls: int = 6, repeats: int = 2) -> None:
+    """Speed with the second pass included, on the same six calls as the first round's test and an otherwise idle machine."""
+    out = {}
+    xs = [load_wav(WORK / "calls" / f"test-{i:02d}.wav") for i in range(1, n_calls + 1)]
+    audio = sum(map(len, xs)) / 16000
+    for name in RECOGNISERS:
+        rec = recognisers.load(name)
+        recognisers.transcribe(rec, xs[0][:80000])
+        runs = [sum(recognisers.second_pass(rec, x, recognisers.transcribe(rec, x, times=True)).seconds for x in xs) for _ in range(repeats)]
+        out[name] = {"audio_seconds": round(audio, 2), "compute_seconds": [round(s, 2) for s in runs], "rtf": round(min(runs) / audio, 4),
+                     "audio_hours_in_8h": round(8 * audio / min(runs), 1)}
+    (OUT / "bench.json").write_text(json.dumps(out, indent=1) + "\n")
+
+
 def run() -> None:
     record()
     listen()
     silence_and_listen()
+    bench()
 
 
 def build() -> dict:
@@ -113,7 +131,7 @@ def build() -> dict:
         rows = {r["call"]: r for r in read_jsonl(OUT / "transcripts.jsonl") if r["recogniser"] == name}
         entry: dict = {}
         leaking = {}
-        for system in SYSTEMS:
+        for system in TEXTS:
             left, n, before, kept, could, kinds, doubt = {}, 0, 0, 0, 0, dict.fromkeys(KINDS, 0), set()
             for i in ids:
                 t, spans = found(rows[i], system)
@@ -135,11 +153,18 @@ def build() -> dict:
                              "calls_with_something_left": len(left), "left_by_kind": kinds, "business_values_kept": kept, "business_values_heard": could,
                              "released": len(ids) - len(doubt), "released_with_something_left": len(set(left) - doubt)}
         entry["calls_test"] = mcnemar(leaking["first"], leaking["second"])
+        entry["calls_test_ordinary"] = mcnemar(leaking["ordinary"], leaking["second"])
         entry["second_pass_seconds_per_call"] = round(sum(r["second"]["seconds"] - r["first"]["seconds"] for r in rows.values()) / len(ids), 2)
         m["text"][name] = entry
+    # the same calls, second system: does the slower recogniser leave fewer calls with something in them?
+    where = {n: {i for i in ids if any(leaks(v, mask(*(lambda t, s: (t.text, s))(*found(rows[i], "second"))), loose=True) != "no" for v in personal[i])}
+             for n in RECOGNISERS for rows in [{r["call"]: r for r in read_jsonl(OUT / "transcripts.jsonl") if r["recogniser"] == n}]}
+    m["parakeet_against_whisper"] = mcnemar(*([i in where[n] for i in ids] for n in RECOGNISERS))
     rows = read_jsonl(OUT / "silenced.jsonl")
     for listener in dict.fromkeys(r["listener"] for r in rows):
         by = {(r["call"], r["system"]): r for r in rows if r["listener"] == listener}
+        if len(by) < len(ids) * len(SYSTEMS):       # still running
+            continue
         # what the listener hears in the untouched recording is its own first pass
         by |= {(r["call"], "untouched"): {"text": r["first"]["text"], "silenced": []} for r in read_jsonl(OUT / "transcripts.jsonl") if r["recogniser"] == listener}
         entry, leaking = {}, {}
@@ -168,6 +193,27 @@ def build() -> dict:
     # share of the personal seconds of the calls, to read the silenced share against
     said = sum(b - a for c in made.values() for (a, b), t in zip(c["recording"]["turn_times"], c["turns"])
                if any(v["spoken"].lower() in t["spoken"].lower() for v in c["values"] if v["kind"] not in KEEP))
+    m["speed"] = json.loads((OUT / "bench.json").read_text())
     m["share_of_turns_with_personal_data"] = round(said / sum(c["recording"]["seconds"] for c in made.values()), 4)
     (OUT / "metrics.json").write_text(json.dumps(m, indent=1, ensure_ascii=False) + "\n")
     return m
+
+
+def tables(m: dict) -> dict[str, str]:
+    from .recognisers import NAMES
+    from .report import pct
+
+    n = m["values"]
+    label = {"ordinary": "Ordinary detectors", "first": "First round's layer", "second rules, one pass": "Second round's rules, same transcript", "second": "**Second round: new rules and second pass**"}
+    text = ["| Text | Recogniser | Values left | Calls with something left | Calls released | Of those, with something left | Order numbers and prices kept |", "|---|---|---|---|---|---|---|"]
+    for r in RECOGNISERS:
+        for s in TEXTS:
+            e = m["text"][r][s]
+            text.append(f"| {label[s]} | {NAMES[r]} | {pct(e['left'] / n)} ({e['left']}) | {e['calls_with_something_left']} of {m['calls']} | {e['released']} | {e['released_with_something_left']} | {e['business_values_kept']} of {e['business_values_heard']} |")
+    audio = ["| Recording | Listener | Values recovered | Calls with something recovered | Calls released | Of those, with something recovered | Audio silenced |", "|---|---|---|---|---|---|---|"]
+    for who, e in m["audio"].items():
+        for s, name in (("untouched", "Untouched"), ("first", "Only the masked words silenced"), ("second", "**Second pass, new rules and unwritten speech silenced**")):
+            x = e[s]
+            tail = f"{x['released']} | {x['released_with_something_left']}" if s in SYSTEMS else "– | –"
+            audio.append(f"| {name} | {NAMES[who]} | {pct(x['left'] / n)} ({x['left']}) | {x['calls_with_something_left']} of {m['calls']} | {tail} | {pct(x['silenced_share'], 0)} |")
+    return {"text": "\n".join(text), "audio": "\n".join(audio)}

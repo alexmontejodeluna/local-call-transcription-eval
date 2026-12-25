@@ -7,6 +7,7 @@ let lang = (navigator.language || "en").toLowerCase().startsWith("es") ? "es" : 
 const S = { call: 0, name: "whisper-turbo", mode: "none" };
 const N = (x, d = 0) => x.toLocaleString(lang === "es" ? "es-ES" : "en-GB", { minimumFractionDigits: d, maximumFractionDigits: d });
 const P = (x, d = 1) => N(100 * x, d) + (lang === "es" ? "\u00a0%" : "%");
+const Q = D.second, QP = Q.text["parakeet-v3"], QA = Q.audio["whisper-turbo"], share2 = (x) => P(x.left / Q.values);
 const C = M.calls, src = (n) => C.sources[n], sil = (n, l) => M.silenced.test.find((r) => r.recogniser === n && r.listener === l);
 
 const T = {
@@ -30,16 +31,21 @@ const T = {
     perfect: "Perfect transcript, as spoken",
     n_results: "A recogniser that hears worse also leaves fewer values to find, so compare across a row and not down a column.",
     h_audio: "A clean transcript is not a clean recording",
-    p_audio: (() => { const r = sil("parakeet-v3", "whisper-turbo"); return `I silenced the masked words in the audio and gave the result to a second recogniser, as someone trying to recover the data would. After Parakeet's transcript, ${r.left} of ${r.values} values came back, and ${r.left_not_in_transcript} of them were not even in that transcript: the recogniser had skipped ${r.left_skipped} and written ${r.left_miswritten} wrong, so they were not marked for silencing. The transcript can be released. The recording needs a person to listen first.`; })(),
+    p_audio: (() => { const r = sil("parakeet-v3", "whisper-turbo"); return `I silenced the masked words in the audio and gave the result to a second recogniser, as someone trying to recover the data would. After Parakeet's transcript, ${r.left} of ${r.values} values came back, and ${r.left_not_in_transcript} of them were not even in that transcript: the recogniser had skipped ${r.left_skipped} and written ${r.left_miswritten} wrong, so they were not marked for silencing.`; })(),
     aud: ["Words to silence taken from", "Values recovered by Parakeet", "Values recovered by Whisper turbo", "Share of the audio silenced"], both: "Both recognisers",
+    h_again: "The second test, on calls the rules had not seen",
+    p_again: `The rules above were scored on calls that I wrote myself, so I invented ${Q.calls} more with other people and other sentences, improved the system with the first ones, and compared both versions on the new ones.`,
+    two: ["On the new calls", "Ordinary detectors", "First version", "Improved version"],
+    two_rows: ["Values left in Parakeet's transcripts", "Values left in Whisper turbo's transcripts", "Values recovered from the silenced audio"],
+    p_again2: `The first version did worse than in its own test: it left ${share2(QP.first)} of the values in Parakeet's transcripts instead of ${P(src("parakeet-v3").redactors[FULL].left / C.values)}. The improved one transcribes again the stretches that the recogniser had skipped, masks the answer to a personal question when it does not understand it, and silences any speech that nobody wrote down. Even so, ${QP.second.released_with_something_left} of the ${QP.second.released} calls that it would release without a review had something left. A person should check text and audio before they leave the company.`,
     h_speed: "How well and how fast each recogniser works on two CPU cores",
     p_speed: "Word error rate on people reading sentences through a phone channel, disagreement with the published transcripts of real banking requests, share of personal values written without a mistake, and hours of audio one machine gets through in an 8-hour shift.",
     rec: ["Recogniser", "Errors, phone channel", "Differences, banking requests", "Values written right", "Audio per 8\u00a0h", "Peak memory"],
     n_speed: "The banking requests are MInDS-14, whose published transcripts were made by speech recognition, so that column is not an error rate.",
     h_limits: "What this does not prove",
     limits: ["The calls with personal data use synthetic voices reading a script. Real callers interrupt, correct themselves and speak over each other.",
-      "I wrote both the calls used to develop the rules and the calls used to test them. They share no names, streets or sentences, but they share an author.",
-      "One call with a value left is a leak. Calls with doubts go to a person, and the service returns nothing for them until then."],
+      "I wrote all the calls, both to develop the rules and to test them. They share no names, streets or sentences, but they share an author.",
+      "One call with a value left is a leak. The service holds the calls it doubts about, but the second test shows that this filter misses some."],
     foot: "By Alejandro Montejo de Luna. Voices: Piper (davefx, sharvard, ald, claude, daniela). Background talk: FLEURS, CC BY 4.0. Typeface: Hanken Grotesk, OFL.",
   },
   es: {
@@ -62,16 +68,21 @@ const T = {
     perfect: "Transcripción perfecta, tal como se dice",
     n_results: "Un reconocedor que oye peor también deja menos datos que encontrar, así que compara dentro de cada fila y no entre filas.",
     h_audio: "Una transcripción limpia no es una grabación limpia",
-    p_audio: (() => { const r = sil("parakeet-v3", "whisper-turbo"); return `He silenciado en el audio las palabras quitadas y se lo he dado a un segundo reconocedor, como haría quien intentara recuperar los datos. Con la transcripción de Parakeet volvieron ${r.left} de ${r.values} datos, y ${r.left_not_in_transcript} de ellos ni siquiera estaban en esa transcripción: el reconocedor se había saltado ${r.left_skipped} y había escrito mal ${r.left_miswritten}, así que no quedaron marcados para silenciar. La transcripción se puede entregar. La grabación necesita que antes la escuche una persona.`; })(),
+    p_audio: (() => { const r = sil("parakeet-v3", "whisper-turbo"); return `He silenciado en el audio las palabras quitadas y se lo he dado a un segundo reconocedor, como haría quien intentara recuperar los datos. Con la transcripción de Parakeet volvieron ${r.left} de ${r.values} datos, y ${r.left_not_in_transcript} de ellos ni siquiera estaban en esa transcripción: el reconocedor se había saltado ${r.left_skipped} y había escrito mal ${r.left_miswritten}, así que no quedaron marcados para silenciar.`; })(),
     aud: ["Palabras que silenciar según", "Datos que recupera Parakeet", "Datos que recupera Whisper turbo", "Parte del audio silenciada"], both: "Los dos reconocedores",
+    h_again: "La segunda prueba, con llamadas que las reglas no habían visto",
+    p_again: `Las reglas de arriba se puntuaron con llamadas escritas por mí, así que inventé otras ${Q.calls} con otras personas y otras frases, mejoré el sistema con las primeras y comparé las dos versiones con las nuevas.`,
+    two: ["Con las llamadas nuevas", "Detectores habituales", "Primera versión", "Versión mejorada"],
+    two_rows: ["Datos que quedan en las transcripciones de Parakeet", "Datos que quedan en las transcripciones de Whisper turbo", "Datos recuperados del audio silenciado"],
+    p_again2: `La primera versión salió peor que en su propia prueba: dejó el ${share2(QP.first)} de los datos en las transcripciones de Parakeet, en lugar del ${P(src("parakeet-v3").redactors[FULL].left / C.values)}. La mejorada vuelve a transcribir los tramos que el reconocedor se había saltado, quita la respuesta a una pregunta personal cuando no la entiende y silencia la voz que nadie ha escrito. Aun así, ${QP.second.released_with_something_left} de las ${QP.second.released} llamadas que entregaría sin revisar tenían algún dato. El texto y el audio debe revisarlos una persona antes de salir de la empresa.`,
     h_speed: "Cuánto acierta y cuánto tarda cada reconocedor con dos núcleos",
     p_speed: "Errores de palabra con personas que leen frases por un canal telefónico, diferencias con las transcripciones publicadas de peticiones bancarias reales, parte de los datos personales escrita sin ningún fallo y horas de audio que procesa un equipo en una jornada de 8 horas.",
     rec: ["Reconocedor", "Errores, canal telefónico", "Diferencias, peticiones bancarias", "Datos bien escritos", "Audio en 8\u00a0h", "Memoria máxima"],
     n_speed: "Las peticiones bancarias son de MInDS-14, cuyas transcripciones publicadas se hicieron con reconocimiento de voz, así que esa columna no mide errores.",
     h_limits: "Lo que esto no demuestra",
     limits: ["Las llamadas con datos personales usan voces sintéticas que leen un guion. Quien llama de verdad interrumpe, se corrige y habla a la vez que el otro.",
-      "He escrito yo tanto las llamadas para desarrollar las reglas como las llamadas para probarlas. No comparten nombres, calles ni frases, pero sí autor.",
-      "Una llamada con un solo dato sin quitar ya es una fuga. Las llamadas con dudas pasan a una persona y, hasta entonces, el servicio no devuelve nada de ellas."],
+      "He escrito yo todas las llamadas, las de desarrollar las reglas y las de probarlas. No comparten nombres, calles ni frases, pero sí autor.",
+      "Una llamada con un solo dato sin quitar ya es una fuga. El servicio retiene las llamadas que le generan dudas, pero la segunda prueba muestra que a ese filtro se le escapa alguna."],
     foot: "Por Alejandro Montejo de Luna. Voces: Piper (davefx, sharvard, ald, claude, daniela). Voces de fondo: FLEURS, CC BY 4.0. Tipografía: Hanken Grotesk, OFL.",
   },
 };
@@ -171,6 +182,8 @@ function render() {
   const share = (s, r) => P(src(s).redactors[r].left / C.values);
   table("left", t.left, ["perfect, spoken", ...ORDER].map((s) => [NAMES[s] || t.perfect, P(src(s).readable_before / C.values), share(s, PLAIN), share(s, REW), { best: share(s, FULL) }, `${src(s).redactors[FULL].calls_with_something_left} / ${C.calls}`]));
   table("aud", t.aud, ["parakeet-v3", "whisper-turbo", "both"].filter((n) => sil(n, "whisper-turbo")).map((n) => [NAMES[n] || t.both, `${sil(n, "parakeet-v3").left} / ${C.values}`, `${sil(n, "whisper-turbo").left} / ${C.values}`, P(sil(n, "whisper-turbo").silenced_share, 0)]));
+  const QW = Q.text["whisper-turbo"];
+  table("two", t.two, [[t.two_rows[0], share2(QP.ordinary), share2(QP.first), { best: share2(QP.second) }], [t.two_rows[1], share2(QW.ordinary), share2(QW.first), { best: share2(QW.second) }], [t.two_rows[2], "–", share2(QA.first), { best: share2(QA.second) }]]);
   const low = (f) => Math.min(...ORDER.map(f)), cell = (v, best, txt) => v === best ? { best: txt } : txt;
   const read = (n) => M.speech["read, phone channel"].recognisers[n].wer[0], real = (n) => M.speech["banking requests"].recognisers[n].wer[0], right = (n) => src(n).heard_whole[0], hours = (n) => M.speed[n].audio_hours_in_8h, mb = (n) => M.speed[n].peak_mb;
   table("rec", t.rec, ORDER.map((n) => [NAMES[n], cell(read(n), low(read), P(read(n))), cell(real(n), low(real), P(real(n))), cell(right(n), -low((x) => -right(x)), P(right(n))), cell(hours(n), -low((x) => -hours(x)), N(hours(n)) + " h"), cell(mb(n), low(mb), N(mb(n) / 1000, 1) + " GB")]));

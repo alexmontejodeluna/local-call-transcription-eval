@@ -79,7 +79,8 @@ def build() -> None:
             show["values"] = [v["kind"] for v in personal]
             entry["heard"][n] = show
         out.append(entry)
-    data = {"calls": out, "names": {n: NAMES[n] for n in names}, "metrics": metrics}
+    second = json.loads((RESULTS / "round2" / "metrics.json").read_text())
+    data = {"calls": out, "second": second, "names": {n: NAMES[n] for n in names}, "metrics": metrics}
     (DOCS / "data.js").write_text("window.DATA = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
 
 

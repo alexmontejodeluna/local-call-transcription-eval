@@ -1,0 +1,399 @@
+{
+ "calls": 60,
+ "minutes": 43.8,
+ "values": 210,
+ "text": {
+  "parakeet-v3": {
+   "ordinary": {
+    "readable_before": 164,
+    "left": 114,
+    "left_share": [
+     0.5429,
+     0.4829,
+     0.6019
+    ],
+    "calls_with_something_left": 56,
+    "left_by_kind": {
+     "name": 8,
+     "dni": 18,
+     "phone": 27,
+     "iban": 18,
+     "address": 13,
+     "email": 15,
+     "birth_date": 15
+    },
+    "business_values_kept": 63,
+    "business_values_heard": 65,
+    "released": 1,
+    "released_with_something_left": 0
+   },
+   "first": {
+    "readable_before": 164,
+    "left": 13,
+    "left_share": [
+     0.0619,
+     0.0326,
+     0.0957
+    ],
+    "calls_with_something_left": 12,
+    "left_by_kind": {
+     "name": 5,
+     "dni": 2,
+     "phone": 1,
+     "iban": 1,
+     "address": 1,
+     "email": 3,
+     "birth_date": 0
+    },
+    "business_values_kept": 64,
+    "business_values_heard": 65,
+    "released": 44,
+    "released_with_something_left": 7
+   },
+   "second rules, one pass": {
+    "readable_before": 164,
+    "left": 7,
+    "left_share": [
+     0.0333,
+     0.014,
+     0.0574
+    ],
+    "calls_with_something_left": 7,
+    "left_by_kind": {
+     "name": 4,
+     "dni": 1,
+     "phone": 0,
+     "iban": 0,
+     "address": 0,
+     "email": 2,
+     "birth_date": 0
+    },
+    "business_values_kept": 63,
+    "business_values_heard": 65,
+    "released": 51,
+    "released_with_something_left": 5
+   },
+   "second": {
+    "readable_before": 179,
+    "left": 6,
+    "left_share": [
+     0.0286,
+     0.0094,
+     0.0524
+    ],
+    "calls_with_something_left": 6,
+    "left_by_kind": {
+     "name": 5,
+     "dni": 1,
+     "phone": 0,
+     "iban": 0,
+     "address": 0,
+     "email": 0,
+     "birth_date": 0
+    },
+    "business_values_kept": 64,
+    "business_values_heard": 66,
+    "released": 54,
+    "released_with_something_left": 5
+   },
+   "calls_test": {
+    "only_first": 7,
+    "only_second": 1,
+    "p": 0.0703125
+   },
+   "calls_test_ordinary": {
+    "only_first": 50,
+    "only_second": 0,
+    "p": 1.7763568394002505e-15
+   },
+   "second_pass_seconds_per_call": 0.6
+  },
+  "whisper-turbo": {
+   "ordinary": {
+    "readable_before": 178,
+    "left": 47,
+    "left_share": [
+     0.2238,
+     0.1659,
+     0.2811
+    ],
+    "calls_with_something_left": 33,
+    "left_by_kind": {
+     "name": 7,
+     "dni": 9,
+     "phone": 6,
+     "iban": 7,
+     "address": 8,
+     "email": 10,
+     "birth_date": 0
+    },
+    "business_values_kept": 50,
+    "business_values_heard": 57,
+    "released": 26,
+    "released_with_something_left": 5
+   },
+   "first": {
+    "readable_before": 178,
+    "left": 10,
+    "left_share": [
+     0.0476,
+     0.0193,
+     0.0794
+    ],
+    "calls_with_something_left": 9,
+    "left_by_kind": {
+     "name": 5,
+     "dni": 1,
+     "phone": 0,
+     "iban": 0,
+     "address": 0,
+     "email": 4,
+     "birth_date": 0
+    },
+    "business_values_kept": 55,
+    "business_values_heard": 57,
+    "released": 51,
+    "released_with_something_left": 6
+   },
+   "second rules, one pass": {
+    "readable_before": 178,
+    "left": 1,
+    "left_share": [
+     0.0048,
+     0.0,
+     0.0147
+    ],
+    "calls_with_something_left": 1,
+    "left_by_kind": {
+     "name": 1,
+     "dni": 0,
+     "phone": 0,
+     "iban": 0,
+     "address": 0,
+     "email": 0,
+     "birth_date": 0
+    },
+    "business_values_kept": 54,
+    "business_values_heard": 57,
+    "released": 56,
+    "released_with_something_left": 1
+   },
+   "second": {
+    "readable_before": 182,
+    "left": 1,
+    "left_share": [
+     0.0048,
+     0.0,
+     0.0147
+    ],
+    "calls_with_something_left": 1,
+    "left_by_kind": {
+     "name": 1,
+     "dni": 0,
+     "phone": 0,
+     "iban": 0,
+     "address": 0,
+     "email": 0,
+     "birth_date": 0
+    },
+    "business_values_kept": 56,
+    "business_values_heard": 60,
+    "released": 54,
+    "released_with_something_left": 1
+   },
+   "calls_test": {
+    "only_first": 8,
+    "only_second": 0,
+    "p": 0.0078125
+   },
+   "calls_test_ordinary": {
+    "only_first": 32,
+    "only_second": 0,
+    "p": 4.656612873077393e-10
+   },
+   "second_pass_seconds_per_call": 3.5
+  }
+ },
+ "audio": {
+  "whisper-turbo": {
+   "untouched": {
+    "left": 178,
+    "left_whole": 116,
+    "left_share": [
+     0.8476,
+     0.799,
+     0.8915
+    ],
+    "calls_with_something_left": 60,
+    "left_by_kind": {
+     "name": 45,
+     "dni": 20,
+     "phone": 29,
+     "iban": 20,
+     "address": 20,
+     "email": 25,
+     "birth_date": 19
+    },
+    "business_values_kept": 57,
+    "business_values_heard": 57,
+    "silenced_share": 0.0
+   },
+   "first": {
+    "left": 37,
+    "left_whole": 13,
+    "left_share": [
+     0.1762,
+     0.1221,
+     0.2347
+    ],
+    "calls_with_something_left": 27,
+    "left_by_kind": {
+     "name": 14,
+     "dni": 3,
+     "phone": 4,
+     "iban": 3,
+     "address": 2,
+     "email": 9,
+     "birth_date": 2
+    },
+    "business_values_kept": 50,
+    "business_values_heard": 57,
+    "silenced_share": 0.3257,
+    "released": 44,
+    "released_with_something_left": 15
+   },
+   "second": {
+    "left": 9,
+    "left_whole": 2,
+    "left_share": [
+     0.0429,
+     0.0189,
+     0.0714
+    ],
+    "calls_with_something_left": 9,
+    "left_by_kind": {
+     "name": 4,
+     "dni": 2,
+     "phone": 0,
+     "iban": 1,
+     "address": 0,
+     "email": 1,
+     "birth_date": 1
+    },
+    "business_values_kept": 43,
+    "business_values_heard": 57,
+    "silenced_share": 0.4284,
+    "released": 54,
+    "released_with_something_left": 5
+   },
+   "calls_test": {
+    "only_first": 18,
+    "only_second": 0,
+    "p": 7.62939453125e-06
+   }
+  },
+  "parakeet-v3": {
+   "untouched": {
+    "left": 164,
+    "left_whole": 111,
+    "left_share": [
+     0.781,
+     0.7196,
+     0.8382
+    ],
+    "calls_with_something_left": 59,
+    "left_by_kind": {
+     "name": 39,
+     "dni": 18,
+     "phone": 30,
+     "iban": 18,
+     "address": 25,
+     "email": 16,
+     "birth_date": 18
+    },
+    "business_values_kept": 65,
+    "business_values_heard": 65,
+    "silenced_share": 0.0
+   },
+   "first": {
+    "left": 22,
+    "left_whole": 3,
+    "left_share": [
+     0.1048,
+     0.0619,
+     0.1524
+    ],
+    "calls_with_something_left": 17,
+    "left_by_kind": {
+     "name": 7,
+     "dni": 2,
+     "phone": 3,
+     "iban": 2,
+     "address": 1,
+     "email": 7,
+     "birth_date": 0
+    },
+    "business_values_kept": 53,
+    "business_values_heard": 65,
+    "silenced_share": 0.3257,
+    "released": 44,
+    "released_with_something_left": 7
+   },
+   "second": {
+    "left": 8,
+    "left_whole": 1,
+    "left_share": [
+     0.0381,
+     0.0144,
+     0.0654
+    ],
+    "calls_with_something_left": 8,
+    "left_by_kind": {
+     "name": 4,
+     "dni": 2,
+     "phone": 0,
+     "iban": 0,
+     "address": 0,
+     "email": 1,
+     "birth_date": 1
+    },
+    "business_values_kept": 45,
+    "business_values_heard": 65,
+    "silenced_share": 0.4284,
+    "released": 54,
+    "released_with_something_left": 5
+   },
+   "calls_test": {
+    "only_first": 10,
+    "only_second": 1,
+    "p": 0.01171875
+   }
+  }
+ },
+ "parakeet_against_whisper": {
+  "only_first": 5,
+  "only_second": 0,
+  "p": 0.0625
+ },
+ "speed": {
+  "parakeet-v3": {
+   "audio_seconds": 291.55,
+   "compute_seconds": [
+    32.3,
+    29.3
+   ],
+   "rtf": 0.1005,
+   "audio_hours_in_8h": 79.6
+  },
+  "whisper-turbo": {
+   "audio_seconds": 291.55,
+   "compute_seconds": [
+    136.33,
+    150.75
+   ],
+   "rtf": 0.4676,
+   "audio_hours_in_8h": 17.1
+  }
+ },
+ "share_of_turns_with_personal_data": 0.3968
+}

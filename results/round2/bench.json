@@ -1,0 +1,20 @@
+{
+ "parakeet-v3": {
+  "audio_seconds": 291.55,
+  "compute_seconds": [
+   32.3,
+   29.3
+  ],
+  "rtf": 0.1005,
+  "audio_hours_in_8h": 79.6
+ },
+ "whisper-turbo": {
+  "audio_seconds": 291.55,
+  "compute_seconds": [
+   136.33,
+   150.75
+  ],
+  "rtf": 0.4676,
+  "audio_hours_in_8h": 17.1
+ }
+}

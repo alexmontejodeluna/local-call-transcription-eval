@@ -56,7 +56,7 @@ def test_sentences_are_the_metrics():
         f"{M['speed']['parakeet-v3']['audio_hours_in_8h']:.0f} hours of audio in an 8-hour shift against {M['speed']['whisper-turbo']['audio_hours_in_8h']:.0f}",
         f"adds {M['redactor']['seconds_per_call']:.1f} seconds per call",
         f"That sent {p['review']['sent']} of the 60 Parakeet calls to a person, all {p['review']['sent_with_something_left']} with something left",
-        f"In {a['released_with_something_left']} of those same {a['released']} calls",
+        f"In {a['released_with_something_left']} of those same {a['released']} calls that were released",
         "All 80 stayed in the perfect transcripts, against {} with rules plus model on typed text".format(SRC["perfect, written"]["redactors"][PLAIN]["business_values_kept"]),
     ]
     for s in said:
@@ -105,3 +105,40 @@ def test_leaks_can_be_recounted_without_any_model():
 def test_page_uses_the_same_metrics():
     data = (ROOT / "docs" / "data.js").read_text()
     assert json.loads(re.fullmatch(r"window\.DATA = (.*);\n", data, re.S)[1])["metrics"] == M
+    assert json.loads(re.fullmatch(r"window\.DATA = (.*);\n", data, re.S)[1])["second"] == json.loads((ROOT / "results" / "round2" / "metrics.json").read_text())
+
+
+def test_second_round_in_the_readme():
+    from calltext import second_round
+
+    m = json.loads((ROOT / "results" / "round2" / "metrics.json").read_text())
+    for name, table in second_round.tables(m).items():
+        assert table in README, name
+    p, w, audio, pct = m["text"]["parakeet-v3"], m["text"]["whisper-turbo"], m["audio"]["whisper-turbo"], report.pct
+    low, high = p["second"]["left_share"][1:]
+    alow, ahigh = audio["second"]["left_share"][1:]
+    for s in [
+        f"{m['calls']} more calls ({m['minutes']:.0f} minutes, {m['values']} personal values)",
+        f"the first layer left {pct(p['first']['left'] / m['values'])} of the values in Parakeet's transcripts, not {pct(left('parakeet-v3', FULL) / C['values'])}",
+        f"({pct(p['ordinary']['left'] / m['values'])} and {pct(left('parakeet-v3', PLAIN) / C['values'])})",
+        f"it released {p['first']['released']} and {p['first']['released_with_something_left']} had something. With the new rules it releases {p['second']['released']} and {p['second']['released_with_something_left']} do",
+        f"from {p['first']['readable_before']} to {p['second']['readable_before']}",
+        f"went from {pct(audio['first']['left'] / m['values'])} to {pct(audio['second']['left'] / m['values'])} (calls with something recovered: {audio['first']['calls_with_something_left']} to {audio['second']['calls_with_something_left']}, exact McNemar p < 0.001)",
+        f"{pct(audio['second']['silenced_share'], 0)} of the audio against {pct(audio['first']['silenced_share'], 0)}, when {pct(m['share_of_turns_with_personal_data'], 0)} of it is turns with personal data",
+        f"{audio['second']['business_values_kept']} of {audio['second']['business_values_heard']} against {audio['first']['business_values_kept']}",
+        f"get through {m['speed']['parakeet-v3']['audio_hours_in_8h']:.0f} hours of audio in an 8-hour shift with Parakeet and {m['speed']['whisper-turbo']['audio_hours_in_8h']:.0f} with Whisper turbo",
+        f"{p['second']['calls_with_something_left']} and {w['second']['calls_with_something_left']} of the 60 transcripts had something left, a difference that this sample cannot confirm (p = {m['parakeet_against_whisper']['p']:.2f})",
+        f"The interval for the 2.9% goes from {100 * low:.1f}% to {100 * high:.1f}%, and for the 4.3% in the audio from {100 * alow:.1f}% to {100 * ahigh:.1f}%",
+    ]:
+        assert s in README, s
+    assert audio["calls_test"]["p"] < 0.001
+    assert 3.5 < (p["first"]["left"] / m["values"]) / (left("parakeet-v3", FULL) / C["values"]) < 4
+
+
+def test_second_round_can_be_recounted():
+    from calltext import second_round
+
+    made = experiments.read_jsonl(ROOT / "results" / "round2" / "calls.jsonl")
+    assert [{k: v for k, v in c.items() if k != "recording"} for c in made] == json.loads(json.dumps(second_round.fresh_calls()))
+    before = (ROOT / "results" / "round2" / "metrics.json").read_text()
+    assert json.dumps(second_round.build(), indent=1, ensure_ascii=False) + "\n" == before
