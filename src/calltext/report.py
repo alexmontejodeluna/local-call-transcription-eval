@@ -171,16 +171,25 @@ def held_back(split: str) -> dict[str, set[str]]:
     return out
 
 
+def written_while_said(call: dict, value: dict, words: list) -> bool:
+    """Whether the recogniser wrote any word in the seconds when this value was said."""
+    i = next(i for i, t in enumerate(call["turns"]) if value["spoken"].lower() in t["spoken"].lower())
+    a, b = call["recording"]["turn_times"][i]
+    return any(a + 0.1 <= (w[1] + w[2]) / 2 <= b - 0.1 for w in words)
+
+
 def silenced() -> dict:
     held = {split: held_back(split) for split in ("dev", "test")}
     calls = {c["id"]: c for c in read_jsonl(RESULTS / "calls.jsonl")}
-    original = {(t["call"], t["recogniser"]): t["text"] for t in read_jsonl(RESULTS / "call_transcripts.jsonl")}
+    original, words = {}, {}
+    for t in read_jsonl(RESULTS / "call_transcripts.jsonl"):
+        original[(t["call"], t["recogniser"])], words[(t["call"], t["recogniser"])] = t["text"], t["words"]
     out: dict = {}
     groups = defaultdict(list)
     for r in read_jsonl(RESULTS / "silenced_transcripts.jsonl"):
         groups[(r["split"], r["recogniser"], r["pad"], r["listener"])].append(r)
     for (split, recogniser, pad, listener), rs in sorted(groups.items()):
-        n = before = left = whole = kept = could = misheard = 0
+        n = before = left = whole = kept = could = unread = skipped = 0
         with_left, sources = set(), ["whisper-turbo", "parakeet-v3"] if recogniser == "both" else [recogniser]
         for r in rs:
             for v in calls[r["call"]]["values"]:
@@ -193,12 +202,14 @@ def silenced() -> dict:
                 n, before, left, whole = n + 1, before + (had != "no"), left + (got != "no"), whole + (got == "whole")
                 if got != "no":
                     with_left.add(r["call"])
-                    misheard += all(leaks(v, original[(r["call"], s)]) == "no" for s in sources)
+                    if all(leaks(v, original[(r["call"], s)]) == "no" for s in sources):
+                        unread += 1
+                        skipped += not any(written_while_said(calls[r["call"]], v, words[(r["call"], s)]) for s in sources)
         free = {r["call"] for r in rs} - held[split].get(recogniser, set())
         seconds = sum(calls[r["call"]]["recording"]["seconds"] for r in rs)
         out.setdefault(split, []).append({
             "recogniser": recogniser, "pad": pad, "listener": listener, "calls": len(rs), "values": n, "readable_before": before, "left": left, "left_whole": whole,
-            "left_misheard": misheard, "released": len(free), "released_with_something_left": len(free & with_left),
+            "left_not_in_transcript": unread, "left_skipped": skipped, "left_miswritten": unread - skipped, "released": len(free), "released_with_something_left": len(free & with_left),
             "calls_with_something_left": len(with_left), "business_values_kept": kept, "business_values_heard": could,
             "silenced_share": round(sum(b - a for r in rs for a, b in r["silenced"]) / seconds, 4), "calls_with_unplaced": sum(r["unplaced"] > 0 for r in rs)})
     return out
@@ -254,8 +265,8 @@ def tables(m: dict) -> dict[str, str]:
     out["kinds"] = ["| Value | " + " | ".join(NAMES[r] for r in RECOGNISERS) + " |", "|---|" + "---|" * len(RECOGNISERS)]
     for k, label in kinds.items():
         out["kinds"].append(f"| {label} | " + " | ".join("{} of {}".format(*c["sources"][r]["heard_whole_by_kind"][k]) for r in RECOGNISERS) + " |")
-    out["silence"] = ["| Words silenced from | Listener | Values left in the audio | Not in the first transcript | Calls released | Of those, with something left | Audio silenced |", "|---|---|---|---|---|---|---|"]
+    out["silence"] = ["| Words silenced from | Listener | Values left in the audio | Skipped by the first recogniser | Written wrong | Calls released | Of those, with something left | Audio silenced |", "|---|---|---|---|---|---|---|---|"]
     for r in m["silenced"].get("test", []):
         who = "Both" if r["recogniser"] == "both" else NAMES[r["recogniser"]]
-        out["silence"].append(f"| {who} | {NAMES[r['listener']]} | {r['left']} of {r['values']} | {r['left_misheard']} | {r['released']} | {r['released_with_something_left']} | {pct(r['silenced_share'], 0)} |")
+        out["silence"].append(f"| {who} | {NAMES[r['listener']]} | {r['left']} of {r['values']} | {r['left_skipped']} | {r['left_miswritten']} | {r['released']} | {r['released_with_something_left']} | {pct(r['silenced_share'], 0)} |")
     return {k: "\n".join(v) for k, v in out.items()}

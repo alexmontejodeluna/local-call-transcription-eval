@@ -51,16 +51,16 @@ Word error rates on 80 sentences read by people ([FLEURS](https://huggingface.co
 
 **Checksums hardly help.** Adding the checksum rules to the model removed one more value at most in any transcript. One misheard digit breaks the checksum, and the other digits still belong to somebody. This project masks long numbers without asking them to be valid.
 
-**A clean transcript is not a clean recording.** I silenced the masked words and gave the audio to a second recogniser, as someone trying to recover the data would. After Parakeet's transcript, Whisper turbo recovered 24 of the 240 values, although that transcript had only 4 left. 22 of the 24 were not readable in Parakeet's transcript: it had misheard them, so nothing marked them for silencing. Silencing what either of the two recognisers marks brings the 24 down to 8, at the cost of running both.
+**A clean transcript is not a clean recording.** I silenced the masked words and gave the audio to a second recogniser, as someone trying to recover the data would. After Parakeet's transcript, Whisper turbo recovered 24 of the 240 values, although that transcript had only 4 left. 22 of the 24 were not readable in Parakeet's transcript: it had skipped 14 of them, writing nothing while they were said, and had written 8 wrong. What is not in the transcript is not marked for silencing. Silencing what either of the two recognisers marks brings the 24 down to 8, at the cost of running both.
 
-| Words silenced from | Listener | Values left in the audio | Not in the first transcript | Calls released | Of those, with something left | Audio silenced |
-|---|---|---|---|---|---|---|
-| Both | Parakeet TDT 0.6B v3 | 7 of 240 | 4 | 25 | 2 | 42% |
-| Both | Whisper large-v3-turbo | 8 of 240 | 4 | 25 | 1 | 42% |
-| Parakeet TDT 0.6B v3 | Parakeet TDT 0.6B v3 | 16 of 240 | 15 | 30 | 6 | 36% |
-| Parakeet TDT 0.6B v3 | Whisper large-v3-turbo | 24 of 240 | 22 | 30 | 7 | 36% |
-| Whisper large-v3-turbo | Parakeet TDT 0.6B v3 | 12 of 240 | 5 | 30 | 3 | 37% |
-| Whisper large-v3-turbo | Whisper large-v3-turbo | 16 of 240 | 5 | 30 | 6 | 37% |
+| Words silenced from | Listener | Values left in the audio | Skipped by the first recogniser | Written wrong | Calls released | Of those, with something left | Audio silenced |
+|---|---|---|---|---|---|---|---|
+| Both | Parakeet TDT 0.6B v3 | 7 of 240 | 1 | 3 | 25 | 2 | 42% |
+| Both | Whisper large-v3-turbo | 8 of 240 | 1 | 3 | 25 | 1 | 42% |
+| Parakeet TDT 0.6B v3 | Parakeet TDT 0.6B v3 | 16 of 240 | 9 | 6 | 30 | 6 | 36% |
+| Parakeet TDT 0.6B v3 | Whisper large-v3-turbo | 24 of 240 | 14 | 8 | 30 | 7 | 36% |
+| Whisper large-v3-turbo | Parakeet TDT 0.6B v3 | 12 of 240 | 1 | 4 | 30 | 3 | 37% |
+| Whisper large-v3-turbo | Whisper large-v3-turbo | 16 of 240 | 1 | 4 | 30 | 6 | 37% |
 
 **No recogniser is good enough to copy an account number from a call.** The best one wrote 60% of the personal values without a mistake, and 6 of 20 bank accounts.
 
